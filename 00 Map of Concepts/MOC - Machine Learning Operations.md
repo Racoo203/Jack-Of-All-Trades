@@ -36,10 +36,13 @@ You work with data scientists, DevOps teams, and stakeholders to deliver scalabl
 Follow an end-to-end MLOps workflow across two stages. First, design a training solution, experiment with models, track training with MLflow, and tune hyperparameters. Then, build pipelines, plan an MLOps solution, automate model training with GitHub Actions, and deploy and monitor a model.
 ## Module 1. Get started with machine learning in Azure
 Choose this module if you want to design a machine learning training solution and select Azure Machine Learning services and compute.
+- Notes: [[Machine Learning Problem Definition]], [[Data Ingestion for Machine Learning]], [[Azure Machine Learning Workspace and Compute]], [[Real-time vs Batch Deployment]]
 ## Module 2. Experiment with Azure Machine Learning
 Choose this module if you want to compare models by using automated machine learning, MLflow, and the Responsible AI dashboard.
+- Notes: [[AutoML Featurization]], [[Automated Machine Learning (AutoML)]], [[MLflow Tracking]], [[Responsible AI Dashboard]]
 ## Module 3. Run training scripts and track models with MLflow in Azure Machine Learning
 Choose this module if you want to convert notebooks to training scripts, run command jobs, and track models with MLflow.
+- Notes: [[Notebook to Script Conversion]], [[Azure ML Command Jobs]], [[MLflow Tracking]], [[Querying MLflow Runs]]
 ## Module 4. Perform hyperparameter tuning with Azure Machine Learning
 Choose this module if you want to optimize model training by tuning hyperparameters with sweep jobs in Azure Machine Learning.
 ## Module 5. Run pipelines in Azure Machine Learning
