@@ -47,4 +47,4 @@ The proposition holds for both proper and improper priors, as long as $r(\pi)$ (
 For strictly convex loss functions (e.g. quadratic loss), Bayes estimators are unique.
 
 ## See also
-[[Loss function]], [[Bayes estimate]], [[Minimax estimator]], [[Prior predictive distribution]]
+[[Loss function]], [[Bayes estimate]], [[Minimax estimator]], [[Prior predictive distribution]], [[Decision Making Under Risk]]

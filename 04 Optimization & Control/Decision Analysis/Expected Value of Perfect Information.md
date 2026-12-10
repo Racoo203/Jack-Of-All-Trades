@@ -45,4 +45,4 @@ Raúl should not pay more than \$18,000 for a perfect market forecast.
 In the two-stage stochastic program of [[Two-Stage Stochastic Programming]], the wait-and-see profit (average of the three scenario-optimal profits, \$115,406/year) minus the stochastic-program's expected profit (\$108,390/year) gives $EVPI = \$7{,}016$/year — the value of knowing the year's yield conditions before planting.
 
 ## See also
-[[Decision Making Under Risk]], [[Expected Opportunity Loss]], [[Two-Stage Stochastic Programming]], [[Value of the Stochastic Solution]]
+[[Decision Making Under Risk]], [[Expected Opportunity Loss]], [[Two-Stage Stochastic Programming]], [[Value of the Stochastic Solution]], [[Exploration vs Exploitation]]

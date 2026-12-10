@@ -34,4 +34,4 @@ The farmer's example is used to contrast three ways of handling the uncertainty,
 - **Expected-value solution (EEV)**: plan the areas assuming the *average* yield will occur (i.e., solve a deterministic LP with expected yields, as in [[Decision Making Under Risk]]'s "solución de valor esperado"), then evaluate that fixed plan's average profit across the three scenarios — \$107,240/year, the worst of the three.
 
 ## See also
-[[Decision Making Under Risk]], [[Expected Value of Perfect Information]], [[Value of the Stochastic Solution]], [[Risk-Averse Stochastic Programming]]
+[[Decision Making Under Risk]], [[Expected Value of Perfect Information]], [[Value of the Stochastic Solution]], [[Risk-Averse Stochastic Programming]], [[Dynamic programming]], [[Expected Value]]

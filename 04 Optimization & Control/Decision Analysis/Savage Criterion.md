@@ -32,4 +32,4 @@ Converting the payoff table of [[Laplace Criterion]] into a regret table (subtra
 Savage's regret table is the same object [[Expected Opportunity Loss|EOL]] is built on; the difference is that Savage takes a *worst-case* (minimax) summary of the regret row, while EOL takes an *expectation* over known probabilities $P(s_j)$ — i.e. Savage is the "under uncertainty" analogue of the "under risk" EOL criterion.
 
 ## See also
-[[Decision Making Under Uncertainty]], [[Wald Criterion]], [[Laplace Criterion]], [[Maximax Criterion]], [[Expected Opportunity Loss]]
+[[Decision Making Under Uncertainty]], [[Wald Criterion]], [[Laplace Criterion]], [[Maximax Criterion]], [[Expected Opportunity Loss]], [[Regret Analysis]]

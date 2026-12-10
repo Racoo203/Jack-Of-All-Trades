@@ -33,4 +33,4 @@ A store can offer 12, 13, 14, or 15 boxes of strawberries against demand of 12, 
 Row averages are $132, 138.5, 140.5, 138$, so the Laplace criterion picks $a_3$ (offer 14 boxes), value $140.5$ — different from Wald's recommendation of $a_1$ on the same table (see [[Wald Criterion]]).
 
 ## See also
-[[Decision Making Under Uncertainty]], [[Wald Criterion]], [[Maximax Criterion]], [[Savage Criterion]], [[Decision Making Under Risk]]
+[[Decision Making Under Uncertainty]], [[Wald Criterion]], [[Maximax Criterion]], [[Savage Criterion]], [[Decision Making Under Risk]], [[Prior distribution]]

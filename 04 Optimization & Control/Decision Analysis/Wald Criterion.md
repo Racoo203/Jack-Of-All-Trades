@@ -30,4 +30,4 @@ Using the payoff table from [[Laplace Criterion]], the row minima are $132, 125,
 A camp's cost table over four possible camp sizes $a_1,\dots,a_4$ and four attendance levels $s_1,\dots,s_4$ gives row maxima (worst-case costs) $25, 23, 21, 30$ (in thousands of dollars); Wald (minimax, since this is a cost table) picks $a_3$ at \$21k — the size whose worst-case cost is smallest.
 
 ## See also
-[[Decision Making Under Uncertainty]], [[Laplace Criterion]], [[Maximax Criterion]], [[Savage Criterion]]
+[[Decision Making Under Uncertainty]], [[Laplace Criterion]], [[Maximax Criterion]], [[Savage Criterion]], [[Minimax estimator]]

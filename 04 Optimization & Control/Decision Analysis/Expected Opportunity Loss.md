@@ -39,4 +39,4 @@ $$
 so $EOL$ is minimized by the speculative fund (2.5%) — the same fund EMV favored in [[Decision Making Under Risk]].
 
 ## See also
-[[Savage Criterion]], [[Decision Making Under Risk]], [[Expected Value of Perfect Information]]
+[[Savage Criterion]], [[Decision Making Under Risk]], [[Expected Value of Perfect Information]], [[Regret Analysis]]

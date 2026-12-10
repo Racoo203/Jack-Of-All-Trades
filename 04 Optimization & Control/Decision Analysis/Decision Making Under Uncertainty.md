@@ -30,4 +30,4 @@ A weather-dependent production decision: an alternative $a_i \in \{$Botas, Zapat
 is carried through [[Laplace Criterion]], [[Wald Criterion]], [[Maximax Criterion]], and [[Savage Criterion]] to show all four answers on one table.
 
 ## See also
-[[Laplace Criterion]], [[Wald Criterion]], [[Maximax Criterion]], [[Savage Criterion]], [[Decision Making Under Risk]], [[Expected Opportunity Loss]]
+[[Laplace Criterion]], [[Wald Criterion]], [[Maximax Criterion]], [[Savage Criterion]], [[Decision Making Under Risk]], [[Expected Opportunity Loss]], [[Loss function]]
