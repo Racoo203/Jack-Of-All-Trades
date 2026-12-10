@@ -1,0 +1,5 @@
+# Store text with LF in the repo; each checkout uses its own line endings.
+* text=auto
+*.png binary
+*.jpg binary
+*.pdf binary
