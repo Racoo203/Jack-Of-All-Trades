@@ -6,6 +6,8 @@ unit: "Control Theory Foundations"
 level: BSc
 status: drafted
 confidence: 0
+source: mixed
+source_ref: "MA2008B course material; F1009 Formulario 02 (derivative of the transform)"
 tags: [control-theory, differential-equations, ma2008b]
 ---
 ## Definition
@@ -49,6 +51,12 @@ Example: $\mathcal L\{5e^{-3t}\sin 2t\}=5\cdot\frac{2}{(s+3)^2+4}=\frac{10}{s^2+
 With the [[Unit Step and Dirac Delta Functions|unit step]] $\mathcal U(t-a)$, $a>0$:
 $$\mathcal L\{f(t-a)\,\mathcal U(t-a)\}=\int_a^\infty f(t-a)e^{-st}dt\overset{\tau=t-a}{=}e^{-as}\int_0^\infty f(\tau)e^{-s\tau}d\tau=e^{-as}F(s).$$
 Equivalent form used in class: $\mathcal L\{f(t)\,\mathcal U(t-a)\}=e^{-as}\,\mathcal L\{f(t+a)\}$. Inverse form: $\mathcal L^{-1}\{e^{-as}F(s)\}=f(t-a)\,\mathcal U(t-a)$.
+
+### Derivative of the transform (multiplication by $t$)
+<!-- ADDED: from F1009 formula sheet (Formulario 02), not in the MA2008B source -->
+$$\mathcal L\{t^nf(t)\}=(-1)^n\frac{d^n}{ds^n}F(s).$$
+*Proof ($n=1$).* Differentiate under the integral sign: $F'(s)=\int_0^\infty\frac{\partial}{\partial s}e^{-st}f(t)\,dt=-\int_0^\infty tf(t)e^{-st}dt=-\mathcal L\{tf(t)\}$ (justified for $s$ beyond the abscissa of convergence). Induct for higher $n$.
+Example: $\mathcal L\{t\sin2t\}=-\frac{d}{ds}\frac{2}{s^2+4}=\frac{4s}{(s^2+4)^2}$. Also used in the [[Fourier Transform]] as the rule for multiplying by $t$.
 
 ### Inverse transform and partial fractions
 $\mathcal L^{-1}$ is computed by decomposing $F(s)$ into [[Partial Fraction Decomposition|partial fractions]]. For distinct real linear factors the "cover-up" rule gives the coefficient of $\frac{1}{s-p}$ as $\lim_{s\to p}(s-p)F(s)$.
