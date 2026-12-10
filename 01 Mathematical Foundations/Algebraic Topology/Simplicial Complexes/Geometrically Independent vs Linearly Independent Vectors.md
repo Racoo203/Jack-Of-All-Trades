@@ -41,4 +41,4 @@ The definition of an $n$-simplex as the convex hull of $n+1$ points requires tho
 The three points $(0,0),(1,0),(0,1)\in\mathbb R^2$ are geometrically independent, since $(1,0)-(0,0)=(1,0)$ and $(0,1)-(0,0)=(0,1)$ are linearly independent; their convex hull is a genuine (non-degenerate) $2$-simplex (a filled triangle). By contrast, $(0,0),(1,0),(2,0)$ are *not* geometrically independent, since $(1,0)-(0,0)=(1,0)$ and $(2,0)-(0,0)=(2,0)$ are linearly dependent (parallel); the three points are collinear and their "hull" is just a segment, not a triangle.
 
 ## See also
-[[Simplex]], [[Simplicial Complex]]
+[[Simplex]], [[Simplicial Complex]], [[Linear Independence]]

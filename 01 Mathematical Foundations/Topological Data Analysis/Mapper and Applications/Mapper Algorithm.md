@@ -31,4 +31,4 @@ Different filter functions (see [[Mapper Filter Functions]]) reveal different st
 In a course project applying Mapper to European football statistics with the density and UMAP filters, the resulting graph split into four connected components; the largest ones organized players along axes such as "goals scored" and "passing/ball-touch volume," while a lone isolated node captured a small group of statistically atypical player-seasons. Different filter-pair choices (PCA+density, eccentricity+PCA, density+eccentricity+UMAP) produced visibly different groupings of the same underlying dataset, illustrating the filter-dependence above.
 
 ## See also
-[[Mapper Filter Functions]], [[Nerve Complex]], [[Takens' Embedding Theorem]]
+[[Mapper Filter Functions]], [[Nerve Complex]], [[Takens' Embedding Theorem]], [[Hierarchical Cluster Analysis]]

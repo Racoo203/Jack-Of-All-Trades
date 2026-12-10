@@ -39,4 +39,4 @@ Together, $(\beta_0,\beta_1,\beta_2,\dots)$ and the [[Triangulation and Euler Ch
 For the tetrahedron-boundary triangulation of $S^2$ (see [[Triangulation and Euler Characteristic]]): $\beta_0=1$ (connected), $\beta_1=0$ (no independent loops — every loop bounds a disk on the sphere), $\beta_2=1$ (one enclosed void). Consistent with $\chi = \beta_0-\beta_1+\beta_2 = 1-0+1=2$.
 
 ## See also
-[[Homology Group]], [[Boundary Operator]], [[Triangulation and Euler Characteristic]], [[Connectedness]]
+[[Homology Group]], [[Boundary Operator]], [[Triangulation and Euler Characteristic]], [[Connectedness]], [[Basis and Dimension]]

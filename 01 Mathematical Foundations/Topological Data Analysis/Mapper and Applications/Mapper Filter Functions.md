@@ -34,4 +34,4 @@ UMAP (Uniform Manifold Approximation and Projection) is a non-linear dimensional
 On a shared dataset (the football-statistics project referenced in [[Mapper Algorithm]]): the density filter tended to dominate visually over PCA when the two were combined (its coloring correlated strongly with player performance, darker = lower performance), while UMAP produced a more heterogeneous, information-rich coloring than either density or eccentricity alone, making UMAP+density the combination judged most interpretable for that dataset.
 
 ## See also
-[[Mapper Algorithm]], [[Distance and Similarity Measures in Data Science]]
+[[Mapper Algorithm]], [[Distance and Similarity Measures in Data Science]], [[Principal Component Analysis]]

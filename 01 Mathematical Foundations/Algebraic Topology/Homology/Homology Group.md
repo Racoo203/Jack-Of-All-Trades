@@ -29,4 +29,4 @@ Two $n$-chains represent the *same* class in $H_n(K)$ iff they are both boundari
 $H_0(K)$ counts connected components (see [[Connectedness]]); $H_1(K)$ counts "tunnels"; $H_2(K)$ counts "voids"; and so on for higher $n$. The dimension of $H_n(K)$ as a vector space is the $n$-th [[Betti Numbers|Betti number]] $\beta_n(K)$.
 
 ## See also
-[[Chain Group]], [[Boundary Operator]], [[Betti Numbers]], [[Singular Homology]]
+[[Chain Group]], [[Boundary Operator]], [[Betti Numbers]], [[Singular Homology]], [[Kernel and Image]]

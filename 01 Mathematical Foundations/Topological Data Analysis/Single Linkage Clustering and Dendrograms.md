@@ -25,4 +25,4 @@ Because clusters only merge as $R$ grows, there are well-defined maps $X_R \to X
 Let $X=\{x_1,\dots,x_6\}\subset\mathbb R^2$ with pairwise distances given by a distance matrix such that $d(x_1,x_2)=d(x_3,x_4)=d(x_5,x_6)=1/2$, $d(x_1,x_3)=d(x_1,x_4)=d(x_2,x_3)=d(x_2,x_4)=1$, $d(x_1,x_5)=d(x_1,x_6)=d(x_2,x_5)=d(x_2,x_6)=2$, $d(x_3,x_5)=d(x_3,x_6)=d(x_4,x_5)=d(x_4,x_6)=1$, $d(x_5,x_6)=1/2$ (and symmetric otherwise). At $R=1/4$: $6$ clusters (each point alone). At $R=1$: $3$ clusters ($\{x_1,x_2\},\{x_3,x_4\},\{x_5,x_6\}$). At $R=2$: $2$ clusters. At $R=3$: $1$ cluster. The dendrogram encodes this by first merging $\{x_1,x_2\}$, $\{x_3,x_4\}$, $\{x_5,x_6\}$ at height $1/2$, then $\{x_1,x_2,x_3,x_4\}$ at height $1$, then the whole set at height $2$.
 
 ## See also
-[[Connectedness]], [[Persistent Set]], [[Betti Numbers]], [[Metric Space]]
+[[Connectedness]], [[Persistent Set]], [[Betti Numbers]], [[Metric Space]], [[Hierarchical Cluster Analysis]]

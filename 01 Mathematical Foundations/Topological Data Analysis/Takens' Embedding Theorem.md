@@ -33,4 +33,4 @@ Three parameters govern the practical (`giotto-tda`) version of the embedding: t
 The course's own homework (Actividad 1.3) applies `gtda.time_series.SingleTakensEmbedding` with embedding dimension $d=3$, time delay $\tau=7$, and stride $s=9$ to a mix of periodic and non-periodic functions $f:\mathbb R\to\mathbb R$, then visualizes the resulting embedded point cloud — periodic signals are expected to trace out closed loops (detectable via a non-trivial $\beta_1$, see [[Betti Numbers]]) while non-periodic ones do not. This feeds directly into the course's gravitational-wave-detection application, where a time series (the detector signal) is turned into a point cloud via this embedding before topological features are extracted with the rest of the TDA pipeline.
 
 ## See also
-[[Embedding]], [[Betti Numbers]], [[Mapper Algorithm]]
+[[Embedding]], [[Betti Numbers]], [[Mapper Algorithm]], [[Autocorrelation Function]], [[Stationarity]]

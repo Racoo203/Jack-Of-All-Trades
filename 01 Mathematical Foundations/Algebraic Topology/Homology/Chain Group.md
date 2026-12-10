@@ -33,4 +33,4 @@ $$
 and $\mathcal C_m(K)=\{0\}$ for $m\ge2$ (since $K$ has no $2$-simplices). Note $|\mathcal C_0(K)|=2^3=8$ and $|\mathcal C_1(K)|=2^3=8$, consistent with $\mathcal C_m(K) \cong \mathbb Z_2^{\#K^m}$.
 
 ## See also
-[[Simplicial Complex]], [[Boundary Operator]], [[Homology Group]]
+[[Simplicial Complex]], [[Boundary Operator]], [[Homology Group]], [[Vector Space]]

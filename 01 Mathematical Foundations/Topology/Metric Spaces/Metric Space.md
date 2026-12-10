@@ -33,4 +33,4 @@ A single set $X$ can admit more than one metric (e.g. $\mathbb{R}^n$ admits the 
 - **Discrete metric**: $d(x,y) = 0$ if $x=y$ and $1$ otherwise, defined on any set $X$.
 
 ## See also
-[[Balls and Spheres]], [[Equivalent Metrics]], [[Hausdorff Distance]], [[Gromov-Hausdorff Distance]], [[Metric Topology]], [[Distance and Similarity Measures in Data Science]]
+[[Balls and Spheres]], [[Equivalent Metrics]], [[Hausdorff Distance]], [[Gromov-Hausdorff Distance]], [[Metric Topology]], [[Distance and Similarity Measures in Data Science]], [[Normed Vector Space]], [[Contraction Mapping]]

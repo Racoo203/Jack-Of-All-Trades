@@ -35,4 +35,4 @@ Binary/categorical data typically favors Hamming or Jaccard/Sørensen–Dice; te
 For binary vectors $x=(1,0,1,1)$, $y=(1,1,0,1)$: Hamming distance is $2$ (positions $2$ and $3$ differ); treating them as sets $A=\{1,3,4\}$, $B=\{1,2,4\}$ (indices of the $1$s), $J(A,B) = |\{1,4\}|/|\{1,2,3,4\}| = 2/4 = 0.5$, and $DSC(A,B) = 2\cdot2/(3+3) = 2/3$.
 
 ## See also
-[[Metric Space]], [[Balls and Spheres]], [[Mapper Filter Functions]]
+[[Metric Space]], [[Balls and Spheres]], [[Mapper Filter Functions]], [[Statistical Distance and Mahalanobis Distance]]
