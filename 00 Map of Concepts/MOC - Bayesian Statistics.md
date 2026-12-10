@@ -47,7 +47,7 @@ The course opens by drilling the classical toolkit (Chapter 1–2): distribution
 
 Chapter 4 formalizes *why* the posterior mean/median/mode are the "right" answers: decision theory wraps a [[Loss function]] around the posterior to define [[Bayes risk]] and hence the [[Bayes estimate]] itself, with [[Minimax estimator|minimax]] as the frequentist-flavoured alternative criterion. Chapters 5–6 are two applications of the same posterior-updating idea: [[Bayesian hypothesis testing]] (with the [[Bayes factor]] as its headline diagnostic, and [[Highest Posterior Density (HPD) Credible Set|HPD sets]] generalizing credible intervals) and [[Bayesian Credibility Theory]] (where the posterior mean literally *is* the actuarial credibility formula, and [[Empirical Bayes]] shows how to estimate the prior's hyperparameters from data when no genuine prior belief exists).
 
-The final third pivots from parameter inference to modelling aggregate risk. [[Convolution]] and the [[Moment Generating Function]] are the technical tools for finding the distribution of a sum of claims; the [[Collective Risk Model]] and [[Mixed Poisson Distribution]] describe the claim-count/claim-size decomposition actuaries use in practice; [[Reinsurance]] shows a real use of that aggregate distribution; and [[Ruin Theory]] with [[Adjustment Coefficient and Lundberg's Inequality|Lundberg's inequality]] extends the static risk model into continuous time to bound an insurer's probability of insolvency. The course closes with [[Bayesian Linear Regression Model]], showing that under a non-informative prior the entire apparatus — posterior mean, posterior variance, posterior predictive distribution — reproduces classical OLS exactly, tying the whole course back to its classical starting point.
+The final third pivots from parameter inference to modelling aggregate risk. [[Convolution]] and the [[Moment Generating Function]] are the technical tools for finding the distribution of a sum of claims; the [[Collective Risk Model]] and [[Mixed Poisson Distribution]] describe the claim-count/claim-size decomposition actuaries use in practice; [[Reinsurance]] shows a real use of that aggregate distribution; and [[Ruin Theory]] with [[Adjustment coefficient]] and [[Lundberg's inequality]] extends the static risk model into continuous time to bound an insurer's probability of insolvency. The course closes with [[Bayesian Linear Regression Model]], showing that under a non-informative prior the entire apparatus — posterior mean, posterior variance, posterior predictive distribution — reproduces classical OLS exactly, tying the whole course back to its classical starting point.
 
 ---
 
@@ -98,7 +98,8 @@ The final third pivots from parameter inference to modelling aggregate risk. [[C
 - [[Collective Risk Model]] # S = X_1+...+X_N; compound distribution mean/variance/mgf
 - [[Mixed Poisson Distribution]] # overdispersion, Poisson-mixture claim counts
 - [[Ruin Theory]] # surplus process, infinite/finite ruin probability, premium loading
-- [[Adjustment Coefficient and Lundberg's Inequality]] # ψ(u) ≤ e^{-Ru}
+- [[Adjustment coefficient]] # positive root of λ + cR = λ m_X(R)
+- [[Lundberg's inequality]] # ψ(u) ≤ e^{-Ru}
 
 ### Chapter 9 — Bayesian Linear Regression
 - [[Bayesian Linear Regression Model]] # non-informative prior ⇒ Bayesian posterior mean = classical OLS estimate
@@ -130,7 +131,7 @@ The final third pivots from parameter inference to modelling aggregate risk. [[C
 [[Empirical Bayes]] ──► [[Hierarchical model]] (contrast)  ──► [[Bayesian Credibility Theory]]
 
 [[Convolution]] / [[Moment Generating Function]] ──► [[Collective Risk Model]] ──► [[Mixed Poisson Distribution]]
-                                                                              └──► [[Ruin Theory]] ──► [[Adjustment Coefficient and Lundberg's Inequality]]
+                                                                              └──► [[Ruin Theory]] ──► [[Adjustment coefficient]] ──► [[Lundberg's inequality]]
 
 [[Posterior distribution]] + [[Jeffrey's prior]] ──► [[Bayesian Linear Regression Model]]
 ```
@@ -144,7 +145,7 @@ The final third pivots from parameter inference to modelling aggregate risk. [[C
 - The core Bayes chain: derive a posterior from a stated likelihood + prior, identify the [[Conjugate prior]] family, and report the posterior mean/mode/[[Credible Interval]] — this pattern (Beta-Binomial, Gamma-Poisson, Normal-Normal) recurs across Chapters 3, 6, and 9.
 - [[Bayes risk|Bayes estimator]] derivations under the three standard loss functions (quadratic/absolute/0-1) — know which posterior summary each one produces, and be able to reproduce the proofs, not just quote the results.
 - [[Bayesian Credibility Theory]]: both worked models (Poisson/Gamma claim frequency, Normal/Normal pure premium) and the credibility factor $\delta$ derivation — a strong candidate for a full past-paper question given the actuarial framing of the whole module.
-- [[Adjustment Coefficient and Lundberg's Inequality]]: setting up and solving $\lambda+cR=\lambda m_X(R)$ for standard claim distributions (exponential is the canonical worked case), and being able to state (if not fully reprove) Lundberg's inequality.
+- [[Adjustment coefficient]] and [[Lundberg's inequality]]: setting up and solving $\lambda+cR=\lambda m_X(R)$ for standard claim distributions (exponential is the canonical worked case), and being able to state (if not fully reprove) Lundberg's inequality.
 - [[Bayes factor]] calculations, including the atom-prior construction for testing a point null.
 
 **Known weak spots**
