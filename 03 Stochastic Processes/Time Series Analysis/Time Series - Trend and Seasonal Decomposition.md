@@ -11,7 +11,7 @@ confidence: 0
 tags: [multivariate-data-analysis, time-series, forecasting]
 ---
 ## Definition
-A time series is **non-stationary** when its mean and/or variance depend on time — contrasted with the [[Time Series - Stationarity and Forecast Accuracy|stationary case]] covered previously. Four qualitative patterns combine the two possible sources of non-constancy (mean vs. variance) with the two possible presences (trend, autocorrelation structure): series with trend (mean depends on time), series without trend but with time-dependent variance, series without trend but with non-constant autocorrelation, and the purely stationary case (none of the above). **Seasonality** (recurring calendar-linked cycles within a year) must not be confused with **stationarity** (constant mean/variance/autocorrelation) — a series can be highly seasonal yet still stationary once its seasonal pattern is accounted for, or non-stationary for reasons entirely unrelated to seasonality.
+A time series is **non-stationary** when its mean and/or variance depend on time — contrasted with the [[Stationarity|stationary case]] (forecast with [[Smoothing Forecasting Methods]]) covered previously. Four qualitative patterns combine the two possible sources of non-constancy (mean vs. variance) with the two possible presences (trend, autocorrelation structure): series with trend (mean depends on time), series without trend but with time-dependent variance, series without trend but with non-constant autocorrelation, and the purely stationary case (none of the above). **Seasonality** (recurring calendar-linked cycles within a year) must not be confused with **stationarity** (constant mean/variance/autocorrelation) — a series can be highly seasonal yet still stationary once its seasonal pattern is accounted for, or non-stationary for reasons entirely unrelated to seasonality.
 
 ## Properties
 ### Linear trend regression (without seasonality)
@@ -35,4 +35,4 @@ In R, `decompose()` on a `ts()` object automates steps 1–3 (returning `$trend`
 **Follow-up exercise (Activity 11, textbook problem).** Three years of quarterly textbook sales (e.g. Q1: 1690, 1800, 1850 across the three years; Q2: 940, 900, 1100; Q3: 2625, 2900, 2930; Q4: 2500, 2360, 2615) asks the student to compute four-quarter and centered moving averages, the seasonal indices for each quarter, and to interpret which quarter has the highest seasonal index and whether that is a sensible result for a textbook publisher (plausibly the quarter aligned with the start of an academic term) — a direct test of steps 1–3 above by hand.
 
 ## See also
-[[Time Series - Stationarity and Forecast Accuracy]], [[Simple Linear Regression and Least Squares]], [[Multiple Linear Regression]]
+[[Time Series]], [[Smoothing Forecasting Methods]], [[Simple Linear Regression and Least Squares]], [[Multiple Linear Regression]]

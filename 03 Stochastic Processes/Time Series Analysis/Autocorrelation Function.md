@@ -32,6 +32,9 @@ $$
 \beta_k = (-1)^{k+1} \frac{(1-\theta^2)\theta^k}{1 - \theta^{2(k+1)}}, \qquad k \geq 1.
 $$
 
+### Sources of autocorrelation in regression residuals (MA2003B)
+**Autocorrelation** — correlation of a series with its own past values — arises from cycles/trends not captured by an explanatory model (the cyclical pattern ends up in the residuals), from omitted relevant variables that are themselves correlated, or from an incorrectly specified functional form (which can produce runs of same-signed residuals). The same phenomenon can occur in cross-sectional data measured repeatedly on the same subject, where it is called *spatial* autocorrelation.
+
 ## See also
 - [[Autocovariance function]]
 - [[Moving Average Process]]

@@ -45,7 +45,7 @@ MA2003B (Tec de Monterrey) is taught as two back-to-back modules by two professo
 
 **Módulo I** opens with the geometric and probabilistic scaffolding every later technique leans on: the [[Data Matrix, Mean Vector, and Covariance Matrix|data matrix]] and its mean/covariance/correlation summaries, read geometrically through [[Vector Geometry of the Data Matrix|dot products and angles]], and compared through [[Statistical Distance and Mahalanobis Distance|statistical distance]] — Euclidean distance ignores that variables have different variance and are correlated, so it is generalized first to a variance-weighted distance and then, allowing correlation, to the **Mahalanobis distance**. That distance immediately explains why [[Constant Density Contours|constant-density contours]] of correlated data are tilted ellipses rather than circles, and the [[Generalized Variance|generalized variance]] $|S|$ gives a single number for the volume those ellipses enclose. Before any technique can lean on normality, the course teaches how to check it: [[Skewness and Kurtosis|third/fourth-moment shape measures]] feed into [[Graphical and Statistical Tests for Normality|QQ plots and formal normality tests]], and when a variable fails those tests, [[Data Transformations for Normality (Box-Cox and Yeo-Johnson)|Box–Cox/Yeo–Johnson transformations]] (not to be confused with [[Data Scaling and Standardization|scaling]], which changes units but never distribution shape) are the fix. All of this converges on **[[The Multivariate Normal Distribution]]** — the assumption nearly every downstream technique either requires or is judged against — together with the battery of checks in [[Validation of Multivariate Normality]].
 
-With that foundation in place, Módulo I teaches four families of interdependence technique, each answering a different question about the same correlated data matrix: **[[Principal Component Analysis]]** re-expresses $p$ correlated variables as $p$ uncorrelated linear combinations ordered by variance, to *reduce dimensionality*; **[[Factor Analysis - The Orthogonal Factor Model|Factor Analysis]]** (in its estimation half, [[Factor Analysis - Estimation and Rotation]]) instead *explains* the correlations by positing a smaller number of latent common factors; **[[Hierarchical Cluster Analysis]]** and **[[Non-Hierarchical Cluster Analysis (K-Means and K-Medoids)|Non-Hierarchical Cluster Analysis]]** group the *individuals* rather than the variables, using the same distance measures from earlier in the module; and **[[Time Series - Stationarity and Forecast Accuracy|Time Series analysis]]** (continued in [[Time Series - Trend and Seasonal Decomposition]]) treats a single variable observed repeatedly over time as a special interdependence structure (autocorrelation) rather than a cross-section.
+With that foundation in place, Módulo I teaches four families of interdependence technique, each answering a different question about the same correlated data matrix: **[[Principal Component Analysis]]** re-expresses $p$ correlated variables as $p$ uncorrelated linear combinations ordered by variance, to *reduce dimensionality*; **[[Factor Analysis - The Orthogonal Factor Model|Factor Analysis]]** (in its estimation half, [[Factor Analysis - Estimation and Rotation]]) instead *explains* the correlations by positing a smaller number of latent common factors; **[[Hierarchical Cluster Analysis]]** and **[[Non-Hierarchical Cluster Analysis (K-Means and K-Medoids)|Non-Hierarchical Cluster Analysis]]** group the *individuals* rather than the variables, using the same distance measures from earlier in the module; and **[[Time Series|Time Series analysis]] (stationarity via the [[Dickey-Fuller Test]], forecasting with [[Smoothing Forecasting Methods]] scored by [[Forecast Accuracy Measures]])** (continued in [[Time Series - Trend and Seasonal Decomposition]]) treats a single variable observed repeatedly over time as a special interdependence structure (autocorrelation) rather than a cross-section.
 
 **Módulo II** pivots to dependence: **[[Simple Linear Regression and Least Squares]]** and its generalization **[[Multiple Linear Regression]]** model a continuous response as a linear function of predictors, with **[[Model Selection Criteria for Regression]]** (AIC/BIC/HQC, forward/backward/stepwise selection) choosing among competing models and **[[Regression Diagnostics - Outliers and Influential Observations]]** checking whether any single observation is distorting the fit. **[[One-Way ANOVA]]** is the dependence technique for a *categorical* predictor (comparing means across groups), and **[[Confidence and Prediction Intervals in Regression]]** quantifies the uncertainty around a fitted regression's coefficients and its predictions. Finally **[[Linear Discriminant Analysis]]** closes the dependence half exactly where the syllabus places it — "Modelos Discriminantes" — using a *categorical* response the way regression uses a continuous one, and is the natural technique to validate a cluster analysis's groupings after the fact.
 
@@ -82,7 +82,11 @@ Throughout, **[[Matrix Algebra Foundations for Multivariate Analysis]]** is the 
 - [[Non-Hierarchical Cluster Analysis (K-Means and K-Medoids)]]
 
 ### Módulo I, Unit 6 — Time series
-- [[Time Series - Stationarity and Forecast Accuracy]]
+- [[Time Series]]
+- [[Dickey-Fuller Test]]
+- [[Forecast Accuracy Measures]]
+- [[Smoothing Forecasting Methods]]
+- [[Exponential Smoothing]]
 - [[Time Series - Trend and Seasonal Decomposition]]
 
 ### Módulo II — Dependence relations
@@ -142,7 +146,7 @@ Throughout, **[[Matrix Algebra Foundations for Multivariate Analysis]]** is the 
 
 [One-Way ANOVA]  (categorical-predictor analogue of regression; shares the residual/F-test machinery)
 
-[Time Series: Stationarity and Forecast Accuracy] ──> [Time Series: Trend and Seasonal Decomposition]
+[Time Series: Stationarity, Smoothing and Forecast Accuracy] ──> [Time Series: Trend and Seasonal Decomposition]
 ```
 
 ---
