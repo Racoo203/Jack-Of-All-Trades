@@ -1,0 +1,40 @@
+/* Domain colours for the file explorer.
+   Same palette as the graph-view colour groups in .obsidian/graph.json,
+   so a folder in the sidebar and its nodes in the graph read as one colour.
+   Cool hues = maths / probability / stochastic; warm = decisions (optimization, RL);
+   green = finance; purple = ML; lime = security; brown = CS; white = MOCs. */
+body {
+  --dom-00: #FFFFFF;
+  --dom-01: #5C6BC0;
+  --dom-02: #29B6F6;
+  --dom-03: #26A69A;
+  --dom-04: #FFA726;
+  --dom-05: #EF5350;
+  --dom-06: #AB47BC;
+  --dom-07: #66BB6A;
+  --dom-08: #D4E157;
+  --dom-09: #A1887F;
+}
+.theme-light { --dom-00: #444444; }
+
+.nav-folder-title[data-path^="00 "] { --dom: var(--dom-00); }
+.nav-folder-title[data-path^="01 "] { --dom: var(--dom-01); }
+.nav-folder-title[data-path^="02 "] { --dom: var(--dom-02); }
+.nav-folder-title[data-path^="03 "] { --dom: var(--dom-03); }
+.nav-folder-title[data-path^="04 "] { --dom: var(--dom-04); }
+.nav-folder-title[data-path^="05 "] { --dom: var(--dom-05); }
+.nav-folder-title[data-path^="06 "] { --dom: var(--dom-06); }
+.nav-folder-title[data-path^="07 "] { --dom: var(--dom-07); }
+.nav-folder-title[data-path^="08 "] { --dom: var(--dom-08); }
+.nav-folder-title[data-path^="09 "] { --dom: var(--dom-09); }
+
+/* Top-level domain folders: coloured text + left bar */
+.nav-folder-title[data-path^="0"]:not([data-path*="/"]) {
+  color: var(--dom);
+  font-weight: 600;
+  border-left: 3px solid var(--dom);
+}
+/* Sub-folders: thinner, softer bar in the same colour; text stays readable */
+.nav-folder-title[data-path^="0"][data-path*="/"] {
+  border-left: 2px solid color-mix(in srgb, var(--dom) 50%, transparent);
+}
