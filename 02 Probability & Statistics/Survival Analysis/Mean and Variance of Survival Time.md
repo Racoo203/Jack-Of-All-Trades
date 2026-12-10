@@ -2,7 +2,9 @@
 title: "Mean and Variance of Survival Time"
 domain: Probability & Statistics
 course: Survival Analysis
-unit: "Chapter 1 - Concept of survival models"
+course_code: "MA216"
+course_name: "Survival Analysis"
+course_unit: "Chapter 1 - Concept of survival models"
 level: MSc
 status: drafted
 confidence: 0

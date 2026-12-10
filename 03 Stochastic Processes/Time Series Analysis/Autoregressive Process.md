@@ -1,8 +1,9 @@
 ---
 title: Autoregressive Process
 domain: Stochastic Processes
-course: Stochastic Processes
-unit: Time Series Analysis
+course: "Time Series Analysis"
+course_code: "MA319"
+course_name: "Stochastic Processes"
 level: MSc
 status: seeding
 confidence: 0

@@ -13,6 +13,32 @@ tags:
   - control-theory
   - nonlinear-optimization
 ---
+## Where the notes live
+
+The vault is filed by concept, not by course. Every note from this course carries `course_code: MA2008B` in its frontmatter (plus `course_name`, and `course_unit` where the course had chapters), so this page is the course index. Concept folders holding its notes:
+
+- `01 Mathematical Foundations/Integral Transforms/` (4)
+- `04 Optimization & Control/Control Theory/` (17)
+- `04 Optimization & Control/Nonlinear Programming/` (17)
+- `04 Optimization & Control/Optimal Control/` (2)
+
+```base
+views:
+  - type: table
+    name: "MA2008B notes"
+    filters:
+      and:
+        - 'note.course_code == "MA2008B"'
+    groupBy:
+      property: note.course
+      direction: ASC
+    order:
+      - file.name
+      - note.unit
+      - note.status
+      - note.course_unit
+```
+
 ## Concept narrative
 
 MA2008B (Tec de Monterrey, 2025, group 601) is two courses stitched together by one idea: **a dynamic system is something you can model, analyze, and then optimize**. The syllabus (Ogata, *Modern Control Engineering*, as the main textbook) runs in three movements, each taught by a different professor.

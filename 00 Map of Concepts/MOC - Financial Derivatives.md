@@ -1,6 +1,7 @@
 ---
 subject: Financial Derivatives
 type: MOC
+course_code: MA320
 exam_date: 2026-05-22
 status: drafted
 confidence: 0
@@ -10,6 +11,34 @@ tags:
   - financial-derivatives
 domain: Finance & Markets
 ---
+## Where the notes live
+
+The vault is filed by concept, not by course. Every note from this course carries `course_code: MA320` in its frontmatter (plus `course_name`, and `course_unit` where the course had chapters), so this page is the course index. Concept folders holding its notes:
+
+- `03 Stochastic Processes/Stochastic Calculus/` (6)
+- `07 Finance & Markets/Credit Risk/` (3)
+- `07 Finance & Markets/Derivatives/` (16)
+- `07 Finance & Markets/Financial Markets/` (3)
+- `07 Finance & Markets/Interest Rate Models/` (4)
+- `07 Finance & Markets/Option Pricing/` (15)
+
+```base
+views:
+  - type: table
+    name: "MA320 notes"
+    filters:
+      and:
+        - 'note.course_code == "MA320"'
+    groupBy:
+      property: note.course
+      direction: ASC
+    order:
+      - file.name
+      - note.unit
+      - note.status
+      - note.course_unit
+```
+
 ## Concept narrative
 
 > This course (MA320, Financial Derivatives, University of Essex) builds a single pricing machine — no-arbitrage plus replication — and applies it to every derivative contract it meets. It opens with the probabilistic scaffolding (Chapters 1–3): the [[Normal distribution]] and [[Lognormal distribution]] that describe share prices, [[Brownian motion]] and [[Geometric Brownian Motion]] as the driving noise, and the [[Itô Integral]] / [[Ito's Lemma|Itô's Lemma]] toolkit needed to differentiate functions of a random process. Chapter 4 introduces the actual instruments — [[Forward contract]], [[Future contract]], [[Call option]], [[Put option]], [[American Options]], [[Swap contract]] — and the one idea that prices all of them: the [[No-arbitrage principle]].

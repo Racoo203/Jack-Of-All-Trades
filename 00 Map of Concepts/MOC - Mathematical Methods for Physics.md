@@ -13,15 +13,41 @@ tags:
   - complex-analysis
   - integral-transforms
 ---
+## Where the notes live
+
+The vault is filed by concept, not by course. Every note from this course carries `course_code: F1009` in its frontmatter (plus `course_name`, and `course_unit` where the course had chapters), so this page is the course index. Concept folders holding its notes:
+
+- `01 Mathematical Foundations/Complex Analysis/` (9)
+- `01 Mathematical Foundations/Integral Transforms/` (3)
+- `01 Mathematical Foundations/Linear Algebra/` (1)
+- `01 Mathematical Foundations/Vector Calculus/` (11)
+
+```base
+views:
+  - type: table
+    name: "F1009 notes"
+    filters:
+      and:
+        - 'note.course_code == "F1009"'
+    groupBy:
+      property: note.course
+      direction: ASC
+    order:
+      - file.name
+      - note.unit
+      - note.status
+      - note.course_unit
+```
+
 ## Concept narrative
 
-F1009 (Tecnológico de Monterrey, Aug–Dec 2023) collects the mathematical tools of classical mechanics, fluids, electromagnetism and quantum mechanics in three blocks. Unlike most course MOCs in this vault, its notes do not live in a course folder: they are filed by concept under `01 Mathematical Foundations/Vector Calculus`, `Complex Analysis` and `Integral Transforms`, and this page is the course's index into them (every note carries `course_code: F1009`).
+F1009 (Tecnológico de Monterrey, Aug–Dec 2023) collects the mathematical tools of classical mechanics, fluids, electromagnetism and quantum mechanics in three blocks. Like every course in this vault, its notes are filed by concept under `01 Mathematical Foundations/Vector Calculus`, `Complex Analysis` and `Integral Transforms`, and this page is the course's index into them (every note carries `course_code: F1009`).
 
 **Block 1: vector analysis.** Fields are scalar or vector functions of position. The [[Cross Product]] (with the Levi-Civita symbol) and the three differential operators ([[Gradient]], [[Divergence]], [[Curl]]) describe them locally. A [[Line Integral]] measures work or circulation along a curve, and a [[Surface Integral]] measures flux through a surface. The three integral theorems all say "integral of a derivative over a region = integral over its boundary": [[Green's Theorem]] (plane), [[Stokes' Theorem]] (surfaces) and the [[Divergence Theorem]] (solids). The [[Helmholtz Decomposition]] says that a field's divergence and curl, together with its boundary behaviour, determine the field. Homework 2 rebuilt the operators in [[Curvilinear Coordinates]] (cylindrical, spherical) from the Jacobian and scale factors.
 
 **Block 2: complex variable.** [[Complex Numbers]] in polar form make powers and roots easy, and the [[Complex Exponential and Logarithm]] extend $e^x$ and $\ln x$ to $\mathbb{C}$ at the price of multivaluedness (branches). A [[Holomorphic Function]] (Cauchy–Riemann equations) is extremely rigid: [[Cauchy's Integral Theorem]] makes closed-contour integrals vanish, and [[Cauchy's Integral Formula]] recovers values and all derivatives from boundary data. Near singularities a function has a [[Laurent Series]], whose $1/(z-z_0)$ coefficient is the residue, and the [[Residue Theorem]] turns contour integrals into sums of residues. The [[Argument Principle]] counts zeros minus poles, which underlies the Nyquist criterion. [[Conformal Mapping]] (angle-preserving holomorphic maps) was the problem situation: replicating least-squares conformal brain mapping.
 
-**Block 3: integral transforms.** In the space of square-integrable functions (a [[Normed Vector Space]] with an inner product), [[Fourier Series]] are orthogonal projections onto trigonometric polynomials. Letting the period grow gives the [[Fourier Transform]], and sampling gives the [[Discrete Fourier Transform]]. The [[Laplace Transform]] (filed under Non-linear Optimization) turns linear ODE initial-value problems into algebra, and the [[Unit Step and Dirac Delta Functions|Dirac delta]] models impulses.
+**Block 3: integral transforms.** In the space of square-integrable functions (a [[Normed Vector Space]] with an inner product), [[Fourier Series]] are orthogonal projections onto trigonometric polynomials. Letting the period grow gives the [[Fourier Transform]], and sampling gives the [[Discrete Fourier Transform]]. The [[Laplace Transform]] (taught in MA2008B, now filed under `Integral Transforms/Laplace Transform`) turns linear ODE initial-value problems into algebra, and the [[Unit Step and Dirac Delta Functions|Dirac delta]] models impulses.
 
 ## Concept map
 
@@ -116,5 +142,5 @@ From the formula sheets, homeworks and the integrating exam:
 - [ ] Sources: no lecture notes for blocks 1–2 in the download (the course pointed to Marsden & Tromba, *Vector Calculus* 3e, and MIT OCW 18.04 for complex variables). Theory is canonical in the course's notation; check against your own notes if you kept them.
 - [ ] The situation-problem paper (least-squares conformal brain mapping) is only a link; [[Conformal Mapping]] covers the idea, not the paper's algorithm.
 - [ ] Not ingested in detail: the Marsden exercise list (T3), the DFT sample data in T5.
-- [ ] Layout: these notes are the first filed in concept folders instead of a course folder. Decide whether to keep this layout vault-wide.
+- [x] Layout: these notes were the first filed in concept folders. Raúl kept the layout vault-wide (2026-12-10); every other course was migrated the same day.
 - [ ] [[Distribution (Generalized Function)]] (red link from the delta note) not created; the delta is treated informally here.

@@ -2,6 +2,8 @@
 title: "Diagonalization"
 domain: "Mathematical Foundations"
 course: "Linear Algebra"
+course_code: "MA1036"
+course_name: "Linear Algebra"
 unit: "Eigen Theory"
 level: BSc
 status: drafted

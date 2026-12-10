@@ -14,6 +14,31 @@ tags:
   - cryptography
   - number-theory
 ---
+## Where the notes live
+
+The vault is filed by concept, not by course. Every note from this course carries `course_code: MA2006B` in its frontmatter (plus `course_name`, and `course_unit` where the course had chapters), so this page is the course index. Concept folders holding its notes:
+
+- `01 Mathematical Foundations/Abstract Algebra/` (11)
+- `01 Mathematical Foundations/Number Theory/` (7)
+- `08 Cybersecurity/Cryptography/` (11)
+
+```base
+views:
+  - type: table
+    name: "MA2006B notes"
+    filters:
+      and:
+        - 'note.course_code == "MA2006B"'
+    groupBy:
+      property: note.course
+      direction: ASC
+    order:
+      - file.name
+      - note.unit
+      - note.status
+      - note.course_unit
+```
+
 ## Concept narrative
 
 MA2006B (Tecnológico de Monterrey) is a two-half course: **Module I** builds the abstract-algebra toolkit — [[Congruence Relation|modular arithmetic]] and [[Group (Definition)|group theory]] — and **Modules II–III** spend that toolkit on public-key cryptography, first over $(\mathbb{Z}/p\mathbb{Z})^*$ and then over elliptic curves. The throughline is that every cryptosystem in the course is "hard to invert, easy to verify" precisely because of a group-theoretic fact: it's cheap to compute $g^k$ (or $kP$) but expensive to recover $k$ from it.

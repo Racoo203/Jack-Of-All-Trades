@@ -2,6 +2,7 @@
 title: "Cauchy's Integral Theorem"
 domain: "Mathematical Foundations"
 course: "Complex Analysis"
+course_name: "Mathematical Methods for Physics"
 unit: "Complex Integration"
 course_code: "F1009"
 level: BSc

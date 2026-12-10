@@ -1,8 +1,9 @@
 ---
 title: Discrete-Time Markov Chain
 domain: Stochastic Processes
-course: Stochastic Processes
-unit: Discrete-Time Markov Chains
+course: "Discrete-Time Markov Chains"
+course_code: "MA319"
+course_name: "Stochastic Processes"
 level: MSc
 status: seeding
 confidence: 0

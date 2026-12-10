@@ -1,6 +1,7 @@
 ---
 subject: Stochastic Processes
 type: MOC
+course_code: MA319
 exam_date: 2026-05-13
 status: seeding
 confidence: 1
@@ -10,6 +11,36 @@ tags:
   - stochastic-processes
 domain: Stochastic Processes
 ---
+## Where the notes live
+
+The vault is filed by concept, not by course. Every note from this course carries `course_code: MA319` in its frontmatter (plus `course_name`, and `course_unit` where the course had chapters), so this page is the course index. Concept folders holding its notes:
+
+- `03 Stochastic Processes/Continuous-Time & Jump Processes/` (7)
+- `03 Stochastic Processes/Discrete-Time Markov Chains/` (7)
+- `03 Stochastic Processes/Foundations & Random Walks/` (17)
+- `03 Stochastic Processes/Martingales/` (4)
+- `03 Stochastic Processes/State Classification & Periodicity/` (5)
+- `03 Stochastic Processes/Stochastic Calculus/` (3)
+- `03 Stochastic Processes/Time Series Analysis/` (8)
+- `07 Finance & Markets/Actuarial Science/` (1)
+
+```base
+views:
+  - type: table
+    name: "MA319 notes"
+    filters:
+      and:
+        - 'note.course_code == "MA319"'
+    groupBy:
+      property: note.course
+      direction: ASC
+    order:
+      - file.name
+      - note.unit
+      - note.status
+      - note.course_unit
+```
+
 ## Concept narrative
 
 The course begins by defining **stochastic processes** through their time and space dimensions (discrete vs. continuous) and the nature of their **increments** (stationary and independent). The **Simple Random Walk (SRW)** serves as the primary example, introducing core properties like time and spatial **homogeneity** and the **Gambler's Ruin** problem, which is solved via a **second order difference equation** — a technique reused throughout the course. Chapter 1 also introduces a family of named example processes built from these primitives: **counting processes**, **renewal processes**, the **surplus (Cramér–Lundberg) process**, **martingales**, **Brownian motion**, and **geometric Brownian motion**.

@@ -2,6 +2,7 @@
 title: "Fourier Transform"
 domain: "Mathematical Foundations"
 course: "Integral Transforms"
+course_name: "Mathematical Methods for Physics"
 unit: "Fourier Analysis"
 course_code: "F1009"
 level: BSc

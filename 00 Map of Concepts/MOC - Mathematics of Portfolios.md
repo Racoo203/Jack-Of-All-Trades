@@ -10,6 +10,33 @@ tags:
   - exam
 domain: Finance & Markets
 ---
+## Where the notes live
+
+The vault is filed by concept, not by course. Every note from this course carries `course_code: MA311` in its frontmatter (plus `course_name`, and `course_unit` where the course had chapters), so this page is the course index. Concept folders holding its notes:
+
+- `07 Finance & Markets/Actuarial Science/` (7)
+- `07 Finance & Markets/Asset Pricing/` (7)
+- `07 Finance & Markets/Portfolio Theory/` (13)
+- `07 Finance & Markets/Risk Measures/` (5)
+- `07 Finance & Markets/Utility Theory/` (8)
+
+```base
+views:
+  - type: table
+    name: "MA311 notes"
+    filters:
+      and:
+        - 'note.course_code == "MA311"'
+    groupBy:
+      property: note.course
+      direction: ASC
+    order:
+      - file.name
+      - note.unit
+      - note.status
+      - note.course_unit
+```
+
 ## Concept narrative
 
 %% Write 4–6 lines in your own words. How do these ideas build on each other? This paragraph is the most important section for Smart Connections queries — prose outperforms bullet lists. %%

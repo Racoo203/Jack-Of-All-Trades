@@ -1,8 +1,9 @@
 ---
 title: Random Walk
 domain: Stochastic Processes
-course: Stochastic Processes
-unit: Foundations & Random Walks
+course: "Foundations & Random Walks"
+course_code: "MA319"
+course_name: "Stochastic Processes"
 level: MSc
 status: seeding
 confidence: 0

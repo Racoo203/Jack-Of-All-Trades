@@ -13,6 +13,34 @@ tags:
   - stochastic-optimization
   - control-theory
 ---
+## Where the notes live
+
+The vault is filed by concept, not by course. Every note from this course carries `course_code: MA2004B` in its frontmatter (plus `course_name`, and `course_unit` where the course had chapters), so this page is the course index. Concept folders holding its notes:
+
+- `02 Probability & Statistics/Stochastic Simulation/` (8)
+- `03 Stochastic Processes/Discrete-Time Markov Chains/` (3)
+- `03 Stochastic Processes/Queueing Theory/` (8)
+- `04 Optimization & Control/Decision Analysis/` (8)
+- `04 Optimization & Control/Mathematical Modeling/` (1)
+- `04 Optimization & Control/Stochastic Programming/` (3)
+
+```base
+views:
+  - type: table
+    name: "MA2004B notes"
+    filters:
+      and:
+        - 'note.course_code == "MA2004B"'
+    groupBy:
+      property: note.course
+      direction: ASC
+    order:
+      - file.name
+      - note.unit
+      - note.status
+      - note.course_unit
+```
+
 ## Concept narrative
 
 MA2004B is Tec de Monterrey's undergraduate course on decision-making and modeling under uncertainty, and it stitches together four largely independent toolkits rather than building one continuous theory. It opens with **applied [[Discrete-Time Markov Chain|Markov chains]]**: given a transition matrix, classify states, decide whether the chain is **ergodic**, and compute its long-run behavior either by solving $\pi = \pi P$ directly or, more distinctively for this course, by taking the **spectral decomposition** $P = Q\Lambda Q^{-1}$ and isolating the eigenvalue-1 term as $n \to \infty$. The second thread is classical **decision analysis**: given a payoff matrix over alternatives and states of nature, choose an action under *uncertainty* (no probabilities — Laplace, Wald, Maximax, Savage) or under *risk* (probabilities known — expected monetary value, [[Expected Value of Perfect Information]], [[Expected Opportunity Loss]]). This escalates into genuine **two-stage stochastic programming**: the canonical farmer's problem shows how a first-stage decision (planting areas) must be fixed before uncertainty (crop yield) resolves, how the extensive form encodes recourse decisions per scenario, and how [[Value of the Stochastic Solution|VSS]] and EVPI quantify what modeling the uncertainty is actually worth — extended to a risk-averse, mean-risk objective for an international sourcing problem. The third thread is **discrete-event simulation**: the [[Problem-Solving Cycle for Mathematical Modeling|problem-solving cycle]] frames simulation as one modeling strategy among several, the [[Monte Carlo Method]] is motivated rigorously via the Law of Large Numbers and Central Limit Theorem, and a full unit on **[[Pseudorandom Number Generator|pseudorandom number generation]]** (mid-square, mid-product, linear/multiplicative congruential generators, and the statistical tests used to validate them) supplies the raw uniforms that drive it. Finally, **[[Queueing System|queueing theory]]** ties several earlier threads together: a queue's state (number of customers present) evolves as a birth-death Markov chain, its steady-state probabilities are found exactly the way the first unit found $\pi$, and simulation is the fallback whenever the arrival/service assumptions ($M/M/\cdot$) don't hold in closed form. Across the whole course the recurring meta-lesson, made explicit in the farmer's problem, is that a model built on point estimates (expected values) systematically differs from — and is dominated by — a model that explicitly represents the scenarios.

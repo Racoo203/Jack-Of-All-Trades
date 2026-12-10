@@ -2,7 +2,9 @@
 title: "Time-Varying Covariates and Stratified Cox Models"
 domain: Probability & Statistics
 course: Survival Analysis
-unit: "PGT Lectures"
+course_code: "MA216"
+course_name: "Survival Analysis"
+course_unit: "PGT Lectures"
 level: MSc
 status: drafted
 confidence: 0

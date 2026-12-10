@@ -2,7 +2,9 @@
 title: "Cox Proportional Hazards Model"
 domain: Probability & Statistics
 course: Survival Analysis
-unit: "Chapter 5 - The proportional hazard model"
+course_code: "MA216"
+course_name: "Survival Analysis"
+course_unit: "Chapter 5 - The proportional hazard model"
 level: MSc
 status: drafted
 confidence: 0

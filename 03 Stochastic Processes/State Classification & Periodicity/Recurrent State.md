@@ -1,8 +1,9 @@
 ---
 title: Recurrent State
 domain: Stochastic Processes
-course: Stochastic Processes
-unit: State Classification & Periodicity
+course: "State Classification & Periodicity"
+course_code: "MA319"
+course_name: "Stochastic Processes"
 level: MSc
 status: seeding
 confidence: 0

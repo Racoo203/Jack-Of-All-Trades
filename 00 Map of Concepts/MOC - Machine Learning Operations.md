@@ -1,11 +1,17 @@
 ---
 subject: Machine Learning Operations
 type: MOC
+course_code: MA3001B
 status: drafted
 confidence: 0
 tags:
   - moc
+domain: Computer Science & Data Engineering
 ---
+## Where the notes live
+
+Course code `MA3001B` (final-semester MLOps module). Notes live by concept under `09 Computer Science & Data Engineering/MLOps/`.
+
 **Microsoft Certified: Machine Learning Operations Engineer Associate.** Demonstrate skills setting up infrastructure for machine learning operations (MLOps) and generative AI operations (GenAIOps) solutions on Azure, together referred to as AI operations (AIOps).
 
 As a candidate for this Microsoft Certification, you should have subject matter expertise in setting up infrastructure for machine learning operations (MLOps) and generative AI operations (GenAIOps) solutions on Azure, together referred to as AI operations (AIOps). You need experience training, optimizing, deploying, and maintaining traditional machine learning models by using Azure Machine Learning, in addition to experience deploying, evaluating, monitoring, and optimizing generative AI applications and agents by using Microsoft Foundry.

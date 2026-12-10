@@ -2,6 +2,8 @@
 title: "Orthonormal Basis"
 domain: "Mathematical Foundations"
 course: "Linear Algebra"
+course_code: "MA1036"
+course_name: "Linear Algebra"
 unit: "Inner Product and Orthogonality"
 level: BSc
 status: drafted

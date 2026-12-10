@@ -3,7 +3,7 @@ subject: Multivariate Data Analysis
 type: MOC
 course_code: MA2003B
 course_name_es: "Aplicación de Métodos Multivariados en Ciencia de Datos"
-domain: Machine Learning & AI
+domain: Probability & Statistics
 level: BSc
 status: drafted
 confidence: 0
@@ -12,6 +12,33 @@ tags:
   - exam
   - multivariate-data-analysis
 ---
+## Where the notes live
+
+The vault is filed by concept, not by course. Every note from this course carries `course_code: MA2003B` in its frontmatter (plus `course_name`, and `course_unit` where the course had chapters), so this page is the course index. Concept folders holding its notes:
+
+- `02 Probability & Statistics/Linear Models/` (6)
+- `02 Probability & Statistics/Multivariate Statistics/` (15)
+- `02 Probability & Statistics/Probability Theory/` (1)
+- `03 Stochastic Processes/Time Series Analysis/` (2)
+- `06 Machine Learning & AI/Machine Learning/` (3)
+
+```base
+views:
+  - type: table
+    name: "MA2003B notes"
+    filters:
+      and:
+        - 'note.course_code == "MA2003B"'
+    groupBy:
+      property: note.course
+      direction: ASC
+    order:
+      - file.name
+      - note.unit
+      - note.status
+      - note.course_unit
+```
+
 ## Concept narrative
 
 MA2003B (Tec de Monterrey) is taught as two back-to-back modules by two professors, and the course's own opening slide names the split explicitly: **Módulo I — Relaciones de Interdependencia** (Blanca R. Ruiz Hernández) and **Módulo II — Relaciones de Dependencia** (Rodolfo Fernández de Lara). That split is the organizing idea of the whole subject. In an interdependence analysis no variable is singled out as the one being explained — the goal is to describe the *structure* that a large set of correlated variables has, using nothing but their [[Data Matrix, Mean Vector, and Covariance Matrix|covariance/correlation structure]]. In a dependence analysis one variable (or a categorical grouping) *is* singled out, and the other variables are used to explain or predict it.

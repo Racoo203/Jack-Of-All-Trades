@@ -10,6 +10,31 @@ tags:
   - topological-data-analysis
 domain: Mathematical Foundations
 ---
+## Where the notes live
+
+The vault is filed by concept, not by course. Every note from this course carries `course_code: MA2007B` in its frontmatter (plus `course_name`, and `course_unit` where the course had chapters), so this page is the course index. Concept folders holding its notes:
+
+- `01 Mathematical Foundations/Algebraic Topology/` (11)
+- `01 Mathematical Foundations/Topological Data Analysis/` (9)
+- `01 Mathematical Foundations/Topology/` (18)
+
+```base
+views:
+  - type: table
+    name: "MA2007B notes"
+    filters:
+      and:
+        - 'note.course_code == "MA2007B"'
+    groupBy:
+      property: note.course
+      direction: ASC
+    order:
+      - file.name
+      - note.unit
+      - note.status
+      - note.course_unit
+```
+
 ## Concept narrative
 
 The course builds Topological Data Analysis (TDA) from the ground up, in four movements. It starts from **geometry**: a [[Metric Space]] gives a dataset a notion of distance, and that distance shapes [[Balls and Spheres|balls, spheres]], and comparison tools between subsets ([[Hausdorff Distance]]) or between whole metric spaces ([[Gromov-Hausdorff Distance]]). It then strips the metric away to keep only the **topology**: a [[Topological Space]] is defined purely through open sets, metrics induce a [[Metric Topology]], and topologies can be compared as [[Coarser and Finer Topology|coarser or finer]]. [[Continuous Function (Topology)|Continuity]] and [[Homeomorphism|homeomorphisms]] let us decide when two spaces have "the same shape," and [[Closed Set and Closure|closedness]], [[Connectedness]], and [[Compactness]] are the three topological invariants used to tell spaces apart when no homeomorphism is in sight. Weaker equivalences — [[Embedding]], [[Isotopy]], and [[Homotopy and Homotopy Equivalence|homotopy]] — handle cases (the mug and the donut, a knot) where homeomorphism is too rigid or too hard to construct directly, and [[Quotient Space|quotient spaces]] show how "cutting and gluing" builds new shapes (torus, sphere, projective plane) out of old ones.

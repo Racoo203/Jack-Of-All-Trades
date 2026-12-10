@@ -2,6 +2,7 @@
 title: "Cross Product"
 domain: "Mathematical Foundations"
 course: "Vector Calculus"
+course_name: "Mathematical Methods for Physics"
 unit: "Differential Operators"
 course_code: "F1009"
 level: BSc

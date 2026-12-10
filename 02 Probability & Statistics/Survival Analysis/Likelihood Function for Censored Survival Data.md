@@ -2,7 +2,9 @@
 title: "Likelihood Function for Censored Survival Data"
 domain: Probability & Statistics
 course: Survival Analysis
-unit: "Chapter 3 - Curtate future lifetime, laws of mortality"
+course_code: "MA216"
+course_name: "Survival Analysis"
+course_unit: "Chapter 3 - Curtate future lifetime, laws of mortality"
 level: MSc
 status: drafted
 confidence: 0

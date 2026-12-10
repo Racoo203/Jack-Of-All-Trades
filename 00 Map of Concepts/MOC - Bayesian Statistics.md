@@ -1,6 +1,7 @@
 ---
 subject: Bayesian Statistics
 type: MOC
+course_code: MA318
 exam_date: 2026-06-04
 status: drafted
 confidence: 0
@@ -10,6 +11,32 @@ tags:
   - exam
 domain: Probability & Statistics
 ---
+## Where the notes live
+
+The vault is filed by concept, not by course. Every note from this course carries `course_code: MA318` in its frontmatter (plus `course_name`, and `course_unit` where the course had chapters), so this page is the course index. Concept folders holding its notes:
+
+- `02 Probability & Statistics/Bayesian Inference/` (19)
+- `02 Probability & Statistics/Probability Theory/` (5)
+- `02 Probability & Statistics/Statistical Inference/` (8)
+- `07 Finance & Markets/Actuarial Science/` (5)
+
+```base
+views:
+  - type: table
+    name: "MA318 notes"
+    filters:
+      and:
+        - 'note.course_code == "MA318"'
+    groupBy:
+      property: note.course
+      direction: ASC
+    order:
+      - file.name
+      - note.unit
+      - note.status
+      - note.course_unit
+```
+
 # Bayesian Statistics — Map of Content
 
 > This subject (MA318, taught by Dr Yanchun Bao) is about a single question asked two ways: given data and a statistical model, what do we believe about the unknown parameter — and how should that belief drive a decision? Classical statistics answers with point estimates and pre-data error control; Bayesian statistics answers by treating the parameter itself as random and updating a prior belief into a posterior belief via [[Bayes' theorem]]. The course builds from that single update rule up through decision theory, hypothesis testing, credibility (an actuarial application of exactly the same posterior-mean machinery), and finally the machinery needed to describe insurer solvency (compound risk models, ruin theory) and regression.

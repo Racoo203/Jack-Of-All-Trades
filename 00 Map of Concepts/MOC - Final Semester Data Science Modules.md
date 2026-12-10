@@ -1,7 +1,7 @@
 ---
 subject: Final Semester Data Science Modules
 type: MOC
-course_code: TBD
+course_code: MA3001B
 domain: multiple
 level: BSc
 status: seeding
@@ -11,6 +11,29 @@ tags:
   - final-semester
   - data-science
 ---
+## Where the notes live
+
+The vault is filed by concept, not by course. Every note from this course carries `course_code: MA3001B` in its frontmatter (plus `course_name`, and `course_unit` where the course had chapters), so this page is the course index. Concept folders holding its notes:
+
+- `09 Computer Science & Data Engineering/Data Structures and Algorithms/` (16)
+
+```base
+views:
+  - type: table
+    name: "MA3001B notes"
+    filters:
+      and:
+        - 'note.course_code == "MA3001B"'
+    groupBy:
+      property: note.course
+      direction: ASC
+    order:
+      - file.name
+      - note.unit
+      - note.status
+      - note.course_unit
+```
+
 > **Placeholder title.** Rename this file and set `course_code` once the official course name/code is confirmed — every note links to modules, not to this file's name, so renaming is safe.
 
 ## Concept narrative
@@ -23,7 +46,7 @@ Two modules are *reviews* of material already in the vault, so they extend exist
 
 | Module | Notes live in | Status |
 |---|---|---|
-| Topological Data Analysis Review | `01 Mathematical Foundations/Geometry and Topology for Data Science/` — see [[MOC - Geometry and Topology for Data Science]] | 38 notes drafted/seeding already (MA2007B); review module adds nothing new unless it covers topics outside MA2007B |
+| Topological Data Analysis Review | `01 Mathematical Foundations/Topology/`, `Algebraic Topology/`, `Topological Data Analysis/` — see [[MOC - Geometry and Topology for Data Science]] | 38 notes drafted/seeding already (MA2007B); review module adds nothing new unless it covers topics outside MA2007B |
 | Machine Learning Models Review | `06 Machine Learning & AI/Machine Learning/` | 1 empty stub ([[Regularization]]) — effectively unstarted |
 | Data Structures and Algorithms | `09 Computer Science & Data Engineering/Data Structures and Algorithms/` | 16 notes (9 drafted, 6 seeding, 1 empty) |
 | Databases & SQL | `09 Computer Science & Data Engineering/Databases & SQL/` | unstarted |
@@ -84,7 +107,7 @@ _Fill in once each module's assessment format is known (and whether the cumulati
 
 - [ ] Official course name and code for this class — rename this MOC and set `course_code`.
 - [ ] Module schedule: which modules are done, current, upcoming, and how each is assessed? Drives the population order.
-- [ ] Does the TDA Review module cover anything beyond MA2007B (e.g. persistence landscapes, vectorisations for ML)? If so, add notes to the existing course folder, not a new one.
+- [ ] Does the TDA Review module cover anything beyond MA2007B (e.g. persistence landscapes, vectorisations for ML)? If so, add notes to the matching concept folder (likely `01/Topological Data Analysis/`) with `course_code: MA3001B`.
 - [ ] **Correctness flags in existing DSA notes (not edited — check and fix):**
   - [[Universal Hashing]] states $P(h_{a,b}(x)=h_{a,b}(y)) = \tfrac1m$ with only $p>m$. The standard result is $\le \tfrac1m$ with $p \ge |U|$ (key-universe size) and $a \neq 0$ — [[Hashing Tables]] already states it that way, so the two notes disagree. Proof is still a placeholder.
   - [[Ordering Algorithms]]: "We say that $g(n)$ is of class $\mathcal{O}(g(n))$" should read $f(n)$.

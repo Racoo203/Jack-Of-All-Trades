@@ -2,6 +2,7 @@
 title: "Curvilinear Coordinates"
 domain: "Mathematical Foundations"
 course: "Vector Calculus"
+course_name: "Mathematical Methods for Physics"
 unit: "Coordinate Systems"
 course_code: "F1009"
 level: BSc

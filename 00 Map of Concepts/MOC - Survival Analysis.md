@@ -1,6 +1,7 @@
 ---
 subject: Survival Analysis
 type: MOC
+course_code: MA216
 exam_date: 2026-06-02
 status: drafted
 confidence: 0
@@ -10,6 +11,33 @@ tags:
   - survival-analysis
 domain: Probability & Statistics
 ---
+## Where the notes live
+
+The vault is filed by concept, not by course. Every note from this course carries `course_code: MA216` in its frontmatter (plus `course_name`, and `course_unit` where the course had chapters), so this page is the course index. Concept folders holding its notes:
+
+- `02 Probability & Statistics/Copulas and Dependence/` (5)
+- `02 Probability & Statistics/Extreme Value Theory/` (1)
+- `02 Probability & Statistics/Statistical Inference/` (2)
+- `02 Probability & Statistics/Survival Analysis/` (13)
+- `07 Finance & Markets/Actuarial Science/` (13)
+
+```base
+views:
+  - type: table
+    name: "MA216 notes"
+    filters:
+      and:
+        - 'note.course_code == "MA216"'
+    groupBy:
+      property: note.course
+      direction: ASC
+    order:
+      - file.name
+      - note.unit
+      - note.status
+      - note.course_unit
+```
+
 ## Concept narrative
 
 The course opens by formalising **survival time** as a positive random variable $T$, and builds the four equivalent descriptions of its distribution — the **[[Lifetime Function|cdf, pdf and survival function]]** and the **[[Hazard Function|hazard function]]** — before specialising to the actuarial setting via **[[Force of Mortality and Actuarial Notation|lifetime after age $x$, $T_x$, and actuarial notation]]** (${}_tp_x$, ${}_tq_x$, $\mu_x$). **[[Parametric Survival Models]]** (Exponential, Weibull, Log-normal) illustrate constant, monotone, and non-monotone hazard shapes. This machinery is then tabulated as a **[[Life Table]]**, with the **[[Uniform Distribution of Deaths (UDD)|UDD]]** assumption bridging exact and fractional ages, and **[[Curtate Future Lifetime]]** giving the discrete-time analogue used in practice. **[[Gompertz' Law|Gompertz' and Makeham's laws]]** provide closed-form mortality curves, and **[[Censoring in Survival Analysis|censoring]]** together with the general **[[Likelihood Function for Censored Survival Data|likelihood under censoring]]** sets up all subsequent estimation.

@@ -2,6 +2,8 @@
 title: "Linear Transformation"
 domain: "Mathematical Foundations"
 course: "Linear Algebra"
+course_code: "MA1036"
+course_name: "Linear Algebra"
 unit: "Linear Transformations"
 level: BSc
 status: drafted

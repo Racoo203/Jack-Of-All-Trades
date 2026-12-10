@@ -2,6 +2,7 @@
 title: "Complex Numbers"
 domain: "Mathematical Foundations"
 course: "Complex Analysis"
+course_name: "Mathematical Methods for Physics"
 unit: "Complex Functions"
 course_code: "F1009"
 level: BSc

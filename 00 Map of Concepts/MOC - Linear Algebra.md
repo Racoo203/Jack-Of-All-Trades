@@ -11,6 +11,29 @@ tags:
   - moc
   - linear-algebra
 ---
+## Where the notes live
+
+The vault is filed by concept, not by course. Every note from this course carries `course_code: MA1036` in its frontmatter (plus `course_name`, and `course_unit` where the course had chapters), so this page is the course index. Concept folders holding its notes:
+
+- `01 Mathematical Foundations/Linear Algebra/` (18)
+
+```base
+views:
+  - type: table
+    name: "MA1036 notes"
+    filters:
+      and:
+        - 'note.course_code == "MA1036"'
+    groupBy:
+      property: note.course
+      direction: ASC
+    order:
+      - file.name
+      - note.unit
+      - note.status
+      - note.course_unit
+```
+
 ## Concept narrative
 
 MA1036 (Tecnológico de Monterrey, 5-week block, 2023) takes the matrix algebra of its prerequisite (MA1030) and recasts it geometrically: vectors live in a [[Vector Space]], and the course asks which sets of vectors describe a space efficiently, how to measure lengths and angles in it, and how linear maps act on it. Its four modules build exactly the toolkit that later courses in this vault use without re-deriving: PCA (Multivariate), quadratic-form tests (Non-linear Optimization), spectral decompositions of transition matrices (Stochastic Optimization), state-space models (control).

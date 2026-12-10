@@ -1,6 +1,7 @@
 ---
 subject: Dynamic Programming & Reinforcement Learning
 type: MOC
+course_code: MA338
 exam_date: 2026-06-01
 status: drafted
 confidence: 0
@@ -10,6 +11,34 @@ tags:
   - dp-and-rl
 domain: Dynamic Programming & Reinforcement Learning
 ---
+## Where the notes live
+
+The vault is filed by concept, not by course. Every note from this course carries `course_code: MA338` in its frontmatter (plus `course_name`, and `course_unit` where the course had chapters), so this page is the course index. Concept folders holding its notes:
+
+- `05 Dynamic Programming & Reinforcement Learning/Dynamic Programming/` (7)
+- `05 Dynamic Programming & Reinforcement Learning/Exploration and Bandits/` (7)
+- `05 Dynamic Programming & Reinforcement Learning/Learning Theory/` (5)
+- `05 Dynamic Programming & Reinforcement Learning/Markov Decision Processes/` (11)
+- `05 Dynamic Programming & Reinforcement Learning/Reinforcement Learning/` (33)
+- `07 Finance & Markets/Algorithmic Trading/` (2)
+
+```base
+views:
+  - type: table
+    name: "MA338 notes"
+    filters:
+      and:
+        - 'note.course_code == "MA338"'
+    groupBy:
+      property: note.course
+      direction: ASC
+    order:
+      - file.name
+      - note.unit
+      - note.status
+      - note.course_unit
+```
+
 ## Concept narrative
 
 This domain is Essex's **MA338: Dynamic Programming and Reinforcement Learning** (Dr Felipe Maldonado), built directly on Sutton & Barto, *Reinforcement Learning: An Introduction* (2nd ed., 2018), plus a set of PGT-only "Special Topics" lectures. The module has two parts.
@@ -20,7 +49,7 @@ This domain is Essex's **MA338: Dynamic Programming and Reinforcement Learning**
 
 The **PGT Special Topics** lectures add four threads that don't fit the Part I/II split cleanly: reward shaping and policy invariance (Ng, Harada & Russell 1999), eligibility traces / TD(λ) as the backward-view counterpart of n-step methods, and a session on the DeepSeek-R1 paper as a case study of RL applied to LLM reasoning.
 
-Beyond the taught syllabus, this domain folder also holds a broader personal reference layer of RL theory that MA338 itself does not cover but that is standard in the wider literature and directly useful for Raúl's own quant-research interests (RL in finance, PAC-MDP theory): regret and sample-complexity analysis for bandits and MDPs (UCB, Thompson sampling, [[Regret Analysis]]), theoretical tabular-exploration algorithms ([[Algorithms/R-MAX|R-MAX]], [[Algorithms/Model-based Interval Estimation (MBIE)|MBIE]], [[Algorithms/MoRmax|MoRmax]], [[Algorithms/Upper-Confidence Fixed-Horizon (UCFH)|UCFH]], [[Algorithms/Upper Bounding the Expected Next State Value (UBEV)|UBEV]]), function-approximation-with-guarantees algorithms ([[Algorithms/Least-Squares Value Iteration (LSVI)|LSVI]], [[Algorithms/MatrixRL|MatrixRL]]), entropy-regularised control ([[Algorithms/G-learning|G-learning]], [[Algorithms/Soft-Q-learning|Soft Q-learning]]), continuous-control policy-gradient algorithms ([[Algorithms/DDPG|DDPG]], [[Algorithms/Proximal Policy Optimization|PPO]], [[Algorithms/Trust Region Policy Optimization|TRPO]]), classical optimal control ([[Linear-quadratic regulator (LQR)|LQR]], [[Hamilton-Jacobi-Bellman equation|HJB]], [[Multi-agent LQ]]), [[Inverse Reinforcement Learning]], and RL-for-portfolio-management building blocks ([[Ensemble of Identical Independent Evaluators (EIIE)]], [[Differential Sharpe ratio]]) that connect straight to the `investment-automation` project. These are flagged in the concept map below and are **not** MA338-assessed content — they are canonical literature results, drafted from general knowledge rather than grounded in the course slides.
+Beyond the taught syllabus, this domain folder also holds a broader personal reference layer of RL theory that MA338 itself does not cover but that is standard in the wider literature and directly useful for Raúl's own quant-research interests (RL in finance, PAC-MDP theory): regret and sample-complexity analysis for bandits and MDPs (UCB, Thompson sampling, [[Regret Analysis]]), theoretical tabular-exploration algorithms ([[R-MAX|R-MAX]], [[Model-based Interval Estimation (MBIE)|MBIE]], [[MoRmax|MoRmax]], [[Upper-Confidence Fixed-Horizon (UCFH)|UCFH]], [[Upper Bounding the Expected Next State Value (UBEV)|UBEV]]), function-approximation-with-guarantees algorithms ([[Least-Squares Value Iteration (LSVI)|LSVI]], [[MatrixRL|MatrixRL]]), entropy-regularised control ([[G-learning|G-learning]], [[Soft-Q-learning|Soft Q-learning]]), continuous-control policy-gradient algorithms ([[DDPG|DDPG]], [[Proximal Policy Optimization|PPO]], [[Trust Region Policy Optimization|TRPO]]), classical optimal control ([[Linear-quadratic regulator (LQR)|LQR]], [[Hamilton-Jacobi-Bellman equation|HJB]], [[Multi-agent LQ]]), [[Inverse Reinforcement Learning]], and RL-for-portfolio-management building blocks ([[Ensemble of Identical Independent Evaluators (EIIE)]], [[Differential Sharpe ratio]]) that connect straight to the `investment-automation` project. These are flagged in the concept map below and are **not** MA338-assessed content — they are canonical literature results, drafted from general knowledge rather than grounded in the course slides.
 
 ## Concept map
 
@@ -57,11 +86,11 @@ Beyond the taught syllabus, this domain folder also holds a broader personal ref
 
 ### Unit 6 — Temporal-Difference Learning (Lecture 5)
 - [[Temporal-Difference Learning]] — TD(0), TD error
-- [[Algorithms/SARSA|SARSA]] (on-policy TD control)
-- [[Algorithms/Q-learning|Q-learning]] (off-policy TD control)
+- [[SARSA|SARSA]] (on-policy TD control)
+- [[Q-learning|Q-learning]] (off-policy TD control)
 
 ### Unit 7 — n-step Bootstrapping & Planning (Lecture 6)
-- [[Algorithms/n-step SARSA|n-step SARSA]] — n-step return, spectrum between TD(0) and MC
+- [[n-step SARSA|n-step SARSA]] — n-step return, spectrum between TD(0) and MC
 - Monte Carlo Tree Search (Selection/Expansion/Simulation/Backup, UCT) — see [[Multi-armed bandits]] for the UCB connection
 
 ### PGT — Reward Shaping (Lecture I-PGT)
@@ -69,28 +98,28 @@ Beyond the taught syllabus, this domain folder also holds a broader personal ref
 
 ### PGT — Eligibility Traces (Lectures III–IV PGT)
 - λ-return, forward vs backward view
-- [[Algorithms/SARSA(lambda)|SARSA(λ)]] — eligibility traces, TD(λ)
+- [[SARSA(lambda)|SARSA(λ)]] — eligibility traces, TD(λ)
 
 ### Unit 8 — Value Function Approximation (Lectures 7–8)
 - [[Linear MDPs & Linear Functional Approximation]] — feature vectors, SGD, semi-gradient methods
 - [[Nonlinear Functional Approximation]] — the Deadly Triad, Bellman residual gradient
-- [[Algorithms/Deep Q-Network|Deep Q-Network (DQN)]], [[Algorithms/Double Deep Q-Network|Double DQN]] — experience replay, target networks
+- [[Deep Q-Network|Deep Q-Network (DQN)]], [[Double Deep Q-Network|Double DQN]] — experience replay, target networks
 
 ### Unit 9 — Policy Gradient Methods (Lecture 8)
 - [[Policy Gradient Theorem]]
-- [[Algorithms/REINFORCE|REINFORCE]], REINFORCE with baseline
-- [[Algorithms/Actor-Critic|Actor–Critic]] methods
+- [[REINFORCE|REINFORCE]], REINFORCE with baseline
+- [[Actor-Critic|Actor–Critic]] methods
 
 ### Unit 10 — Deep Reinforcement Learning (Lecture 10)
 - [[Deep Reinforcement Learning]] — convergence/divergence with linear vs nonlinear approximation, off-policy divergence example, neural network basics, DQN, Double DQN
 
 ### Reference layer — theoretical RL & continuous control *(not MA338-assessed; canonical literature)*
-- [[Algorithms/R-MAX|R-MAX]], [[Algorithms/Model-based Interval Estimation (MBIE)|MBIE]], [[Algorithms/MoRmax|MoRmax]] — PAC-MDP tabular exploration
-- [[Algorithms/Upper-Confidence Fixed-Horizon (UCFH)|UCFH]], [[Algorithms/Upper Bounding the Expected Next State Value (UBEV)|UBEV]] — regret/PAC bounds for episodic MDPs
-- [[Algorithms/Least-Squares Value Iteration (LSVI)|LSVI]], [[Algorithms/MatrixRL|MatrixRL]] — least-squares/linear function approximation with guarantees
-- [[Algorithms/G-learning|G-learning]], [[Algorithms/Soft-Q-learning|Soft Q-learning]] — KL/entropy-regularised control
-- [[Algorithms/Neural Fitted Q-learning|Neural Fitted Q-learning]] — batch-mode Q-learning with neural nets, DQN's predecessor
-- [[Algorithms/DDPG|DDPG]], [[Algorithms/Proximal Policy Optimization|PPO]], [[Algorithms/Trust Region Policy Optimization|TRPO]] — modern continuous-control policy gradient
+- [[R-MAX|R-MAX]], [[Model-based Interval Estimation (MBIE)|MBIE]], [[MoRmax|MoRmax]] — PAC-MDP tabular exploration
+- [[Upper-Confidence Fixed-Horizon (UCFH)|UCFH]], [[Upper Bounding the Expected Next State Value (UBEV)|UBEV]] — regret/PAC bounds for episodic MDPs
+- [[Least-Squares Value Iteration (LSVI)|LSVI]], [[MatrixRL|MatrixRL]] — least-squares/linear function approximation with guarantees
+- [[G-learning|G-learning]], [[Soft-Q-learning|Soft Q-learning]] — KL/entropy-regularised control
+- [[Neural Fitted Q-learning|Neural Fitted Q-learning]] — batch-mode Q-learning with neural nets, DQN's predecessor
+- [[DDPG|DDPG]], [[Proximal Policy Optimization|PPO]], [[Trust Region Policy Optimization|TRPO]] — modern continuous-control policy gradient
 - [[Linear-quadratic problems]], [[Linear-quadratic regulator (LQR)]], [[Hamilton-Jacobi-Bellman equation]], [[Multi-agent LQ]] — classical optimal control, the continuous-state/action analogue of DP
 - [[Inverse Reinforcement Learning]]
 - [[Ensemble of Identical Independent Evaluators (EIIE)]], [[Differential Sharpe ratio]] — RL for portfolio management (links to `investment-automation`)
@@ -146,7 +175,7 @@ High-priority topics to be reviewed-confident on before the exam: iterative poli
 
 ## Open questions
 
-- [ ] None of the four PGT lectures nor the ten numbered lectures explicitly cover the "theory layer" algorithms filed under `Algorithms/` (R-MAX, MBIE, MoRmax, UCFH, UBEV, LSVI, MatrixRL, G-learning, Soft-Q-learning, DDPG, PPO, TRPO) or the control-theory notes (LQR, HJB, Multi-agent LQ) — confirm whether these came from a different course/reading and, if so, which, so their `course:` frontmatter field can be corrected (currently filed under MA338 by default).
+- [ ] None of the four PGT lectures nor the ten numbered lectures explicitly cover the "theory layer" algorithms filed under `Reinforcement Learning/Algorithms/` (R-MAX, MBIE, MoRmax, UCFH, UBEV, LSVI, MatrixRL, G-learning, Soft-Q-learning, DDPG, PPO, TRPO) or the control-theory notes (LQR, HJB, Multi-agent LQ) — confirm whether these came from a different course/reading and, if so, which, so their `course:` frontmatter field can be corrected (currently filed under MA338 by default).
 - [ ] `Ensemble of Identical Independent Evaluators (EIIE)` and `Differential Sharpe ratio` look like they belong to the `investment-automation` project (portfolio-management RL) rather than MA338 — confirm whether to keep them here or move/duplicate into a finance-RL note under `07 Finance & Markets`.
 - [ ] No syllabus PDF exists for MA338 to cross-check the "Module Outline" against the final exam's actual weighting by topic — the exam-focus section above is inferred from the one available past paper + solutions set only.
 - [ ] Coursework (`Assignment 1`: policy/value iteration on FrozenLake-style gridworlds; `RL-DP-Final-Project`: Q-learning, REINFORCE, SARSA, SARSA(λ), n-step SARSA compared on a discretised continuous-control task) has not yet been mined for idiosyncratic notation/conventions used in the write-up — worth a follow-up pass grounding the relevant `Algorithms/` notes against `report/MA338_DynamicRL_Final.pdf` once drafted.

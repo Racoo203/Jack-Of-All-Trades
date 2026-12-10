@@ -2,6 +2,7 @@
 title: "Normed Vector Space"
 domain: "Mathematical Foundations"
 course: "Linear Algebra"
+course_name: "Mathematical Methods for Physics"
 unit: "Vector Spaces"
 course_code: "F1009"
 level: BSc

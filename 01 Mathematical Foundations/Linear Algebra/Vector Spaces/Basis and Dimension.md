@@ -2,6 +2,8 @@
 title: "Basis and Dimension"
 domain: "Mathematical Foundations"
 course: "Linear Algebra"
+course_code: "MA1036"
+course_name: "Linear Algebra"
 unit: "Vector Spaces"
 level: BSc
 status: drafted

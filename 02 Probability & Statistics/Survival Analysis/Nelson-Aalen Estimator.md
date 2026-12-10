@@ -2,7 +2,9 @@
 title: "Nelson-Aalen Estimator"
 domain: Probability & Statistics
 course: Survival Analysis
-unit: "Chapter 4 - Kaplan-Meier and Nelson-Aalen estimator"
+course_code: "MA216"
+course_name: "Survival Analysis"
+course_unit: "Chapter 4 - Kaplan-Meier and Nelson-Aalen estimator"
 level: MSc
 status: drafted
 confidence: 0

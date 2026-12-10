@@ -1,8 +1,9 @@
 ---
 title: Markov Jump Process
 domain: Stochastic Processes
-course: Stochastic Processes
-unit: Continuous-Time & Jump Processes
+course: "Continuous-Time & Jump Processes"
+course_code: "MA319"
+course_name: "Stochastic Processes"
 level: MSc
 status: seeding
 confidence: 0
