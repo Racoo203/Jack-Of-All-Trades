@@ -31,4 +31,4 @@ In a finite MDP, the Bellman equation for $v_\pi$ has a **unique** solution when
 In the special-states Gridworld (Lecture 2) under the equiprobable random policy with $\gamma=0.9$, $v_\pi$ is highest near states A and B (which yield $+10$/$+5$ on leaving) and lowest near the grid edges (where actions leaving the grid incur $-1$ and no movement).
 
 ## See also
-[[Action value function]], [[Bellman equation]], [[Markov Decision Process]], [[Discount factor]], [[Value Iteration Equation]]
+[[Action value function]], [[Bellman equation]], [[Markov Decision Process]], [[Discount factor]], [[Value Iteration Equation]], [[Expected Value]], [[Conditional Expectation]]

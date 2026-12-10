@@ -27,4 +27,4 @@ This works cleanly for **on-policy prediction**. The **off-policy** case is mate
 - **Deep SARSA on Atari** (Seaquest, Breakout): average-score learning curves exhibiting drastic performance *dips* even while trending toward convergence — an empirical illustration of the instability introduced by function approximation (the Deadly Triad), motivating experience replay/target networks in [[Deep Reinforcement Learning|DQN]].
 
 ## See also
-[[Asymptotic Convergence]], [[Rate of Convergence]], [[Regret Analysis]], [[Sample Complexity]]
+[[Asymptotic Convergence]], [[Rate of Convergence]], [[Regret Analysis]], [[Sample Complexity]], [[Ergodic theorem]], [[Confidence Interval]]

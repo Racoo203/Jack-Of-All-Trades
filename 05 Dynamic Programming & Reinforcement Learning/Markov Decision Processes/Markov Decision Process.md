@@ -33,4 +33,4 @@ The agent's goal is formalised via a [[Reward function|reward]] signal $R_t$, ag
 The 4×4 gridworld (a deterministic-transition MDP with $-1$ reward per step until a terminal corner is reached) and Gridworld with special states A/A′/B/B′ (leaving A yields $+10$, leaving B yields $+5$, leaving the grid yields $-1$ and no movement) are the module's running toy MDPs, used throughout [[Dynamic programming]], [[Monte Carlo Learning]] and [[Temporal-Difference Learning]] to illustrate each algorithm concretely.
 
 ## See also
-[[Agent-environment Interface]], [[State value function]], [[Action value function]], [[Bellman equation]], [[Dynamic programming]]
+[[Agent-environment Interface]], [[State value function]], [[Action value function]], [[Bellman equation]], [[Dynamic programming]], [[Markov Property]], [[Discrete-Time Markov Chain]], [[Transition Matrix]], [[Stochastic Process]]

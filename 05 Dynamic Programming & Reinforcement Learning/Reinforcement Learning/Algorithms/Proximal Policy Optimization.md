@@ -29,4 +29,4 @@ PPO requires only ordinary first-order gradient computation (no conjugate-gradie
 Unlike [[DDPG|DDPG]], PPO is **on-policy**: each batch of trajectories is collected under the *current* $\pi_{\theta_{\text{old}}}$ and used for only a few epochs of clipped-objective updates before being discarded and re-collected — avoiding the off-policy Deadly-Triad concerns of DDPG/DQN, but at the cost of sample efficiency (no reuse of old data via a replay buffer).
 
 ## See also
-[[Trust Region Policy Optimization]], [[Policy Gradient Theorem]], [[Actor-Critic]], [[On-policy & Off-policy]]
+[[Trust Region Policy Optimization]], [[Policy Gradient Theorem]], [[Actor-Critic]], [[On-policy & Off-policy]], [[KL-divergence]]

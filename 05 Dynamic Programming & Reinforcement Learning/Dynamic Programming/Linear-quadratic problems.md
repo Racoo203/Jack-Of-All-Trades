@@ -25,4 +25,4 @@ Because the transition is linear and the cost is quadratic, the optimal value fu
 The LQ Bellman equation is structurally identical to the discrete [[Bellman equation]] — $v_t(x) = \min_u\left[x^\top Qx + u^\top Ru + \mathbb E[v_{t+1}(Ax+Bu+w)]\right]$ — with the $\max$ of the RL convention replaced by a $\min$ (cost minimisation rather than reward maximisation), and continuous $x,u$ in place of discrete $s,a$. The continuous-time limit of this recursion is the [[Hamilton-Jacobi-Bellman equation]].
 
 ## See also
-[[Linear-quadratic regulator (LQR)]], [[Hamilton-Jacobi-Bellman equation]], [[Multi-agent LQ]], [[Dynamic programming]], [[Bellman equation]]
+[[Linear-quadratic regulator (LQR)]], [[Hamilton-Jacobi-Bellman equation]], [[Multi-agent LQ]], [[Dynamic programming]], [[Bellman equation]], [[Optimal Control]]

@@ -39,4 +39,4 @@ Tabular Q-learning has strong convergence guarantees. Once $Q$ is replaced with 
 Same 3×2 Gridworld transition as [[SARSA]] (start 1, goal 6, $\{2,\text{up},(-1),5,\text{right},(10),6\}$, $\alpha=0.2,\gamma=0.8$): $Q(2,\text{up}) \leftarrow 6+0.2[-1+0.8\max(2,3,4,5,\dots\text{i.e. }Q(5,\cdot))-6]$; since $\max_a Q(5,a) = \max(10,5,8)=10$ from the given table, this happens to coincide numerically with the SARSA update on this particular transition (because the actually-taken next action, "right", was itself the greedy one) — illustrating that SARSA and Q-learning only diverge numerically when the sampled next action is *not* the greedy one.
 
 ## See also
-[[Temporal-Difference Learning]], [[SARSA]], [[Nonlinear Functional Approximation]], [[Deep Q-Network]], [[On-policy & Off-policy]]
+[[Temporal-Difference Learning]], [[SARSA]], [[Nonlinear Functional Approximation]], [[Deep Q-Network]], [[On-policy & Off-policy]], [[Stochastic Approximation]], [[Contraction Mapping]]

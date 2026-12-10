@@ -30,4 +30,4 @@ Beyond encouraging exploration (a stochastic, high-entropy policy naturally samp
 Soft Q-learning's ideas were subsequently extended into an actor-critic architecture (**Soft Actor-Critic**, Haarnoja et al., 2018), pairing an explicit stochastic policy network with a soft Q-critic, and remains one of the standard off-policy baselines for continuous control, alongside [[DDPG|DDPG]] and its successor TD3.
 
 ## See also
-[[G-learning]], [[Boltzmann exploration]], [[Exploration vs Exploitation]], [[Q-learning]]
+[[G-learning]], [[Boltzmann exploration]], [[Exploration vs Exploitation]], [[Q-learning]], [[Shannon entropy]]

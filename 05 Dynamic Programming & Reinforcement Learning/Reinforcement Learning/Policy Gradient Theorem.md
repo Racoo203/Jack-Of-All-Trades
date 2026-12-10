@@ -35,4 +35,4 @@ with mean $\mu(s,\theta)$ and standard deviation $\sigma(s,\theta)$ themselves p
 The gridworld example from [[Dynamic programming]] illustrates the case for policy-based methods qualitatively: while $v_k$ under value iteration only converges numerically in the limit, the corresponding *policy* stabilises after just 3 iterations — suggesting that, in complex dynamics, values can be harder to pin down than the policy they induce, motivating optimising the policy directly.
 
 ## See also
-[[Policy-based]], [[REINFORCE]], [[Actor-Critic]], [[Deterministic & Stochastic policies]]
+[[Policy-based]], [[REINFORCE]], [[Actor-Critic]], [[Deterministic & Stochastic policies]], [[Steepest Descent]], [[Expected Value]]

@@ -27,4 +27,4 @@ When $f$ is linear and $c$ is quadratic (the continuous-time analogue of [[Linea
 The HJB equation underlies **continuous-time RL** and is the theoretical bridge between classical stochastic optimal control and modern RL for continuous-control problems (e.g. robotics, quantitative finance — portfolio optimisation problems are frequently posed in HJB form). Numerically solving HJB directly suffers the same curse of dimensionality as discrete DP; RL-style function approximation (see [[Nonlinear Functional Approximation]]) is one route to approximate HJB solutions in high dimensions without discretising the full state space.
 
 ## See also
-[[Linear-quadratic regulator (LQR)]], [[Linear-quadratic problems]], [[Bellman equation]], [[Dynamic programming]]
+[[Linear-quadratic regulator (LQR)]], [[Linear-quadratic problems]], [[Bellman equation]], [[Dynamic programming]], [[Optimal Control]], [[Pontryagin's Maximum Principle]]

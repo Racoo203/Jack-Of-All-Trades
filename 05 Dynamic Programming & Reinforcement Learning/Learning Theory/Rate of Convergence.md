@@ -26,4 +26,4 @@ Although TD(0) converges to a different (generally biased) fixed point $w_{TD}\n
 The trace-decay parameter $\lambda$ interpolates continuously between TD(0)'s fast-but-biased updates and MC's slow-but-unbiased ones; SARSA($\lambda$) has been shown empirically (Mountain Car) to learn **significantly faster** than any single fixed-$n$ n-step SARSA variant, because it effectively blends many $n$-step returns simultaneously rather than committing to one.
 
 ## See also
-[[Asymptotic Convergence]], [[Performance Evaluation]], [[SARSA(lambda)]], [[Sample Complexity]]
+[[Asymptotic Convergence]], [[Performance Evaluation]], [[SARSA(lambda)]], [[Sample Complexity]], [[Central Limit Theorem (CLT)]]

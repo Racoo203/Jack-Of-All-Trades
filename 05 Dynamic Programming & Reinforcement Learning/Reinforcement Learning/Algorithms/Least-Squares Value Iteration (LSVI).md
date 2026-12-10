@@ -27,4 +27,4 @@ Plain LSVI, like plain [[Q-learning|Q-learning]] with function approximation, ha
 LSVI is best understood as the theoretically-principled counterpart to the semi-gradient TD/MC methods in [[Linear MDPs & Linear Functional Approximation]]: where the module's semi-gradient methods use online SGD with no finite-sample guarantee, LSVI uses batch ridge regression specifically because it is the estimator for which finite-sample regret/PAC bounds can be proven under the linear-MDP assumption.
 
 ## See also
-[[Linear MDPs & Linear Functional Approximation]], [[MatrixRL]], [[Model-based Interval Estimation (MBIE)|MBIE]], [[Regret Analysis]]
+[[Linear MDPs & Linear Functional Approximation]], [[MatrixRL]], [[Model-based Interval Estimation (MBIE)|MBIE]], [[Regret Analysis]], [[Simple Linear Regression and Least Squares]]

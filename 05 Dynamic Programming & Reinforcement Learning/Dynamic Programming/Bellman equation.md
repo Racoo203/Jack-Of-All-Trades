@@ -39,4 +39,4 @@ Even though $v_*,q_*$ are well-defined, finding them exactly is almost always in
 See the worked Gridworld examples throughout [[Markov Decision Process]] and [[Dynamic programming]] for hand-computed instances of both the evaluation and optimality forms.
 
 ## See also
-[[State value function]], [[Action value function]], [[Markov Decision Process]], [[Dynamic programming]], [[Value Iteration Equation]]
+[[State value function]], [[Action value function]], [[Markov Decision Process]], [[Dynamic programming]], [[Value Iteration Equation]], [[Markov Property]], [[Expected Value]], [[Conditional Expectation]], [[Law of Total Probability]], [[Contraction Mapping]], [[Invertible Matrix Theorem]]

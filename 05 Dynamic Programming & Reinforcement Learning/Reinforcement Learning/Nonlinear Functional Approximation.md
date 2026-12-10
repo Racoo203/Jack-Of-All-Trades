@@ -40,4 +40,4 @@ This acts as a smoothing procedure rather than a pure prediction method, general
 - Off-policy semi-gradient TD(0), even under linear approximation, **can diverge** (worked example above).
 
 ## See also
-[[Linear MDPs & Linear Functional Approximation]], [[Deep Reinforcement Learning]], [[Deep Q-Network]], [[Q-learning]], [[On-policy & Off-policy]]
+[[Linear MDPs & Linear Functional Approximation]], [[Deep Reinforcement Learning]], [[Deep Q-Network]], [[Q-learning]], [[On-policy & Off-policy]], [[Neural Networks]], [[Steepest Descent]]

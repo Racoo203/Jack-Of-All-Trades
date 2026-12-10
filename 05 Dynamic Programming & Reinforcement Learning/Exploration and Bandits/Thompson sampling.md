@@ -23,4 +23,4 @@ For Bernoulli rewards (e.g. click/no-click), a Beta($\alpha_a,\beta_a$) posterio
 Thompson sampling is not covered in the MA338 slide decks but is one of the best-performing bandit algorithms in practice and enjoys [[Regret Analysis|regret]] bounds competitive with UCB-style methods (Agrawal & Goyal, 2012/2013) despite predating formal regret analysis by decades (Thompson, 1933).
 
 ## See also
-[[Multi-armed bandits]], [[UCB exploration]], [[Epsilon-greedy exploration]], [[Regret Analysis]]
+[[Multi-armed bandits]], [[UCB exploration]], [[Epsilon-greedy exploration]], [[Regret Analysis]], [[Posterior distribution]], [[Beta distribution]], [[Conjugate prior]], [[Bayes' theorem]]

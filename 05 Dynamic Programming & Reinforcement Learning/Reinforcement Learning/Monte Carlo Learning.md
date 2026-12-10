@@ -39,4 +39,4 @@ Off-policy MC control (GPI + WIS) lets $\pi$ be fully greedy/deterministic (a na
 Blackjack (Lecture 4): the rules give complete knowledge of the environment, but deriving $p(s',r\mid s,a)$ in closed form is complex (requires enumerating remaining-deck probabilities), whereas sampling games is trivial — a canonical illustration of why MC can be preferable even under full knowledge of the dynamics.
 
 ## See also
-[[Temporal-Difference Learning]], [[Dynamic programming]], [[On-policy & Off-policy]], [[Model-free & Model-based]], [[Infinite & Finite Time Horizon]]
+[[Temporal-Difference Learning]], [[Dynamic programming]], [[On-policy & Off-policy]], [[Model-free & Model-based]], [[Infinite & Finite Time Horizon]], [[Monte Carlo Method]], [[Law of Large Numbers]]

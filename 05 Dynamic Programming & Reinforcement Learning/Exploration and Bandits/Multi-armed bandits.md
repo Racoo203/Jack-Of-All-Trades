@@ -36,4 +36,4 @@ Every incremental method above is biased by its initial estimate $Q_1(a)$. For s
 Listening to unfamiliar songs with generic names is a bandit problem: each play is an action, enjoyment is the (stochastic, stationary) reward.
 
 ## See also
-[[Exploration vs Exploitation]], [[Epsilon-greedy exploration]], [[UCB exploration]], [[Boltzmann exploration]], [[Thompson sampling]], [[Stationary & Non-stationary Environments]], [[Asymptotic Convergence]]
+[[Exploration vs Exploitation]], [[Epsilon-greedy exploration]], [[UCB exploration]], [[Boltzmann exploration]], [[Thompson sampling]], [[Stationary & Non-stationary Environments]], [[Asymptotic Convergence]], [[Decision Making Under Risk]]

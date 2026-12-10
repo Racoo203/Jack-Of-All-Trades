@@ -29,4 +29,4 @@ Bootstrapping + function approximation + off-policy learning together threaten s
 **Value-based** deep RL fits $Q(s,a,w)$ via [[Deep Q-Network|DQN]]-style experience replay and target networks, minimising $l=\left[r+\gamma\max_aQ(s',a,w^-)-Q(s,a,w)\right]^2$. **Policy-based** deep RL parametrises $\pi(a\mid s,\theta)$ directly (see [[Policy Gradient Theorem]]); if used within an [[Actor-Critic|actor-critic]] scheme, the DQN idea (mini-batches, replay) can be reused for the *critic* (policy evaluation), while the *actor* collects the samples stored in the buffer — but this makes the overall scheme off-policy (experience is drawn from a policy different from the one currently being updated), reintroducing the same stability concerns DQN was built to manage.
 
 ## See also
-[[Nonlinear Functional Approximation]], [[Linear MDPs & Linear Functional Approximation]], [[Deep Q-Network]], [[Double Deep Q-Network]], [[Policy Gradient Theorem]]
+[[Nonlinear Functional Approximation]], [[Linear MDPs & Linear Functional Approximation]], [[Deep Q-Network]], [[Double Deep Q-Network]], [[Policy Gradient Theorem]], [[Neural Networks]]

@@ -28,4 +28,4 @@ R-MAX's number of "mistake" steps (non-$\epsilon$-optimal decisions) is polynomi
 [[Model-based Interval Estimation (MBIE)|MBIE]] tightens R-MAX's confidence-region construction (using explicit confidence intervals on $\hat p,\hat r$ rather than a simple visit-count threshold); [[MoRmax|MoRmax]] further improves the polynomial dependence on $1/\epsilon$.
 
 ## See also
-[[Sample Complexity of Exploration]], [[Model-based Interval Estimation (MBIE)|MBIE]], [[MoRmax]], [[Model-free & Model-based]], [[Dynamic programming]]
+[[Sample Complexity of Exploration]], [[Model-based Interval Estimation (MBIE)|MBIE]], [[MoRmax]], [[Model-free & Model-based]], [[Dynamic programming]], [[Hoeffding's Inequality]]

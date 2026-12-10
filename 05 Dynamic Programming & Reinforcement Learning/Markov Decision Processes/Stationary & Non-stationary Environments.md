@@ -31,4 +31,4 @@ Let $\alpha_n(a)$ be the step size used after the $n$-th selection of action $a$
 A market-share estimation problem where consumer preferences genuinely drift over time is a canonical non-stationary bandit: sample-averaging (which weights all past observations equally) is the wrong tool, since it becomes increasingly insensitive to recent changes as $n$ grows.
 
 ## See also
-[[Multi-armed bandits]], [[Stationary & Non-stationary Policies]], [[Asymptotic Convergence]], [[Rate of Convergence]]
+[[Multi-armed bandits]], [[Stationary & Non-stationary Policies]], [[Asymptotic Convergence]], [[Rate of Convergence]], [[Time Homogeneity]]

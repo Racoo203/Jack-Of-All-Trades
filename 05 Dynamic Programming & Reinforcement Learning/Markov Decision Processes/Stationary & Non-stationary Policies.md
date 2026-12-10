@@ -20,4 +20,4 @@ For an infinite-horizon (or discounted, [[Infinite & Finite Time Horizon]]) MDP 
 In a finite-horizon MDP with a fixed deadline $T$, the *same* state visited with 1 step remaining versus 10 steps remaining can warrant genuinely different optimal actions (e.g. a risk-averse action near the deadline, a more exploratory one early on). The optimal policy is then indexed by remaining time-to-go, i.e. non-stationary — this is exactly the structure exploited by backward induction / finite-horizon dynamic programming.
 
 ## See also
-[[Infinite & Finite Time Horizon]], [[Deterministic & Stochastic policies]], [[Markov Decision Process]], [[Dynamic programming]]
+[[Infinite & Finite Time Horizon]], [[Deterministic & Stochastic policies]], [[Markov Decision Process]], [[Dynamic programming]], [[Stationary Distribution]]

@@ -26,4 +26,4 @@ The importance-sampling ratio $\pi_\theta(a\mid s)/\pi_{\theta_{\text{old}}}(a\m
 Solving the KL-constrained optimisation exactly requires a conjugate-gradient approximation of a Fisher-information-matrix–vector product (natural gradient) plus a line search — considerably more expensive per update than plain SGD, which is the direct motivation for [[Proximal Policy Optimization|PPO]]'s simpler clipped-surrogate approximation to the same idea.
 
 ## See also
-[[Proximal Policy Optimization]], [[Policy Gradient Theorem]], [[Actor-Critic]], [[DDPG]]
+[[Proximal Policy Optimization]], [[Policy Gradient Theorem]], [[Actor-Critic]], [[DDPG]], [[KL-divergence]], [[Line Search]], [[Lagrange Multipliers]]

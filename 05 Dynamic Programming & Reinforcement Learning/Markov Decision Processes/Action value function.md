@@ -29,4 +29,4 @@ See [[Bellman equation]] for the full statement (including the $v_*$ version) an
 In the SARSA-vs-Q-learning worked example from Lecture 5 (3×2 gridworld with terminal reward $+10$ at node 6), $Q(s,a)$ values are given per state-action pair in a table and updated by hand after a single sampled transition — a canonical exam-style exercise (see the MOC's Exam focus section).
 
 ## See also
-[[State value function]], [[Bellman equation]], [[SARSA]], [[Q-learning]], [[Markov Decision Process]]
+[[State value function]], [[Bellman equation]], [[SARSA]], [[Q-learning]], [[Markov Decision Process]], [[Conditional Expectation]]

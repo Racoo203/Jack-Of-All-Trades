@@ -52,4 +52,4 @@ On the same short-corridor benchmark, adding a baseline lets the algorithm learn
 See [[Policy Gradient Theorem]] for the softmax/Gaussian policy forms REINFORCE is typically paired with, and [[Actor-Critic]] for the natural next step: replacing the Monte Carlo return $G_k$ with a bootstrapped one-step estimate.
 
 ## See also
-[[Policy Gradient Theorem]], [[Actor-Critic]], [[Monte Carlo Learning]], [[Mean-square Sample Complexity]]
+[[Policy Gradient Theorem]], [[Actor-Critic]], [[Monte Carlo Learning]], [[Mean-square Sample Complexity]], [[Monte Carlo Method]], [[Steepest Descent]]

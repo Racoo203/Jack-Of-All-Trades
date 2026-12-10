@@ -25,4 +25,4 @@ UCB does **not** select every suboptimal action only once, even for deterministi
 UCB's confidence term as stated depends on $t$ and $N_t(a)$ alone (Hoeffding-style bound), which does not extend cleanly to large or continuous state spaces the way [[Nonlinear Functional Approximation|function-approximated]] methods do — it is comparatively tricky to implement in more general RL problems beyond the plain bandit setting.
 
 ## See also
-[[Multi-armed bandits]], [[Epsilon-greedy exploration]], [[Regret Analysis]], [[n-step SARSA]] (UCT, the tree-search analogue of UCB)
+[[Multi-armed bandits]], [[Epsilon-greedy exploration]], [[Regret Analysis]], [[n-step SARSA]] (UCT, the tree-search analogue of UCB), [[Confidence Interval]], [[Hoeffding's Inequality]]

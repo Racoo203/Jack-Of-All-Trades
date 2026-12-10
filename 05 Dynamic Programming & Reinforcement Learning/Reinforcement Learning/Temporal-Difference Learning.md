@@ -45,4 +45,4 @@ Following the GPI pattern, on-policy TD control estimates $q_\pi(s,a)$ directly 
 Watkins (1989)'s Q-learning update replaces the *sampled* next action's value with the greedy $\max_a Q(S_{t+1},a)$, so the learned $Q$ converges to $q_*$ independent of the (exploratory) behaviour policy actually followed — off-policy by construction. See [[Q-learning]].
 
 ## See also
-[[Monte Carlo Learning]], [[Dynamic programming]], [[SARSA]], [[Q-learning]], [[n-step SARSA]], [[On-policy & Off-policy]]
+[[Monte Carlo Learning]], [[Dynamic programming]], [[SARSA]], [[Q-learning]], [[n-step SARSA]], [[On-policy & Off-policy]], [[Stochastic Approximation]]

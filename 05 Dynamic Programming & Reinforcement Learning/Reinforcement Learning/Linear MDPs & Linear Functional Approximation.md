@@ -44,4 +44,4 @@ There is no universal recipe; a common approach for continuous state spaces is d
 Two conventions for representing $q(s,a,w)$: **state-action features**, $q(s,a,w)=x(s,a)^\top w$ ("action-in": a single weight vector shared across actions, so no extra training needed per action, easier for continuous action spaces); or **state features per action**, $q(s,a,w)=x(s)^\top w_a$ ("action-out": separate weight vectors $w_a$ per discrete action, updating only $w_a$ for the taken action and leaving $w_b, b\ne a$ unchanged — reuses the same features across actions, preferable for discrete action spaces).
 
 ## See also
-[[Nonlinear Functional Approximation]], [[Deep Reinforcement Learning]], [[Deep Q-Network]], [[Policy Gradient Theorem]]
+[[Nonlinear Functional Approximation]], [[Deep Reinforcement Learning]], [[Deep Q-Network]], [[Policy Gradient Theorem]], [[Steepest Descent]], [[Simple Linear Regression and Least Squares]], [[Convex Function]], [[Stochastic Approximation]]

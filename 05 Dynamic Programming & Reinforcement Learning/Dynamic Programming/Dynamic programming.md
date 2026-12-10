@@ -47,4 +47,4 @@ In the worst case, DP methods find an optimal policy in time polynomial in $|\ma
 4×4 Gridworld: 14 non-terminal states, reward $-1$ per step, 4 actions, equiprobable random initial policy, $v_0(s)=0$ everywhere. After $k=3$ iterations of the Bellman update, the greedy policy with respect to $v_3$ is already optimal, though $v_k\to v_\pi$ only as $k\to\infty$.
 
 ## See also
-[[Value Iteration Equation]], [[Bellman equation]], [[Markov Decision Process]], [[Monte Carlo Learning]], [[Model-free & Model-based]]
+[[Value Iteration Equation]], [[Bellman equation]], [[Markov Decision Process]], [[Monte Carlo Learning]], [[Model-free & Model-based]], [[Optimal Control]], [[Contraction Mapping]]

@@ -25,4 +25,4 @@ MBIE is, in essence, the model-based, full-MDP generalisation of the same "optim
 MBIE-EB (a simplified exploration-bonus variant) achieves PAC-MDP sample complexity comparable to or tighter than R-MAX's, with the interval-based construction generally giving better *empirical* performance even when the worst-case polynomial bounds are of similar order — see [[Sample Complexity of Exploration]].
 
 ## See also
-[[R-MAX]], [[MoRmax]], [[UCB exploration]], [[Sample Complexity of Exploration]]
+[[R-MAX]], [[MoRmax]], [[UCB exploration]], [[Sample Complexity of Exploration]], [[Confidence Interval]]

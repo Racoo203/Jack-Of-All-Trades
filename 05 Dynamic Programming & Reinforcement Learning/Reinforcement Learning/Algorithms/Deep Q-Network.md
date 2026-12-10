@@ -30,4 +30,4 @@ A Deep Q-Network (DQN) is [[Q-learning|Q-learning]] with $Q(s,a)$ replaced by a 
 TD-Gammon (the historical precursor, using TD(λ) rather than DQN's exact loss) used a neural network with $\sim$40–80 hidden units over 198 input features (backgammon board encoding) to approximate $V(S_t,w)$, predicting win probability directly from board state — an early demonstration that a nonlinear approximator could learn strong play purely from self-play TD updates, without the replay-buffer/target-network machinery DQN later formalised for the harder off-policy Q-learning case.
 
 ## See also
-[[Q-learning]], [[Nonlinear Functional Approximation]], [[Deep Reinforcement Learning]], [[Double Deep Q-Network]]
+[[Q-learning]], [[Nonlinear Functional Approximation]], [[Deep Reinforcement Learning]], [[Double Deep Q-Network]], [[Neural Networks]]

@@ -40,4 +40,4 @@ Each sweep of value iteration costs the same as one sweep of ordinary policy eva
 4×4 Gridworld: with $v_0(s)=0$ and reward $-1$ per step, value iteration's greedy policy is already optimal after $k=3$ sweeps, even though $v_k$ has not yet converged numerically to $v_*$ (see [[Dynamic programming]]).
 
 ## See also
-[[Dynamic programming]], [[Bellman equation]], [[State value function]], [[Markov Decision Process]]
+[[Dynamic programming]], [[Bellman equation]], [[State value function]], [[Markov Decision Process]], [[Contraction Mapping]]

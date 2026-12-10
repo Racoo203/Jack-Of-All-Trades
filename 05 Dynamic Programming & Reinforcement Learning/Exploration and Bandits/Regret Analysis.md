@@ -26,4 +26,4 @@ Regret and sample complexity are two lenses on the same exploration problem: reg
 For tabular episodic MDPs with $S$ states, $A$ actions, and horizon $H$, minimax-optimal regret is $\tilde O(\sqrt{HSAT})$ (Azar et al. 2017; Jin et al. 2018), where $T=KH$ is the total number of steps across $K$ episodes. Algorithms achieving bounds in this family in this domain include [[Upper-Confidence Fixed-Horizon (UCFH)|UCFH]] and [[Upper Bounding the Expected Next State Value (UBEV)|UBEV]].
 
 ## See also
-[[Multi-armed bandits]], [[UCB exploration]], [[Thompson sampling]], [[Sample Complexity]], [[Upper-Confidence Fixed-Horizon (UCFH)|UCFH]], [[Upper Bounding the Expected Next State Value (UBEV)|UBEV]]
+[[Multi-armed bandits]], [[UCB exploration]], [[Thompson sampling]], [[Sample Complexity]], [[Upper-Confidence Fixed-Horizon (UCFH)|UCFH]], [[Upper Bounding the Expected Next State Value (UBEV)|UBEV]], [[Savage Criterion]], [[Expected Opportunity Loss]]

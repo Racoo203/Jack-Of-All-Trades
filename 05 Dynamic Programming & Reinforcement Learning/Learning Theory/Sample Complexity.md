@@ -26,4 +26,4 @@ so $n = O\!\left(\frac{R_{\max}^2}{\epsilon^2}\ln\frac{1}{\delta}\right)$ sample
 For tabular MDPs, algorithms such as [[R-MAX|R-MAX]] and [[Model-based Interval Estimation (MBIE)|MBIE]] guarantee sample complexity polynomial in $S$ (states), $A$ (actions), the horizon or $1/(1-\gamma)$, and $1/\epsilon$ — the central PAC-MDP result is that a small number of "mistake" steps (where the current policy is not yet $\epsilon$-optimal) suffices before near-optimal behaviour is reached almost everywhere, in contrast to guaranteeing this at *every* step (which regret bounds effectively do).
 
 ## See also
-[[Sample Complexity of Exploration]], [[Mean-square Sample Complexity]], [[Regret Analysis]], [[R-MAX]], [[Model-based Interval Estimation (MBIE)|MBIE]]
+[[Sample Complexity of Exploration]], [[Mean-square Sample Complexity]], [[Regret Analysis]], [[R-MAX]], [[Model-based Interval Estimation (MBIE)|MBIE]], [[Hoeffding's Inequality]]

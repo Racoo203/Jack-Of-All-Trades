@@ -31,4 +31,4 @@ As $T\to\infty$ (with a stabilisable/detectable system), $P_t$ converges to a co
 LQR is the standard benchmark/special case for testing RL algorithms in continuous control, because its optimal policy and value function are known in closed form — allowing exact evaluation of an RL algorithm's convergence rate and asymptotic bias against ground truth, unlike most RL benchmarks where the optimum itself is unknown.
 
 ## See also
-[[Linear-quadratic problems]], [[Hamilton-Jacobi-Bellman equation]], [[Multi-agent LQ]], [[Value Iteration Equation]]
+[[Linear-quadratic problems]], [[Hamilton-Jacobi-Bellman equation]], [[Multi-agent LQ]], [[Value Iteration Equation]], [[Optimal Control]], [[Definiteness of Quadratic Forms]]

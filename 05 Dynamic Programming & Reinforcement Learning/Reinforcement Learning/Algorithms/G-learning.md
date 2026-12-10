@@ -27,4 +27,4 @@ Three standard motivations: (i) **robustness** — a policy constrained to stay 
 G-learning is closely related to (and a KL-regularised generalisation of) [[Soft-Q-learning|Soft Q-learning]]: taking the reference policy $\pi_0$ to be uniform recovers the standard maximum-entropy RL objective (entropy regularisation is the special case of KL-regularisation against a uniform prior).
 
 ## See also
-[[Soft-Q-learning]], [[Q-learning]], [[Bellman equation]], [[Policy Gradient Theorem]]
+[[Soft-Q-learning]], [[Q-learning]], [[Bellman equation]], [[Policy Gradient Theorem]], [[KL-divergence]]
