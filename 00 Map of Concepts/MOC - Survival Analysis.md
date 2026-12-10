@@ -93,7 +93,11 @@ A set of **PGT (postgraduate-taught) extension lectures** builds on Chapters 5�
 - [[Statistical Tests for Graduation]]: chi-square test, standardised deviations test, degrees of freedom
 
 ### Chapter 9 — Extreme Value Theory
-- [[Extreme Value Theory]]: block maxima $X_M$, Fisher-Tippett-Gnedenko theorem, GEV domains (Weibull/Gumbel/Fréchet), GPD/threshold exceedances, tail-weight measures (moments, density ratios)
+- [[Extreme Value Theory]]: why model the tail separately; block maxima vs threshold exceedances
+- [[Generalised Extreme Value Distribution]]: block maxima $X_M$, Fisher-Tippett-Gnedenko theorem, GEV scaling laws
+- [[Maximum Domain of Attraction]]: Weibull-type / Gumbel / Fréchet domains
+- [[Generalised Pareto Distribution]]: threshold exceedances, GPD scaling laws
+- [[Tail Weight of Distributions]]: existence of moments, limiting density ratios
 
 ### Chapter 10 — Copulas and measures of association
 - [[Copula]]: Sklar's theorem, Fréchet–Hoeffding bounds, fundamental copulas $\Pi,M,W$
