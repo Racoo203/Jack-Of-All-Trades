@@ -40,7 +40,7 @@ An `lda()` object reports: **prior probabilities of group membership** (each cla
 | Independent variables | Quantitative, continuous | Quantitative, continuous |
 | Relationship type | Dependence | Interdependence |
 
-Because of this relationship, **Discriminant Analysis is the course's own recommended way to validate a [[Hierarchical Cluster Analysis|cluster analysis's]] groupings** after the fact — see the electric-utilities and toothpaste worked examples in [[Hierarchical Cluster Analysis]] and [[Factor Analysis - Estimation and Rotation]], where the cluster-derived and factor-derived groupings are checked for agreement.
+Because of this relationship, **Discriminant Analysis is the course's own recommended way to validate a [[Hierarchical Cluster Analysis|cluster analysis's]] groupings** after the fact — see the electric-utilities and toothpaste worked examples in [[Hierarchical Cluster Analysis]] and [[Factor Analysis - Workflow]], where the cluster-derived and factor-derived groupings are checked for agreement.
 
 ## Examples
 **The `iris` practice template (`G301_Análisis discriminante.rmd`, "Análisis Discriminante G301").** The course's own R-markdown assignment builds an LDA classifier for the classic `iris` dataset: 150 observations of 3 species (setosa, versicolor, virginica; 50 each), using 4 numeric predictors (`Sepal.Length`, `Sepal.Width`, `Petal.Length`, `Petal.Width`) to predict `Species`. The template reports two illustrative discriminant functions,
@@ -55,4 +55,4 @@ $$
 **Applied paper.** Cicres (*Síntesis Tecnológica*, 2007) applies discriminant analysis to a set of phonetic-acoustic parameters of filled pauses to identify individual speakers in forensic phonetics — a real-world instance of the same "continuous predictors, categorical class label" LDA setup, in a domain (forensic voice identification) quite different from the course's own toothpaste/utilities examples.
 
 ## See also
-[[Hierarchical Cluster Analysis]], [[One-Way ANOVA]], [[The Multivariate Normal Distribution]], [[Validation of Multivariate Normality]], [[Factor Analysis - Estimation and Rotation]]
+[[Hierarchical Cluster Analysis]], [[One-Way ANOVA]], [[The Multivariate Normal Distribution]], [[Validation of Multivariate Normality]], [[Factor Analysis - Workflow]]

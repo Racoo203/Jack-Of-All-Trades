@@ -31,7 +31,7 @@ $$
 $$
 where $\boldsymbol\Lambda=\operatorname{diag}(\lambda_1,\dots,\lambda_p)$ and $\mathbf{Q}=[\mathbf{e}_1\,\cdots\,\mathbf{e}_p]$ is orthogonal ($\mathbf{Q}'\mathbf{Q}=\mathbf{Q}\mathbf{Q}'=\mathbf{I}$). Consequences used repeatedly downstream:
 - $\operatorname{tr}(\mathbf{A})=\sum_i \lambda_i$ (trace equals the sum of eigenvalues) — this is exactly how the total variance of a data matrix is partitioned across [[Principal Component Analysis|principal components]]: $\operatorname{tr}(\Sigma)=\sum_i\sigma_{ii}=\sum_i\lambda_i$.
-- $|\mathbf{A}|=\prod_i \lambda_i$ — used in [[Generalized Variance]] and in [[Factor Analysis - Estimation and Rotation|Bartlett's sphericity test]].
+- $|\mathbf{A}|=\prod_i \lambda_i$ — used in [[Generalized Variance]] and in [[Bartlett's Test of Sphericity|Bartlett's sphericity test]].
 - $\mathbf{A}^{-1}=\mathbf{Q}\boldsymbol\Lambda^{-1}\mathbf{Q}'=\sum_i \tfrac{1}{\lambda_i}\mathbf{e}_i\mathbf{e}_i'$, so $\Sigma\mathbf{e}=\lambda\mathbf{e} \iff \Sigma^{-1}\mathbf{e}=\tfrac{1}{\lambda}\mathbf{e}$: $\Sigma$ and $\Sigma^{-1}$ share eigenvectors, and their eigenvalues are reciprocals of each other.
 
 ### Derivative of a quadratic form (used by Lagrange-multiplier optimizations)
