@@ -79,3 +79,6 @@ pred = {
 }
 ```
 Then we have $$\text{marked} = [A, D, C]$$Then $v = C$. We note the total distance can't be smaller than any of the ones we already have, and so one marks all the vertices and the algorithm is done. 
+
+## See also
+[[Dynamic programming]], [[Graph (Topology)]]

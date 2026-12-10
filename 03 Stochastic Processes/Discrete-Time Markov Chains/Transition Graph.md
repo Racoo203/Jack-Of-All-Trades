@@ -51,3 +51,5 @@ The **Ehrenfest model** (two urns, $m$ balls, one ball moved at random each step
 - [[Irreducible Class]]
 - [[Stationary Distribution]]
 - [[Period of States]]
+- [[Breadth First Search]]
+- [[Depth First Search]]

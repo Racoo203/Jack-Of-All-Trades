@@ -15,3 +15,6 @@ $$
 P(h_{a,b}(x)=h_{a,b}(y)) = \frac{1}{m}
 $$
 Proof: ...
+
+## See also
+[[Congruence Relation]]
