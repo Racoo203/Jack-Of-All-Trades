@@ -81,7 +81,7 @@ MA2004B is Tec de Monterrey's undergraduate course on decision-making and modeli
 - [[Pseudorandom Number Generator]]: uniformity + no serial correlation
   - [[Mid-Square Method]], [[Mid-Product Method]] — non-congruential, degenerate quickly
   - [[Linear Congruential Generator]], [[Multiplicative Congruential Generator]] — congruential, full-period selection rules
-- [[Chi-Square Goodness-of-Fit Test for Randomness]]: validating a generator's output
+- [[Chi-Square Uniformity Test for Random Number Generators]]: validating a generator's output
 - [[Inverse Transform Sampling]] (canonical method, linked from `02 Probability & Statistics`) $\to$ [[Discrete-Event Simulation of a Poisson Process]] (this course's worked application)
 
 ### Unit 6 — Queueing Theory
@@ -122,7 +122,7 @@ Problem-Solving Cycle for Mathematical Modeling → Monte Carlo Method → Pseud
                                                                               │
                                         {Mid-Square, Mid-Product, Linear/Multiplicative Congruential}
                                                                               │
-                                          Chi-Square Goodness-of-Fit Test for Randomness
+                                          Chi-Square Uniformity Test for Random Number Generators
                                                                               │
                                           Inverse Transform Sampling → Discrete-Event Simulation of a Poisson Process
 
@@ -160,6 +160,6 @@ Queueing System (birth-death process) → Kendall's Notation → Traffic Intensi
 
 - _Cross-domain naming collisions, deliberately not duplicated:_ [[Discrete-Time Markov Chain]], [[Markov Property]], [[Transition Matrix]], and [[Chapman-Kolmogorov Equation]] already exist (partially drafted) under `03 Stochastic Processes/Discrete-Time Markov Chains/` and `Foundations & Random Walks/`; [[Stationary Distribution]], [[Equilibrium Distribution]], [[Recurrent State]], [[Transient State]], [[Absorbing State]], [[Irreducible Class]], [[Period of States]], [[Poisson Process]], and [[Birth-Death process|Birth-Death process]] exist there as **empty stubs**; [[Inverse Transform Sampling]] exists as an empty stub under `02 Probability & Statistics/Probability Theory/`. This MOC links to all of them rather than creating BSc-flavored duplicates, per the vault's own domain-not-degree design rationale (§1 of `vault-strategy.md`). They're still red/empty in practice — worth a follow-up session scoped to `03 Stochastic Processes` (and a small one for `02/Probability Theory`) to fill them in generically; several of this course's derivations (mean recurrence time, spectral decomposition, the Poisson-process examples) would ground that pass well.
 - _Object-oriented simulation implementation in C#_ (`2.2.- Programacion Objetos c#.pptx`) was deliberately **not** turned into a note — it's a generic OOP-in-C# refresher (classes, structs, exceptions, iterators) used as the course's implementation vehicle for Homework 1 (implement the RNGs), not stochastic-optimization content. Flagging in case Raúl wants a `06 Machine Learning & AI` or general-CS note for it later.
-- _Not covered anywhere in the resources_: the goodness-of-fit unit only names the chi-square test explicitly (with a passing mention of testing $S$-dimensional uniformity over the hypercube) — the Kolmogorov-Smirnov and runs/serial-correlation tests common in RNG validation aren't in the slides. [[Chi-Square Goodness-of-Fit Test for Randomness]] is drafted canonically and flagged for verification.
+- _Not covered anywhere in the resources_: the goodness-of-fit unit only names the chi-square test explicitly (with a passing mention of testing $S$-dimensional uniformity over the hypercube) — the Kolmogorov-Smirnov and runs/serial-correlation tests common in RNG validation aren't in the slides. [[Chi-Square Uniformity Test for Random Number Generators]] is drafted canonically and flagged for verification.
 - _Chapter/activity dates suggest this course was taken Aug–Nov 2024_ (`Tomadedecisionesbajoincertidumbre.pptx` is dated Agosto 2021 as a template, but Raúl's own homework is dated Nov 2024) — i.e. this is **completed coursework**, not an upcoming exam; it feeds the cumulative BSc exam rather than a course-specific one, so no `exam_date` frontmatter field was set (matching the convention already used for `MOC - Non-linear Optimization`).
 - _`Actividad_1.1` (branch-placement decision tree) and `Actividad_3.1`/`Actividad_3.2` (a hands-on carwash queueing data-collection assignment: goodness-of-fit for $M/M/k$ input distributions, then inference on service/interarrival times) are graded-assignment prompts with no worked solution in the resources — worth checking whether Raúl's own submitted solutions exist elsewhere before treating the corresponding notes as fully worked.

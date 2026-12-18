@@ -31,7 +31,7 @@ Three families of mechanisms have historically been used: **tables** (e.g. the R
 A generator that starts from the same seed always reproduces the same **stream** (torrente) of numbers; different seeds give different streams. If seeds are chosen far apart in the generator's own cycle, the resulting streams behave as statistically independent of one another — useful for generating independent samples of several random variables in the same simulation.
 
 ### Validation
-A generator's output must be validated against its two defining statistical properties (uniformity and lack of serial correlation) before it is trusted — see [[Chi-Square Goodness-of-Fit Test for Randomness]]. These validation tests are generic: the same tests apply whether validating the raw uniform generator, a derived random-variable generator, or the inputs to a simulation model.
+A generator's output must be validated against its two defining statistical properties (uniformity and lack of serial correlation) before it is trusted — see [[Chi-Square Uniformity Test for Random Number Generators]]. These validation tests are generic: the same tests apply whether validating the raw uniform generator, a derived random-variable generator, or the inputs to a simulation model.
 
 ## See also
-[[Mid-Square Method]], [[Mid-Product Method]], [[Linear Congruential Generator]], [[Multiplicative Congruential Generator]], [[Chi-Square Goodness-of-Fit Test for Randomness]], [[Monte Carlo Method]]
+[[Mid-Square Method]], [[Mid-Product Method]], [[Linear Congruential Generator]], [[Multiplicative Congruential Generator]], [[Chi-Square Uniformity Test for Random Number Generators]], [[Monte Carlo Method]]

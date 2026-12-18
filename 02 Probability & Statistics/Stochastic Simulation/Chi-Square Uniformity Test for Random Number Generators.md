@@ -1,5 +1,5 @@
 ---
-title: "Chi-Square Goodness-of-Fit Test for Randomness"
+title: "Chi-Square Uniformity Test for Random Number Generators"
 domain: "Probability & Statistics"
 course: "Stochastic Simulation"
 course_code: "MA2004B"
@@ -34,4 +34,4 @@ $$
 tests $s$-dimensional uniformity over the hypercube $F_0 = U([0,1]^s)$ — i.e. it can also detect serial correlation between successive draws (the generator's second defining requirement, alongside marginal uniformity — see [[Pseudorandom Number Generator]]), not just marginal non-uniformity.
 
 ## See also
-[[Pseudorandom Number Generator]], [[Linear Congruential Generator]]
+[[Pseudorandom Number Generator]], [[Linear Congruential Generator]], [[Chi-Square Goodness-of-Fit Test]] (the general test this note applies)

@@ -34,4 +34,4 @@ To guarantee the maximum possible period $m$, the parameters should be chosen as
 - **Seed $X_0$**: essentially irrelevant to the statistical properties of the resulting sequence — any valid starting value works equally well.
 
 ## See also
-[[Pseudorandom Number Generator]], [[Multiplicative Congruential Generator]], [[Chi-Square Goodness-of-Fit Test for Randomness]]
+[[Pseudorandom Number Generator]], [[Multiplicative Congruential Generator]], [[Chi-Square Uniformity Test for Random Number Generators]]
