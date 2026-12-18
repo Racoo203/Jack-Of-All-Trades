@@ -8,6 +8,7 @@ unit: "NLP Foundations"
 level: BSc
 status: drafted
 confidence: 0
+source: mixed
 tags: [nonlinear-optimization, calculus, ma2008b]
 ---
 ## Definition
@@ -36,6 +37,15 @@ Let $f\in C^2$ and $\nabla f(x^*)=0$. Taylor gives $f(x^*+h)-f(x^*)=\tfrac12h^TH
 - $H(x^*)$ indefinite ⇒ **saddle point**.
 - $H(x^*)$ only semidefinite ⇒ inconclusive (look at higher-order terms).
 One-variable version: $f'(c)=0$ and $f''(c)<0$ ⇒ relative max; $f''(c)>0$ ⇒ relative min; $f''(c)=0$ ⇒ no conclusion. First-derivative test: $f'$ changes $+\to-$ at $c$ ⇒ max; $-\to+$ ⇒ min.
+
+<!-- ADDED: MA1029 (two-variable form of the second-order test) -->
+### Two-variable test
+For $n=2$ let $D=\det H=f_{xx}f_{yy}-f_{xy}^2$ at a stationary point. A symmetric $2\times2$ matrix is positive definite iff $f_{xx}>0$ and $D>0$ (Sylvester's criterion; then $f_{yy}>0$ too), and $D=\lambda_1\lambda_2$. Hence:
+- $D>0$, $f_{xx}>0$ ⇒ local minimum; $D>0$, $f_{xx}<0$ ⇒ local maximum;
+- $D<0$ ⇒ saddle point (eigenvalues of opposite sign);
+- $D=0$ ⇒ inconclusive: $x^4+y^4$, $-x^4-y^4$ and $x^4-y^4$ all have $D=0$ at the origin, with a minimum, a maximum and a saddle.
+
+Worked case: $x^3-3xy+y^3$ in [[Hessian Matrix]].
 
 ### Unique local extremum ⇒ global (one variable)
 If $f$ is continuous on an interval $I$ and $c$ is its **only** relative extremum there, then $f(c)$ is the absolute extremum of that type on $I$ (otherwise, by the intermediate/extreme value theorems, another relative extremum would have to exist).
