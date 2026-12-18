@@ -99,11 +99,13 @@ A parallel, purely algebraic thread — [[Geometrically Independent vs Linearly 
 - [[Vietoris-Rips Complex]]: $\sigma \in VR_r(P) \iff d(p,q)\le 2r\ \forall p,q\in\sigma$; determined by its 1-skeleton
 - [[Alpha Complex]]: nerve of the Voronoi-restricted balls $D_p^\alpha$; a computationally cheap subcomplex of Vietoris-Rips
 - [[Takens' Embedding Theorem]]: sliding-window embedding $\Phi_{(\phi,y)}: M \to \mathbb{R}^{2m+1}$ of a time series
+- Added from the MA3001B review module: [[Simplicial Filtration]], [[Persistent Homology]], [[Persistence Diagram]], [[Bottleneck Distance]], [[Persistence Diagram Vectorization]], [[Topological Features for Neural Networks]] (see [[MOC - Models and Topological Data Analysis]])
 
 ### Mapper and Applications
 
 - [[Mapper Algorithm]]: filter $f:X\to\mathbb{R}^d$, cover with overlap, cluster preimages, build the nerve graph
 - [[Mapper Filter Functions]]: density (KDE / neighbor count), eccentricity $E_p(x)$, PCA, UMAP
+- [[Mapper Hyperparameter Ranking]] (MA3001B): scoring and ranking Mapper configurations
 - [[Geometrically Independent vs Linearly Independent Vectors]]: $v_0,\dots,v_m$ geom. independent $\iff$ $v_1-v_0,\dots,v_m-v_0$ lin. independent — the fact that makes simplices well-defined
 - [[Distance and Similarity Measures in Data Science]]: cosine similarity, Hamming, Manhattan, Chebyshev, Minkowski, Jaccard, Haversine, Sørensen–Dice
 
@@ -131,7 +133,8 @@ Finite metric space (point cloud)
                                                      ├─> Vietoris-Rips Complex
                                                      └─> Alpha Complex
                                                               │
-                                                     Filtration ──> Persistent Homology / Betti numbers over r
+                                                     Simplicial Filtration ──> Persistent Homology ──> Persistence Diagram
+                                                                                        (MA3001B notes)
 
 Time series ──Takens' Embedding──> point cloud in R^(2m+1) ──> (feed into TDA pipeline above)
 
@@ -171,5 +174,5 @@ Point cloud + filter function (density/eccentricity/PCA/UMAP) ──Mapper Algor
 
 - _How exactly does the professor want the Gromov-Hausdorff distance computed for the graded homework — via the explicit distance-matrix-over-$Z$ construction, or is the closed-form infimum enough?_
 - _Is the appendix list of Data Science metrics (cosine, Hamming, Manhattan, Chebyshev, Minkowski, Jaccard, Haversine, Sørensen–Dice) examined as proofs-that-it's-a-metric, or only as applied computations (per Actividad 1.2)?_
-- _Which persistence-diagram distance is used in this course to compare diagrams — bottleneck, Wasserstein, or the Gromov-Hausdorff distance mentioned in Lecture 5? The lecture notes mention both without settling on one._
-- _Module 2's homology-persistence content (persistence diagrams, barcodes, stability theorem, persistence images) is described in the syllabus but not yet covered in the lecture notes I've seen — flag as a gap once those slides arrive._
+- _Which persistence-diagram distance is used in this course to compare diagrams — bottleneck, Wasserstein, or the Gromov-Hausdorff distance mentioned in Lecture 5? The lecture notes mention both without settling on one._ MA3001B (2026-12-18): the review module compares diagrams with `persim` (bottleneck and Wasserstein); both are in [[Bottleneck Distance]], with the Gromov-Hausdorff stability bound.
+- _Module 2's homology-persistence content (persistence diagrams, barcodes, stability theorem, persistence images) is described in the syllabus but not yet covered in the lecture notes I've seen — flag as a gap once those slides arrive._ Filled from the MA3001B review module (2026-12-18): see the "Added from the MA3001B review module" line in the concept map.

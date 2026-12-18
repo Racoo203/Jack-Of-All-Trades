@@ -8,6 +8,8 @@ unit: "Homology"
 level: BSc
 status: drafted
 confidence: 0
+source: mixed
+source_ref: "MA2007B course notes; MA3001B TDA Review, Sesion 2 slides, scanned notes and exercise list"
 tags: [tda, homology]
 ---
 ## Definition
@@ -35,8 +37,35 @@ $$
 
 Together, $(\beta_0,\beta_1,\beta_2,\dots)$ and the [[Triangulation and Euler Characteristic|Euler characteristic]] are the two standard combinatorial invariants used to recognize a triangulated space; unlike $\chi$, the individual Betti numbers give dimension-by-dimension information rather than a single alternating sum.
 
+### Ranks for the hollow tetrahedron (MA3001B)
+The boundary of a tetrahedron has $4$ vertices, $6$ edges and $4$ triangles. Its edge graph is connected, so $\operatorname{rank}\partial_1=4-1=3$. Over $\mathbb Z_2$ the boundaries of the four triangles add up to $0$, because every edge lies in exactly two triangles, while any three of them are independent, so $\operatorname{rank}\partial_2=3$. Then
+$$
+\beta_0=4-3=1,\qquad \beta_1=(6-3)-3=0,\qquad \beta_2=(4-3)-0=1 .
+$$
+
+### Betti numbers of standard spaces over $\mathbb Z_2$ (MA3001B)
+The Sesion 2 exercise list. Each row was checked by computing the ranks of a triangulation in code (see [[Triangulation and Euler Characteristic]]), and each satisfies $\chi=\beta_0-\beta_1+\beta_2$.
+
+| Space | $\beta_0$ | $\beta_1$ | $\beta_2$ | $\chi$ |
+|---|---|---|---|---|
+| circle $S^1$ | 1 | 1 | 0 | 0 |
+| annulus | 1 | 1 | 0 | 0 |
+| figure eight | 1 | 2 | 0 | $-1$ |
+| cylinder | 1 | 1 | 0 | 0 |
+| Möbius band | 1 | 1 | 0 | 0 |
+| sphere $S^2$ | 1 | 0 | 1 | 2 |
+| torus $T^2$ | 1 | 2 | 1 | 0 |
+| Klein bottle | 1 | 2 | 1 | 0 |
+| projective plane $\mathbb{RP}^2$ | 1 | 1 | 1 | 1 |
+
+The annulus, cylinder and Möbius band all deformation-retract to a circle (see [[Homotopy and Homotopy Equivalence]]), so they share its Betti numbers.
+<!-- ADDED: canonical, not in course sources -->
+The last two rows depend on the coefficients. With rational or real coefficients the Klein bottle has $(1,1,0)$ and $\mathbb{RP}^2$ has $(1,0,0)$. The extra $\mathbb Z_2$ classes come from torsion in integer homology, which $\mathbb Z_2$ coefficients detect. $\chi$ is the same either way. All computations in this course use $\mathbb Z_2$, as `ripser` does by default.
+
+Persistent versions of these numbers, which track how $\beta_k$ changes along a filtration, are in [[Persistent Homology]].
+
 ## Examples
 For the tetrahedron-boundary triangulation of $S^2$ (see [[Triangulation and Euler Characteristic]]): $\beta_0=1$ (connected), $\beta_1=0$ (no independent loops — every loop bounds a disk on the sphere), $\beta_2=1$ (one enclosed void). Consistent with $\chi = \beta_0-\beta_1+\beta_2 = 1-0+1=2$.
 
 ## See also
-[[Homology Group]], [[Boundary Operator]], [[Triangulation and Euler Characteristic]], [[Connectedness]], [[Basis and Dimension]]
+[[Homology Group]], [[Boundary Operator]], [[Triangulation and Euler Characteristic]], [[Connectedness]], [[Basis and Dimension]], [[Persistent Homology]]

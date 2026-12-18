@@ -47,4 +47,4 @@ $$S=3\cdot\tfrac12\begin{pmatrix}1&1\\1&1\end{pmatrix}+1\cdot\tfrac12\begin{pmat
 The first principal component is the equal-weight index $(x_1+x_2)/\sqrt2$ and explains $3/(3+1)=75\%$ of the total variance.
 
 ## See also
-[[Eigenvalues and Eigenvectors]], [[Diagonalization]], [[Orthonormal Basis]], [[Principal Component Analysis]], [[Definiteness of Quadratic Forms]], [[Matrix Algebra Foundations for Multivariate Analysis]], [[Spectral Decomposition of a Transition Matrix]]
+[[Eigenvalues and Eigenvectors]], [[Diagonalization]], [[Orthonormal Basis]], [[Principal Component Analysis]], [[Definiteness of Quadratic Forms]], [[Matrix Algebra Foundations for Multivariate Analysis]], [[Spectral Decomposition of a Transition Matrix]], [[Singular Value Decomposition]]

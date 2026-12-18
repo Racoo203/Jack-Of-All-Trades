@@ -15,7 +15,8 @@ tags:
 
 The vault is filed by concept, not by course. Every note from this course carries `course_code: MA3001B` in its frontmatter (plus `course_name`, and `course_unit` where the course had chapters), so this page is the course index. Concept folders holding its notes:
 
-- `09 Computer Science & Data Engineering/Data Structures and Algorithms/` (16)
+- `09 Computer Science & Data Engineering/Data Structures and Algorithms/` (16 + 3 from the Models module)
+- Models and TDA module: `06/Deep Learning/`, `06/Machine Learning/Clustering/`, `03/Time Series Analysis/`, `02/Statistical Inference/`, `01/Topological Data Analysis/`, `02/Multivariate Statistics/Dimension Reduction/`, `01/Linear Algebra/Eigen Theory/` (see [[MOC - Models and Topological Data Analysis]])
 
 ```base
 views:
@@ -46,8 +47,8 @@ Two modules are *reviews* of material already in the vault, so they extend exist
 
 | Module | Notes live in | Status |
 |---|---|---|
-| Topological Data Analysis Review | `01 Mathematical Foundations/Topology/`, `Algebraic Topology/`, `Topological Data Analysis/` — see [[MOC - Geometry and Topology for Data Science]] | 38 notes drafted/seeding already (MA2007B); review module adds nothing new unless it covers topics outside MA2007B |
-| Machine Learning Models Review | `06 Machine Learning & AI/Machine Learning/` | 1 empty stub ([[Regularization]]) — effectively unstarted |
+| Topological Data Analysis Review | `01 Mathematical Foundations/Topology/`, `Algebraic Topology/`, `Topological Data Analysis/` — see [[MOC - Geometry and Topology for Data Science]] | 38 notes from MA2007B; the review (TDA half of Modelos y TDA) added 13 notes and extended 6 on 2026-12-18; see [[MOC - Models and Topological Data Analysis]] |
+| Machine Learning Models Review (Modelos y TDA) | `06/Deep Learning/`, `06/Machine Learning/Clustering/`, `03/Time Series Analysis/`, `02/Statistical Inference/`, `09/Data Structures and Algorithms/`; see [[MOC - Models and Topological Data Analysis]] | Done 2026-12-18. Models half: 21 new or filled notes + 4 extended. TDA half: 13 new + 6 extended |
 | Data Structures and Algorithms | `09 Computer Science & Data Engineering/Data Structures and Algorithms/` | 16 notes (9 drafted, 6 seeding, 1 empty) |
 | Databases & SQL | `09 Computer Science & Data Engineering/Databases & SQL/` | unstarted |
 | Cloud Computing | `09 Computer Science & Data Engineering/Cloud Computing/` | unstarted (related class work: federated learning activity) |
@@ -82,6 +83,9 @@ Course material for each module goes in the mirrored `Resources/09 Computer Scie
 - [[Merge Sort]] — divide and conquer, $O(n \log n)$
 - [[Quick Sort]] — pivot partitioning, $O(n \log n)$ expected, $O(n^2)$ worst
 
+### Models and TDA
+Indexed in [[MOC - Models and Topological Data Analysis]]: sequence models ([[Recurrent Neural Networks]], [[Long Short-Term Memory]], [[Transformer]]), time series ([[KPSS Test]], [[SARIMA Model]], [[Holt-Winters Method]]), clustering ([[DBSCAN]], [[Gaussian Mixture Model]], [[Spectral Clustering]]) and text embeddings ([[Embeddings]], [[Approximate Nearest Neighbor Search]]). TDA half: persistence ([[Persistent Homology]], [[Persistence Diagram]], [[Bottleneck Distance]]), TDA for ML ([[Persistence Diagram Vectorization]], [[Topological Features for Neural Networks]]), Mapper tuning ([[Mapper Hyperparameter Ranking]]) and projections ([[Multidimensional Scaling]], [[UMAP]], [[t-SNE]]).
+
 ### Other modules
 _To be mapped when each module's batch starts (see the vault strategy doc for the ranked order)._
 
@@ -107,7 +111,7 @@ _Fill in once each module's assessment format is known (and whether the cumulati
 
 - [ ] Official course name and code for this class — rename this MOC and set `course_code`.
 - [ ] Module schedule: which modules are done, current, upcoming, and how each is assessed? Drives the population order.
-- [ ] Does the TDA Review module cover anything beyond MA2007B (e.g. persistence landscapes, vectorisations for ML)? If so, add notes to the matching concept folder (likely `01/Topological Data Analysis/`) with `course_code: MA3001B`.
+- [x] Does the TDA Review module cover anything beyond MA2007B (e.g. persistence landscapes, vectorisations for ML)? Yes: filtrations, persistence, diagram distances, vectorization, TDA with neural networks, Mapper hyperparameter ranking and dimension reduction. Notes added 2026-12-18 with `course_code: MA3001B`.
 - [ ] **Correctness flags in existing DSA notes (not edited — check and fix):**
   - [[Universal Hashing]] states $P(h_{a,b}(x)=h_{a,b}(y)) = \tfrac1m$ with only $p>m$. The standard result is $\le \tfrac1m$ with $p \ge |U|$ (key-universe size) and $a \neq 0$ — [[Hashing Tables]] already states it that way, so the two notes disagree. Proof is still a placeholder.
   - [[Ordering Algorithms]]: "We say that $g(n)$ is of class $\mathcal{O}(g(n))$" should read $f(n)$.

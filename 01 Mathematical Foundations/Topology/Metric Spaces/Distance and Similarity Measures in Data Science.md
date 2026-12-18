@@ -8,6 +8,8 @@ unit: "Metric Spaces"
 level: BSc
 status: seeding
 confidence: 0
+source: mixed
+source_ref: "MA2007B Actividad 1.2; MA3001B TDA Review, DimensionReduction notebook (Bray-Curtis)"
 tags: [metric-spaces, tda, seeding]
 ---
 ## Definition
@@ -31,8 +33,19 @@ The Manhattan, Chebyshev, and Minkowski ($p\ge1$) distances satisfy all three [[
 ### Choice of metric depends on data type
 Binary/categorical data typically favors Hamming or Jaccard/Sørensen–Dice; text and embedding vectors favor cosine similarity (ignoring magnitude); grid-like or high-dimensional numeric data favor Manhattan or Chebyshev depending on whether "any large single-coordinate difference" or "total accumulated difference" should dominate; geographic coordinates require Haversine rather than Euclidean distance.
 
+### Bray-Curtis dissimilarity (MA3001B)
+For non-negative vectors $a,b$, such as species or genome counts,
+$$
+BC(a,b)=\frac{\sum_i\lvert a_i-b_i\rvert}{\sum_i(a_i+b_i)}\in[0,1],
+$$
+which is the Manhattan distance divided by the total abundance of the two samples. It is $0$ for identical samples and $1$ for samples with no feature in common. It is the standard dissimilarity for ecological and microbiome counts, and the course used it for PCoA, UMAP and Mapper on microbiome data (see [[Multidimensional Scaling]], [[UMAP]], [[Mapper Hyperparameter Ranking]]).
+
+It is **not a metric**: the triangle inequality fails. For $x=(1,0)$, $y=(1,1)$ and $z=(0,1)$, $BC(x,z)=2/2=1$ but $BC(x,y)+BC(y,z)=\tfrac13+\tfrac13=\tfrac23$. Because it is not Euclidean, PCoA on Bray-Curtis distances can produce negative eigenvalues. It depends on absolute abundances, so it is often applied to relative abundances or to TF-IDF-weighted counts, as in the course notebook.
+
+**Course example.** For $A=(10,5,0)$ and $B=(2,3,8)$: $\sum\lvert a_i-b_i\rvert=8+2+8=18$ and $\sum(a_i+b_i)=28$, so $BC=18/28\approx0.643$. The Euclidean distance is $\sqrt{64+4+64}=\sqrt{132}\approx11.49$.
+
 ## Examples
 For binary vectors $x=(1,0,1,1)$, $y=(1,1,0,1)$: Hamming distance is $2$ (positions $2$ and $3$ differ); treating them as sets $A=\{1,3,4\}$, $B=\{1,2,4\}$ (indices of the $1$s), $J(A,B) = |\{1,4\}|/|\{1,2,3,4\}| = 2/4 = 0.5$, and $DSC(A,B) = 2\cdot2/(3+3) = 2/3$.
 
 ## See also
-[[Metric Space]], [[Balls and Spheres]], [[Mapper Filter Functions]], [[Statistical Distance and Mahalanobis Distance]]
+[[Metric Space]], [[Balls and Spheres]], [[Mapper Filter Functions]], [[Statistical Distance and Mahalanobis Distance]], [[Multidimensional Scaling]]
