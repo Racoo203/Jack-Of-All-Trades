@@ -9,7 +9,7 @@ level: BSc
 status: drafted
 confidence: 0
 source: mixed
-source_ref: "F1009 Tarea 2 (transformaciones curvilíneas); F1009 Formulario P1 (5)–(6)"
+source_ref: "F1009 Tarea 2 (transformaciones curvilíneas); F1009 Formulario P1 (5)–(6); F1010 Curvilineas and CoordenadasCurvilineas-SdV (factores de escala; Boas §10.8)"
 tags: [vector-calculus, coordinates, jacobian]
 ---
 ## Definition
@@ -46,6 +46,16 @@ The curl in orthogonal coordinates is the determinant formula in [[Curl]].
 
 Spherical Laplacian: $\nabla^2f=\frac{1}{r^2}\partial_r(r^2f_r)+\frac{1}{r^2\sin^2\phi}f_{\theta\theta}+\frac{1}{r^2\sin\phi}\partial_\phi(\sin\phi\,f_\phi)$.
 
+### Polar velocity and acceleration
+<!-- ADDED: F1010 homework (factores de escala) -->
+Notation: F1010 writes $(\rho,\varphi)$ for polar coordinates. Since $\partial_\varphi e_\rho=e_\varphi$ and $\partial_\varphi e_\varphi=-e_\rho$, along a path $\dot e_\rho=\dot\varphi\,e_\varphi$ and $\dot e_\varphi=-\dot\varphi\,e_\rho$. Differentiating $\mathbf r=\rho\,e_\rho$ twice:
+$$\mathbf v=\dot\rho\,e_\rho+\rho\dot\varphi\,e_\varphi,\qquad\mathbf a=(\ddot\rho-\rho\dot\varphi^2)\,e_\rho+(\rho\ddot\varphi+2\dot\rho\dot\varphi)\,e_\varphi .$$
+The centripetal term $-\rho\dot\varphi^2$ and the Coriolis term $2\dot\rho\dot\varphi$ come only from the rotation of the frame.
+
+### Other orthogonal systems
+<!-- ADDED: F1010 homework (factores de escala) -->
+Parabolic cylindrical coordinates $x=uv$, $y=\tfrac12(u^2-v^2)$, $z=z$: $\partial_u\mathbf r=(v,u,0)$ and $\partial_v\mathbf r=(u,-v,0)$ are orthogonal, with $h_u=h_v=\sqrt{u^2+v^2}$, $h_z=1$, so $\nabla^2f=\frac{f_{uu}+f_{vv}}{u^2+v^2}+f_{zz}$. The Laplacian in each system is what [[Separation of Variables (PDE)]] separates; in cylindrical coordinates it leads to [[Bessel Functions]].
+
 ## Examples
 Cylindrical divergence (the template homework 2 asks you to replicate in spherical coordinates): with $h=(1,r,1)$,
 $$\nabla\cdot F=\frac{1}{r}\left[\partial_r(rF_r)+\partial_\theta F_\theta+\partial_z(rF_z)\right]=\frac1r\partial_r(rF_r)+\frac1r\partial_\theta F_\theta+\partial_zF_z .$$
@@ -54,4 +64,4 @@ $$\nabla\cdot F=\frac{1}{r^2\sin\phi}\left[\partial_r(r^2\sin\phi\,F_r)+\partial
 Check on $F=r\,e_r=(x,y,z)$: $\frac{1}{r^2}\partial_r(r^3)=3$ ✓.
 
 ## See also
-[[Gradient]], [[Divergence]], [[Curl]], [[Determinant]], [[Surface Integral]], [[Divergence Theorem]]
+[[Gradient]], [[Divergence]], [[Curl]], [[Determinant]], [[Surface Integral]], [[Divergence Theorem]], [[Separation of Variables (PDE)]], [[Laplace's Equation]]

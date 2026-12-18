@@ -24,7 +24,7 @@ $$sX(s)=AX(s)+BU(s)\;\Rightarrow\;(sI-A)X(s)=BU(s)\;\Rightarrow\;X(s)=(sI-A)^{-1
 $$Y(s)=CX(s)+DU(s)=\left[C(sI-A)^{-1}B+D\right]U(s).$$
 Hence
 $$\boxed{G(s)=C(sI-A)^{-1}B+D=\frac{C\,\operatorname{adj}(sI-A)\,B}{\det(sI-A)}+D.}$$
-The poles of $G$ are among the roots of $\det(sI-A)=0$, i.e. the [[Eigenvalues and Eigenvectors|eigenvalues]] of $A$ — which is why stability can be read from $A$ (see [[BIBO Stability and Pole Location]]). $\Phi(s)=(sI-A)^{-1}$ is the Laplace transform of the [[State Transition Matrix]] $e^{At}$. For MIMO systems the same formula gives the **transfer matrix** $G(s)$ ($q\times p$).
+The poles of $G$ are among the roots of $\det(sI-A)=0$, i.e. the [[Eigenvalues and Eigenvectors|eigenvalues]] of $A$ — which is why stability can be read from $A$ (see [[BIBO Stability and Pole Location]]). $\Phi(s)=(sI-A)^{-1}$ is the Laplace transform of the [[Matrix Exponential|State Transition Matrix]] $e^{At}$. For MIMO systems the same formula gives the **transfer matrix** $G(s)$ ($q\times p$).
 
 Tools needed (slides' reminder): matrix multiplication, cofactors, transpose, adjugate.
 

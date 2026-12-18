@@ -10,7 +10,7 @@ level: BSc
 status: drafted
 confidence: 0
 source: mixed
-source_ref: "MA2008B course material; F1009 Formulario 02 (derivative of the transform)"
+source_ref: "MA2008B course material; F1009 Formulario 02 (derivative of the transform); MA1002B Módulo 2 slides (La T de Laplace resolviendo ED, uso de teoremas, sistemas ED con Laplace)"
 tags: [control-theory, differential-equations, ma2008b]
 ---
 ## Definition
@@ -64,6 +64,12 @@ Example: $\mathcal L\{t\sin2t\}=-\frac{d}{ds}\frac{2}{s^2+4}=\frac{4s}{(s^2+4)^2
 ### Inverse transform and partial fractions
 $\mathcal L^{-1}$ is computed by decomposing $F(s)$ into [[Partial Fraction Decomposition|partial fractions]]. For distinct real linear factors the "cover-up" rule gives the coefficient of $\frac{1}{s-p}$ as $\lim_{s\to p}(s-p)F(s)$.
 
+### Systems of ODEs
+<!-- ADDED: MA1002B Módulo 2 (sistemas de ED con Laplace) -->
+Transforming each equation of $\mathbf x'=A\mathbf x+\mathbf f(t)$, $\mathbf x(0)=\mathbf x_0$ gives $s\mathbf X-\mathbf x_0=A\mathbf X+\mathbf F$, i.e.
+$$(sI-A)\,\mathbf X(s)=\mathbf x_0+\mathbf F(s).$$
+Solve this linear system in $s$ (elimination or Cramer's rule), split each component into [[Partial Fraction Decomposition|partial fractions]] and invert. $(sI-A)^{-1}$ is the transform of the [[Matrix Exponential]] $e^{At}$. Coupled tanks ([[Mixing Problems]]) and multi-loop circuits ([[RLC Circuit]]) are the course's examples. Example: $x'=-2x+y$, $y'=x-2y$, $x(0)=1$, $y(0)=0$ gives $(s+2)X-Y=1$, $-X+(s+2)Y=0$, so $X=\frac{s+2}{(s+1)(s+3)}=\frac{1/2}{s+1}+\frac{1/2}{s+3}$ and $Y=\frac{1}{(s+1)(s+3)}$; hence $x=\tfrac12(e^{-t}+e^{-3t})$, $y=\tfrac12(e^{-t}-e^{-3t})$.
+
 Other key results have their own notes: [[Convolution Theorem (Laplace)]], [[Initial and Final Value Theorems]].
 
 ## Examples
@@ -76,4 +82,4 @@ $$Q(s)=\frac{1.6\,e^{-3s}}{s(s+5)},\qquad \frac{1.6}{s(s+5)}=1.6\left(\frac{1/5}
 $$q(t)=0.32\left(1-e^{-5(t-3)}\right)\mathcal U(t-3),\qquad i(t)=q'(t)=1.6\,e^{-5(t-3)}\,\mathcal U(t-3).$$
 
 ## See also
-[[Transfer Function]], [[Unit Step and Dirac Delta Functions]], [[Convolution Theorem (Laplace)]], [[Initial and Final Value Theorems]], [[Mechanical and Electrical System Models]]
+[[Transfer Function]], [[Unit Step and Dirac Delta Functions]], [[Convolution Theorem (Laplace)]], [[Initial and Final Value Theorems]], [[Mechanical and Electrical System Models]], [[Partial Fraction Decomposition]], [[Linear Systems of ODEs]], [[Matrix Exponential]]

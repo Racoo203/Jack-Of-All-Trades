@@ -9,7 +9,7 @@ level: BSc
 status: drafted
 confidence: 0
 source: mixed
-source_ref: "MA1036 syllabus (2023), Tema 2.7; MA1036 Actividades retadoras (Legendre, Hermite, Laguerre)"
+source_ref: "MA1036 syllabus (2023), Tema 2.7; MA1036 Actividades retadoras (Legendre, Hermite, Laguerre); F1010 Actividades retadoras (same projects) and Polinomios ortogonales page (Zill & Cullen §6.4)"
 tags: [linear-algebra, orthogonality, special-functions]
 ---
 ## Definition
@@ -46,6 +46,10 @@ Each family solves a second-order linear ODE with variable coefficients, which t
 - Hermite (probabilists'): $y''-xy'+ny=0$
 - Laguerre: $xy''+(1-x)y'+ny=0$
 
+### Series origin
+<!-- ADDED: F1010 (series solutions and special functions) -->
+F1010 meets the same families as solutions of variable-coefficient ODEs. About the ordinary point $0$ ([[Power Series Solutions of ODEs]]), the Hermite equation in the physicists' form $y''-2xy'+2\alpha y=0$ has the recurrence $c_{n+2}=\frac{2(n-\alpha)}{(n+2)(n+1)}c_n$, which truncates to a polynomial exactly when $\alpha=n$ is a non-negative integer. Those are the physicists' polynomials $H_n^{\text{phys}}(x)=2^{n/2}H_n(\sqrt2\,x)$ in terms of the probabilists' $H_n$ above. Legendre's equation has regular singular points at $\pm1$ ([[Ordinary and Singular Points]]); only for integer $n$ is there a solution bounded at both ends, and it is $P_n$. Laguerre's equation has a regular singular point at $0$ with exponent $r=0$ ([[Frobenius Method]]). In [[Separation of Variables (PDE)]] these equations arise as eigenvalue problems ([[Boundary Value Problem]]), which is the deeper reason the solutions are orthogonal.
+
 ### Why they matter
 Best polynomial approximation in $L^2_w$ is the [[Orthogonal Projection]] $\sum_k\frac{\langle f,p_k\rangle}{\langle p_k,p_k\rangle}p_k$, with no linear system to solve. They are also the nodes of Gaussian quadrature, the separation-of-variables solutions in physics (Legendre: spherical problems; Hermite: quantum harmonic oscillator; Laguerre: hydrogen atom), and, for Hermite, the natural basis for functions of a standard normal variable.
 
@@ -54,4 +58,4 @@ Gram-Schmidt on $1,x,x^2$ in $C[-1,1]$ with $w=1$: $w_0=1$; $\langle x,1\rangle=
 Recurrence check, $n=1$: $2P_2=3xP_1-P_0=3x^2-1$ ✓.
 
 ## See also
-[[Gram-Schmidt Process]], [[Inner Product Space]], [[Orthogonal Projection]], [[Orthonormal Basis]], [[Normal distribution]]
+[[Gram-Schmidt Process]], [[Inner Product Space]], [[Orthogonal Projection]], [[Orthonormal Basis]], [[Normal distribution]], [[Power Series Solutions of ODEs]], [[Frobenius Method]], [[Bessel Functions]]
