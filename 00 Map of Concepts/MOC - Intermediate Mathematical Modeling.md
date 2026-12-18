@@ -45,7 +45,7 @@ MA1029 (Tecnológico de Monterrey, a five-week block taught in Spanish with WebA
 
 Week 2 introduces the [[Function of Several Variables]], read through its graph and level curves. The [[Quadric Surface|quadric surfaces]] are the catalogue of graphs and level surfaces of quadratic functions, and [[Limit and Continuity (Multivariable)|limits and continuity]] show the new difficulty of approaching a point from infinitely many directions.
 
-The remaining weeks (sources not downloaded; scope inferred from the course description, see Open questions) build differential calculus: the [[Partial Derivative]], [[Schwarz's Theorem]] on mixed partials, differentiability via the [[Tangent Plane and Linear Approximation]], the [[Chain Rule (Multivariable)]], the [[Directional Derivative]] and [[Gradient]]. They then optimize with the [[Hessian Matrix]], the [[Extreme Value Theorem]] and [[Lagrange Multipliers]]. Integral calculus follows: the [[Double Integral]] via [[Fubini's Theorem]], [[Double Integrals in Polar Coordinates]], the [[Triple Integral]] in cylindrical and spherical form, and [[Center of Mass and Moments]] as the physical application.
+The remaining weeks (sources not downloaded; coverage confirmed by Raúl) build differential calculus: the [[Partial Derivative]], [[Schwarz's Theorem]] on mixed partials, differentiability via the [[Tangent Plane and Linear Approximation]], the [[Chain Rule (Multivariable)]], the [[Directional Derivative]] and [[Gradient]]. They then optimize with the [[Hessian Matrix]], the [[Extreme Value Theorem]] and [[Lagrange Multipliers]]. Integral calculus follows: the [[Double Integral]] via [[Fubini's Theorem]], [[Double Integrals in Polar Coordinates]], the [[Triple Integral]] in cylindrical and spherical form, and [[Center of Mass and Moments]] as the physical application.
 
 ## Concept map
 
@@ -62,7 +62,7 @@ The remaining weeks (sources not downloaded; scope inferred from the course desc
 - [[Quadric Surface]]: six standard forms, traces; reduction by completing squares or by the [[Spectral Theorem]].
 - [[Limit and Continuity (Multivariable)]]: two-path test, squeeze, the polar-substitution trap ($\frac{x^2y}{x^4+y^2}$).
 
-### Cálculo diferencial multivariable (inferred)
+### Cálculo diferencial multivariable
 - [[Partial Derivative]]: slope of a trace; partials can exist without continuity.
 - [[Schwarz's Theorem]]: $f_{xy}=f_{yx}$ when continuous; fails for $\frac{xy(x^2-y^2)}{x^2+y^2}$.
 - [[Tangent Plane and Linear Approximation]]: $z-z_0=f_x\Delta x+f_y\Delta y$; $dz$ for error propagation; continuous partials ⇒ differentiable.
@@ -73,7 +73,7 @@ The remaining weeks (sources not downloaded; scope inferred from the course desc
 - [[Extreme Value Theorem]]: closed bounded region ⇒ absolute extrema; compare interior critical points with the boundary.
 - [[Lagrange Multipliers]] (MA2008B): $\nabla f=\lambda\nabla g$.
 
-### Cálculo integral multivariable (inferred)
+### Cálculo integral multivariable
 - [[Double Integral]]: Riemann sums; type I/II regions; reversing the order.
 - [[Fubini's Theorem]]: iterated integrals agree for continuous $f$; fails for $\frac{x^2-y^2}{(x^2+y^2)^2}$.
 - [[Double Integrals in Polar Coordinates]]: $dA=r\,dr\,d\theta$; Gaussian integral $\sqrt\pi$.
@@ -136,7 +136,7 @@ The two argumentative exams (E1 and E2) were graded on explaining how a system w
 
 ## Open questions
 
-- [ ] **Sources cover weeks 1–2 only.** The Canvas download has modules 03 (Semana 1) and 04 (Semana 2), the evaluation week and the welcome page; the module numbers skip 05 and 07, so weeks 3–4 were missing or empty when downloaded. The differential and integral calculus units here are inferred from the course description ("Ecuaciones Diferenciales y Cálculo Multivariado") and are canonical; check them against your own memory or notes of the course. Their notes have no `course_unit`.
+- [x] **Sources cover weeks 1–2 only.** The Canvas download has modules 03 (Semana 1) and 04 (Semana 2), the evaluation week and the welcome page; the module numbers skip 05 and 07, so weeks 3–4 were missing or empty when downloaded. The differential and integral calculus units here are inferred from the course description ("Ecuaciones Diferenciales y Cálculo Multivariado") and are canonical; check them against your own memory or notes of the course. Their notes have no `course_unit`, and are canonical. Raúl confirmed on 2026-12-18 that MA1029 taught both units, so the coverage markers were removed and the notes are `drafted`.
 - [ ] The welcome page lists differential equations as course content. No MA1029 material on them survived, so no DE notes are coded MA1029; the F1010 notes cover the topic.
 - [ ] Correction: the quadric table said the two-sheet hyperboloid has elliptical horizontal traces for "z > c ó z < c"; it is $z>c$ or $z<-c$ (fixed in [[Quadric Surface]]).
 - [ ] Not ingested: WebAssign homework (Tareas 1–3 and the diagnostic exam live on WebAssign, not Canvas), the Mathematica access activity (licensing only), and the rubric-only exam pages. Actividad 2 (Mathematica) and Actividad 2 (Cuádricas) pages were empty apart from the quadric table image.

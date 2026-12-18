@@ -18,13 +18,16 @@ $$\max\sum_jv_jx_j\quad\text{s.t.}\quad\sum_jw_jx_j\le W,\quad x_j\in\{0,1\}.$$
 It models any single-budget selection: projects under a capital budget, cargo under a weight limit, tasks under a time limit. Variants: the bounded/unbounded knapsack ($x_j\in\{0,\dots,u_j\}$ or $\mathbb Z_{\ge0}$), and the multidimensional knapsack (several resource constraints).
 
 ## Properties
+<!-- ADDED: canonical, not in course sources -->
 ### LP relaxation is solved greedily
 Sort the items by value density $v_j/w_j$ in decreasing order and take them whole until the next one does not fit; take that **critical item** fractionally. This greedy solution is optimal for the relaxation $0\le x_j\le1$.
 *Reason.* An exchange argument: moving weight from a lower-density item to a higher-density one never decreases value. The relaxation has at most one fractional variable, and its value is the upper bound used in [[Branch and Bound]].
 
+<!-- ADDED: canonical, not in course sources -->
 ### Greedy is not optimal for 0–1
 Taking items by density without splitting can be arbitrarily bad. With $(v,w)=(2,1)$ and $(W,W)$ and capacity $W$, greedy takes the first item and gets $2$, while the optimum takes the second and gets $W$. Taking the better of the greedy solution and the single best item is a $\tfrac12$-approximation.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Dynamic programming
 With integer weights, let $f(j,c)$ be the best value using items $1..j$ with capacity $c$:
 $$f(j,c)=\max\{f(j-1,c),\ v_j+f(j-1,c-w_j)\ \text{if}\ w_j\le c\},\qquad f(0,c)=0 .$$

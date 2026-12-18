@@ -48,6 +48,7 @@ Let $x_j$ be the amount put into project $j$ and $y_t$ the cash left in the bank
 ### Multi-stage production (process networks)
 When a product can be sold or processed further (raw material → intermediate → premium product), define one variable per flow: units sold at each stage and units sent to further processing. Link them with yield equations. Labour and material limits apply across stages.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Modeling checklist
 - State each variable's units and time index.
 - Check every constraint's units on both sides.

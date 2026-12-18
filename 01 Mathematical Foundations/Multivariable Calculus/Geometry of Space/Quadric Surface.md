@@ -31,15 +31,19 @@ By a rotation and a translation of axes, every non-degenerate quadric takes one 
 In each hyperboloid the axis of symmetry is the variable with the odd sign (the negative term for one sheet, the positive term for two sheets). Two minus signs mean two sheets. For the paraboloids, the axis is the variable that appears to the first power.
 
 ## Properties
+<!-- ADDED: canonical, not in course sources -->
 ### Reduction by completing the square
 If there are no cross terms ($D=E=F=0$), completing the square in each variable translates the surface to a standard form centred at the new origin. Linear terms in a variable that has no square term instead produce a paraboloid with that variable as its axis.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Reduction by diagonalization
 Write the quadratic part as $\mathbf x^T M\mathbf x$ with $M$ symmetric (off-diagonal entries $D/2$, $E/2$, $F/2$). By the [[Spectral Theorem]] there is a rotation $\mathbf x=Q\mathbf u$ with $Q^TMQ=\operatorname{diag}(\lambda_1,\lambda_2,\lambda_3)$, which removes the cross terms. For a central quadric $\mathbf x^TM\mathbf x=1$: all $\lambda_i>0$ gives an ellipsoid; two positive and one negative gives a one-sheet hyperboloid; one positive and two negative gives two sheets; none positive gives the empty set. This is the same sign pattern used in [[Definiteness of Quadratic Forms]].
 
+<!-- ADDED: canonical, not in course sources -->
 ### Graphs and level sets
 The paraboloids are graphs $z=f(x,y)$ of quadratic functions, so they are the local model of a function near a critical point: an elliptic paraboloid near a minimum or maximum, and a hyperbolic paraboloid near a saddle point (see [[Hessian Matrix]]). The ellipsoids and hyperboloids are level surfaces of quadratic functions of three variables (see [[Function of Several Variables]]).
 
+<!-- ADDED: canonical, not in course sources -->
 ## Examples
 **Completing the square.** $x^2+2z^2-6x-y+10=0$ becomes $(x-3)^2+2z^2-y+1=0$, i.e. $y-1=(x-3)^2+2z^2$: an elliptic paraboloid with vertex $(3,1,0)$, opening along the positive $y$-axis. The traces $y=k>1$ are ellipses and the traces $x=3$ and $z=0$ are parabolas.
 

@@ -29,12 +29,15 @@ $$z=\bar z-\sum_{j\in N}\bar c_j\,x_j\quad(\text{row }0:\ z+\textstyle\sum_{j\in
 For a minimization, either maximize $-z$ or reverse the signs in steps 2–3.
 
 ## Properties
+<!-- ADDED: canonical, not in course sources -->
 ### Why the ratio test keeps feasibility
 Increasing $x_k$ from $0$ changes row $i$ to $x_{B_i}=\bar b_i-\bar a_{ik}x_k$. Rows with $\bar a_{ik}\le0$ never go negative. The others hit zero at $x_k=\bar b_i/\bar a_{ik}$, so the smallest ratio is the largest step that keeps every variable $\ge0$. The variable that hits zero first becomes nonbasic, and the new point is the adjacent vertex.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Why the optimality test is correct
 Row 0 says $z=\bar z-\sum_{j\in N}\bar c_jx_j$ for **every** feasible $x$, not just the current one. If all $\bar c_j\ge0$, then since $x_j\ge0$ no feasible point has $z>\bar z$. The values $\bar c_j$ are the **reduced costs**, and $\bar c_{s_i}$ for slack $s_i$ is the shadow price of constraint $i$ (see [[LP Duality]]).
 
+<!-- ADDED: canonical, not in course sources -->
 ### Termination and degeneracy
 Each nondegenerate pivot strictly improves $z$, and there are finitely many bases, so the method terminates. A **degenerate** BFS has a basic variable equal to $0$. Then a pivot can have step length $0$, and the method can in principle **cycle** through bases. Bland's rule (choose the lowest-index eligible entering and leaving variables) prevents cycling. Worst-case complexity is exponential (Klee–Minty cubes), but in practice the number of pivots grows roughly linearly with $m$.
 
@@ -47,6 +50,7 @@ Each nondegenerate pivot strictly improves $z$, and there are finitely many base
 ### Matrix form
 With basis matrix $B$, the tableau equals $x_B=B^{-1}b-B^{-1}Nx_N$ and $\bar c_N^T=c_B^TB^{-1}N-c_N^T$. The [[Revised Simplex Method]] works with these formulas instead of the full tableau.
 
+<!-- ADDED: canonical, not in course sources -->
 ## Examples
 $\max z=3x_1+5x_2$ s.t. $x_1\le4$, $2x_2\le12$, $3x_1+2x_2\le18$, $x\ge0$, with slacks $s_1,s_2,s_3$.
 - **Start.** Basis $(s_1,s_2,s_3)=(4,12,18)$, $z=0$; row 0 is $z-3x_1-5x_2=0$.

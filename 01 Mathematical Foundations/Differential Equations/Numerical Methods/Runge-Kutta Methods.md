@@ -25,6 +25,7 @@ y_{n+1}&=y_n+\tfrac h6\left(k_1+2k_2+2k_3+k_4\right).
 For systems, $y$ and every $k_i$ are vectors.
 
 ## Properties
+<!-- ADDED: canonical, not in course sources -->
 ### Order
 RK4 has local truncation error $O(h^5)$ and global error $O(h^4)$: halving the step divides the error by about $16$. The weights are chosen so that the expansion of $y_{n+1}$ matches the Taylor series of the exact solution through $h^4$ without computing derivatives of $f$. When $f$ depends on $x$ only, RK4 reduces to **Simpson's rule** on $[x_n,x_{n+1}]$ (weights $\tfrac16,\tfrac46,\tfrac16$ with $k_2=k_3$).
 

@@ -34,6 +34,7 @@ For $\mathbf x'=A\mathbf x+\mathbf f(t)$ with fundamental matrix $\Phi(t)$ (colu
 $$\mathbf x_p=\Phi(t)\int\Phi(t)^{-1}\mathbf f(t)\,dt,$$
 integrated component by component. With $\Phi=e^{At}$ this is the variation-of-constants formula of the [[Matrix Exponential]]. The scalar formula is the special case of the companion system.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Compared with undetermined coefficients
 Works for any continuous $R$ and for variable coefficients, but needs $y_1,y_2$ and two integrals that may not be elementary. The [[Method of Undetermined Coefficients]] is quicker when it applies.
 

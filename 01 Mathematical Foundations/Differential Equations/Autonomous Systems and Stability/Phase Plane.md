@@ -26,6 +26,7 @@ If $P,Q$ and their first partial derivatives are continuous on a region $R$, thr
 3. a **periodic solution (cycle)**: $\mathbf X(t+T)=\mathbf X(t)$, a closed curve.
 Because of uniqueness, trajectories never cross, and a non-constant trajectory cannot reach a critical point in finite time.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Autonomy means time-shift invariance
 If $\mathbf X(t)$ is a solution so is $\mathbf X(t+c)$: the trajectory depends only on the starting point, not the starting time. That is why the portrait can be drawn in the plane without a time axis.
 

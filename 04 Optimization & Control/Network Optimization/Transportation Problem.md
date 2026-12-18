@@ -18,6 +18,7 @@ $$\min\sum_{i,j}c_{ij}x_{ij}\quad\text{s.t.}\quad\sum_jx_{ij}=s_i\ (\forall i),\
 The problem is **balanced** if $\sum_is_i=\sum_jd_j$. Otherwise add a dummy destination (with demand equal to the excess supply and zero cost, meaning unshipped goods) or a dummy source (excess demand, meaning unmet demand, possibly with a shortage penalty). Arcs that are not allowed get a prohibitive cost $M$. It is a special [[Minimum-Cost Flow Problem]].
 
 ## Properties
+<!-- ADDED: canonical, not in course sources -->
 ### Structure
 - A balanced problem is always feasible (for example, by the northwest-corner rule).
 - One of the $m+n$ equations is redundant, so a basic feasible solution has $m+n-1$ basic cells.
@@ -38,9 +39,11 @@ The dual of the transportation LP has variables $u_i$ (sources) and $v_j$ (desti
 
 This is the [[Simplex Method]] carried out on the cost table.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Degeneracy
 If an allocation exhausts a row and a column at once, the basis has fewer than $m+n-1$ positive cells. Keep a basic cell with value $0$ so that the $u_i,v_j$ can still be computed.
 
+<!-- ADDED: canonical, not in course sources -->
 ## Examples
 Three plants with supplies $35,50,40$ and four cities with demands $45,20,30,30$ (balanced at $125$), costs
 $$C=\begin{pmatrix}8&6&10&9\\9&12&13&7\\14&9&16&5\end{pmatrix}.$$

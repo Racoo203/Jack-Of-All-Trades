@@ -29,6 +29,7 @@ whose roots $r_1\ge r_2$ (real case) are the **exponents** at the singular point
 ### Origin of the indicial equation
 Near $0$, $P\approx p_0/x$ and $Q\approx q_0/x^2$, so the equation looks like the [[Cauchy-Euler Equation]] $x^2y''+p_0xy'+q_0y=0$, whose solutions are $x^r$ with exactly this $r$. Frobenius corrects $x^r$ by a power series.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Why the cases arise
 The recurrence has the form $F(n+r)c_n=(\text{combination of }c_0,\dots,c_{n-1})$ with $F(r)=r(r-1)+p_0r+q_0$. For $r=r_1$, $F(n+r_1)\ne0$ for all $n\ge1$, so $y_1$ always exists. For $r=r_2$ the factor $F(n+r_2)$ vanishes when $n=r_1-r_2$: if the right side is also zero, $c_n$ is free and a second series exists ($C=0$); otherwise a logarithm is forced. A second solution can always be produced by [[Reduction of Order]].
 

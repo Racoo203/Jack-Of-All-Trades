@@ -25,6 +25,7 @@ Common extensions:
 With one vehicle and unlimited capacity, the CVRP is the travelling salesman problem (TSP).
 
 ## Properties
+<!-- ADDED: canonical, not in course sources -->
 ### Formulation (two-index, outline)
 Let $x_{ij}\in\{0,1\}$ mean that some vehicle travels from $i$ to $j$. Minimize $\sum c_{ij}x_{ij}$ subject to:
 - each customer is entered once and left once;
@@ -35,6 +36,7 @@ which force enough vehicles into every group of customers.
 
 There are exponentially many such constraints. Exact methods ([[Branch and Bound]] with cuts, column generation over routes) work up to a few hundred customers. The problem is NP-hard, so practice relies on heuristics.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Constructive heuristics
 - **Nearest neighbour:** from the depot, go to the closest unvisited customer that still fits (capacity and time). Return when nothing fits and start a new route. It is simple but myopic: the last legs of a route tend to be long.
 - **Clarke–Wright savings:**
@@ -43,12 +45,14 @@ There are exponentially many such constraints. Exact methods ([[Branch and Bound
   3. Process the pairs in decreasing order of saving. Merge the two routes when $i$ and $j$ are at the ends of different routes and the merged route respects capacity and duration.
 - **Sweep:** sort customers by polar angle around the depot and cut the sequence into feasible clusters. Then solve a TSP within each cluster.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Improvement heuristics
 - **2-opt:** remove two arcs of a route and reconnect the other way when that shortens it; with asymmetric costs, check that reversing a segment does not make it longer.
 - **Relocate and exchange moves** between routes.
 - **Metaheuristics** (tabu search, simulated annealing, genetic algorithms) built on these moves.
 
 ## Examples
+<!-- ADDED: canonical, not in course sources -->
 **Savings on a small symmetric instance.** Depot distances $c_{01},\dots,c_{04}=4,5,4,6$. Customer distances $c_{12}=3$, $c_{13}=7$, $c_{14}=8$, $c_{23}=6$, $c_{24}=5$, $c_{34}=3$. Demands $4,3,3,4$, capacity $10$.
 1. **Savings:** $s_{34}=7$, $s_{12}=6$, $s_{24}=6$, $s_{23}=3$, $s_{14}=2$, $s_{13}=1$.
 2. **Merges:** merge 3–4 (load $7$), then 1–2 (load $7$). Every later merge would give a load of $14>10$ and is rejected.

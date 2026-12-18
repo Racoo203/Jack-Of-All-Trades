@@ -18,6 +18,7 @@ $$\max f\quad\text{s.t.}\quad\text{outflow}(i)-\text{inflow}(i)=\begin{cases}f&i
 An **$s$–$t$ cut** $(S,\bar S)$ is a partition of the nodes with $s\in S$ and $t\in\bar S$. Its **capacity** is the sum of $u_{ij}$ over the arcs from $S$ to $\bar S$.
 
 ## Properties
+<!-- ADDED: canonical, not in course sources -->
 ### Max-flow min-cut theorem
 The maximum flow value equals the minimum cut capacity.
 *Weak direction.* For any feasible flow and any cut, $f=\sum_{S\to\bar S}x_{ij}-\sum_{\bar S\to S}x_{ji}\le\operatorname{cap}(S,\bar S)$. Sum the conservation equations over $S$.
@@ -25,6 +26,7 @@ The maximum flow value equals the minimum cut capacity.
 
 The theorem is [[LP Duality]] for this LP. The minimum cut identifies the bottleneck.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Ford–Fulkerson (augmenting paths)
 The **residual network** has, for each arc, a forward residual capacity $u_{ij}-x_{ij}$ and a backward residual $x_{ij}$, which allows flow to be cancelled.
 1. Find an $s\to t$ path with positive residual capacity on every arc.
@@ -36,6 +38,7 @@ With integer capacities each augmentation adds at least $1$, so the method termi
 ### Bipartite matching
 Connect $s$ to each worker and each task to $t$ with capacity $1$, and add an arc from each worker to every task they accept. An integral maximum flow is a **maximum matching**: the largest number of tasks that can be done respecting preferences (the course's "five children, five chores" activity). König's theorem, used in the [[Assignment Problem]], is the min-cut side of this model.
 
+<!-- ADDED: canonical, not in course sources -->
 ## Examples
 Arcs (capacities): $s\to a$ 4, $s\to b$ 3, $a\to b$ 2, $a\to t$ 2, $b\to t$ 4.
 - **Augmenting paths:** $s\to a\to t$ carries $2$; $s\to b\to t$ carries $3$; $s\to a\to b\to t$ carries $1$, which saturates $b\to t$. Total flow $6$.

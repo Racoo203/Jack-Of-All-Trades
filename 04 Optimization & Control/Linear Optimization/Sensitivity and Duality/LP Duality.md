@@ -32,6 +32,7 @@ There is one dual variable per primal constraint and one dual constraint per pri
 ## Properties
 ### Weak duality
 If $x$ is primal feasible and $y$ is dual feasible, then $c^Tx\le b^Ty$.
+<!-- ADDED: canonical, not in course sources -->
 *Proof.* $c^Tx\le(A^Ty)^Tx=y^T(Ax)\le y^Tb$, using $x\ge0$ with $A^Ty\ge c$, then $y\ge0$ with $Ax\le b$.
 
 *Consequences.*
@@ -42,6 +43,7 @@ If $x$ is primal feasible and $y$ is dual feasible, then $c^Tx\le b^Ty$.
 
 ### Strong duality
 If the primal has an optimal solution, so does the dual, and $\max c^Tx=\min b^Ty$.
+<!-- ADDED: canonical, not in course sources -->
 *Proof via the simplex method.* At an optimal basis, $y^T=c_B^TB^{-1}$ satisfies $y^TA\ge c^T$ (the reduced costs of all columns are $\ge0$) and $y\ge0$ (the reduced costs of the slacks). So $y$ is dual feasible, and $b^Ty=c_B^TB^{-1}b=c^Tx^*$. Weak duality then makes $y$ optimal.
 
 The possible pairs of outcomes are: both optimal with equal values; one unbounded and the other infeasible; or both infeasible.
@@ -50,6 +52,7 @@ The possible pairs of outcomes are: both optimal with equal values; one unbounde
 Feasible $x$ and $y$ are both optimal iff
 $$y_i\,(b_i-a_i^Tx)=0\ \ \forall i\qquad\text{and}\qquad x_j\,(a^{(j)T}y-c_j)=0\ \ \forall j,$$
 where $a^{(j)}$ is column $j$ of $A$.
+<!-- ADDED: canonical, not in course sources -->
 *Proof.* In the weak-duality chain $c^Tx\le y^TAx\le y^Tb$, both gaps are sums of nonnegative products. Equality $c^Tx=b^Ty$ holds iff every product is zero.
 
 In words: a resource with slack has price $0$; a positively priced resource is used up; an activity that is used exactly covers the value of the resources it consumes. This is the LP case of the [[Karush–Kuhn–Tucker conditions]]: the dual variables are the [[Lagrange Multipliers]].
@@ -62,6 +65,7 @@ If the primal allocates resources $b$ to activities with unit profits $c$, then 
 
 This is the basis of [[Sensitivity Analysis (LP)]].
 
+<!-- ADDED: canonical, not in course sources -->
 ### Where the dual is used
 - Certificates of optimality: a pair $(x,y)$ with equal objective values proves both are optimal.
 - The [[Dual Simplex Method]].

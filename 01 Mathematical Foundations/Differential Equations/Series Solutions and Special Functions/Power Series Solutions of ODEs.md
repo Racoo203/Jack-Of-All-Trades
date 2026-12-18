@@ -27,6 +27,7 @@ In $\sum_{n\ge2}n(n-1)c_nx^{n-2}$ put $k=n-2$: $\sum_{k\ge0}(k+2)(k+1)c_{k+2}x^k
 ### Why it works and when it fails
 A convergent power series can be differentiated term by term inside its radius, and two power series are equal iff all coefficients agree, so the formal manipulation is rigorous inside the radius. At a singular point the ansatz can fail (the solution may behave like $x^r$ with non-integer $r$, or like $\ln x$), which is why the [[Frobenius Method]] is needed there.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Radius from complex singularities
 For $(1+x^2)y''+y=0$, $Q=1/(1+x^2)$ is singular at $\pm i$, so series about $0$ converge at least for $\lvert x\rvert<1$, although the coefficients are smooth on all of $\mathbb R$.
 

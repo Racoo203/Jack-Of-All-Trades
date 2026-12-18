@@ -26,9 +26,11 @@ tags: [deterministic-optimization, integer-programming, algorithms]
 5. Repeat until no active subproblems remain. The incumbent is optimal.
 
 ## Properties
+<!-- ADDED: canonical, not in course sources -->
 ### Correctness
 Every integer-feasible point satisfies one of $x_j\le\lfloor f\rfloor$ or $x_j\ge\lceil f\rceil$, so branching loses no integer solution while cutting off the fractional $x_{LP}$. A child's LP value is never better than its parent's, since it has more constraints. So a node whose bound is no better than the incumbent cannot lead to an improvement. With bounded integer variables the tree is finite, so the algorithm terminates with an optimal solution, or proves the IP infeasible.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Search strategy
 - **Depth-first** finds an incumbent quickly, which then prunes the rest.
 - **Best-bound first** proves optimality with fewer nodes but more memory.
@@ -38,6 +40,7 @@ Every integer-feasible point satisfies one of $x_j\le\lfloor f\rfloor$ or $x_j\g
 ### Binary problems
 For BIPs the branches are $x_j=0$ and $x_j=1$. For the [[Knapsack Problem]] the LP relaxation is solved greedily by ratio, which makes hand B&B fast.
 
+<!-- ADDED: canonical, not in course sources -->
 ## Examples
 $\max z=5x_1+8x_2$ s.t. $x_1+x_2\le6$, $5x_1+9x_2\le45$, $x\in\mathbb Z_{\ge0}^2$.
 

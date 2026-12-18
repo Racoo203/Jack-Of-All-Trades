@@ -34,6 +34,7 @@ In every case the [[Linear Ordinary Differential Equation|general theory]] says 
 ### Operator view
 Write $D=\frac{d}{dx}$. Then $D^2+aD+b=(D-m_1)(D-m_2)$, and $(D-m)[x^je^{mx}]=jx^{j-1}e^{mx}$, so $(D-m)^k$ kills $x^je^{mx}$ for $j<k$. This is the reason for the multiplicity rule, and it also underlies the annihilator form of the [[Method of Undetermined Coefficients]].
 
+<!-- ADDED: canonical, not in course sources -->
 ### Link to systems and stability
 The substitution $u_1=y$, $u_2=y'$ turns the equation into $\mathbf u'=A\mathbf u$ with $A=\begin{pmatrix}0&1\\-b&-a\end{pmatrix}$, whose characteristic polynomial is $\lambda^2+a\lambda+b$: the characteristic roots are the eigenvalues used in the [[Eigenvalue Method for Linear Systems]], and all solutions decay to $0$ iff both roots have negative real part ($a>0$, $b>0$; see [[Trace-Determinant Plane]]).
 

@@ -30,6 +30,7 @@ $$u(x,t)=\sum_{n=1}^{\infty}\left(A_n\cos\frac{n\pi at}{L}+B_n\sin\frac{n\pi at}
 $$A_n=\frac2L\int_0^Lf(x)\sin\frac{n\pi x}{L}dx,\qquad B_n=\frac{2}{n\pi a}\int_0^Lg(x)\sin\frac{n\pi x}{L}dx .$$
 The $A_n$ are the Fourier **sine** coefficients of $f$ (see [[Fourier Series]]). Starting from rest ($g=0$) gives $B_n=0$.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Normal modes
 Each term is a standing wave with frequency $\omega_n=\frac{n\pi a}{L}$; the fundamental $\frac{a}{2L}$ Hz sets the pitch of a guitar string and the overtones are integer multiples.
 

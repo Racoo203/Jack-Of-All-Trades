@@ -18,6 +18,7 @@ $$\min\sum_{i,j}c_{ij}x_{ij}\quad\text{s.t.}\quad\sum_jx_{ij}=1\ (\forall i),\qu
 It is a [[Transportation Problem]] with all supplies and demands equal to $1$. By total unimodularity the binary constraint can be relaxed to $x_{ij}\ge0$: the LP has an integral optimal solution. Unequal numbers of agents and tasks are balanced with dummy rows or columns of zeros; forbidden pairs get cost $M$. A maximization (preferences, profits) becomes a minimization by using $\max_{k,l}c_{kl}-c_{ij}$ or $-c_{ij}$.
 
 ## Properties
+<!-- ADDED: canonical, not in course sources -->
 ### Reduction invariance
 Subtracting a constant from every entry of one row (or column) lowers the cost of **every** assignment by that constant, because each assignment uses exactly one entry of each row. So it does not change which assignment is optimal. If a reduced matrix with all entries $\ge0$ has $n$ independent zeros (no two in the same row or column), assigning them is optimal for the original costs.
 
@@ -28,9 +29,11 @@ Subtracting a constant from every entry of one row (or column) lowers the cost o
 
 Step 3 equals subtracting $\delta$ from the uncovered rows and adding it to the covered columns, so it is again a reduction and preserves the optimum. It creates a new zero. The method runs in $O(n^3)$. König's theorem (minimum line cover equals maximum number of independent zeros) is what makes step 2 a correct stopping test, and it is a max-flow/min-cut statement (see [[Maximum Flow Problem]]).
 
+<!-- ADDED: canonical, not in course sources -->
 ### Simplex is a poor fit
 As an LP the assignment problem is highly degenerate: only $n$ of the $2n-1$ basic variables are positive. That is why the specialized Hungarian algorithm is used instead.
 
+<!-- ADDED: canonical, not in course sources -->
 ## Examples
 Four jobs on four machines with times
 $$C=\begin{pmatrix}14&5&8&7\\2&12&6&5\\7&8&3&9\\2&4&6&10\end{pmatrix}.$$

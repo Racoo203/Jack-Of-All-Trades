@@ -29,16 +29,19 @@ Applying the same rule to the function $t\mapsto\frac{dy}{dx}$:
 $$\frac{d^2y}{dx^2}=\frac{\dfrac{d}{dt}\!\left(\dfrac{dy}{dx}\right)}{dx/dt}.$$
 It is **not** $\frac{d^2y/dt^2}{d^2x/dt^2}$.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Area under a parametric curve
 If $C$ is traced once as $t$ goes from $\alpha$ to $\beta$, with $y=g(t)\ge0$, substituting $x=f(t)$, $dx=f'(t)\,dt$ in $A=\int y\,dx$ gives
 $$A=\int_\alpha^\beta g(t)\,f'(t)\,dt,$$
 where the limits are ordered so that $x$ runs from left to right (otherwise the sign flips).
 
+<!-- ADDED: canonical, not in course sources -->
 ### Arc length
 If $f',g'$ are continuous on $[\alpha,\beta]$ and $C$ is traversed exactly once, then
 $$L=\int_\alpha^\beta\sqrt{f'(t)^2+g'(t)^2}\,dt.$$
 *Derivation.* Partition $[\alpha,\beta]$ and join the points $P_i=\mathbf r(t_i)$. By the [[Mean Value Theorem]], $f(t_i)-f(t_{i-1})=f'(t_i^*)\Delta t$ and $g(t_i)-g(t_{i-1})=g'(t_i^{**})\Delta t$, so the polygon has length $\sum\sqrt{f'(t_i^*)^2+g'(t_i^{**})^2}\,\Delta t$, a Riemann-type sum that converges to the integral as the mesh goes to 0 (uniform continuity of $f',g'$). For a space curve add $h'(t)^2$ under the root; in general $L=\int\lVert\mathbf r'(t)\rVert\,dt$, and $\lVert\mathbf r'(t)\rVert$ is the **speed**.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Velocity and tangent vector
 For $\mathbf r(t)$ differentiable, $\mathbf r'(t)$ is the velocity, tangent to the curve where it is non-zero, and $\mathbf T=\mathbf r'/\lVert\mathbf r'\rVert$ is the unit tangent. The curve is **smooth** where $\mathbf r'$ is continuous and $\mathbf r'\neq\mathbf 0$. [[Line Integral|Line integrals]] are computed through such a parametrization.
 

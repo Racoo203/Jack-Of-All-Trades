@@ -25,15 +25,18 @@ Commutative ($\mathbf u\cdot\mathbf v=\mathbf v\cdot\mathbf u$), bilinear ($(a\m
 ### Geometric form
 If $\theta\in[0,\pi]$ is the angle between non-zero $\mathbf u,\mathbf v$, then
 $$\mathbf u\cdot\mathbf v=\lVert\mathbf u\rVert\,\lVert\mathbf v\rVert\cos\theta .$$
+<!-- ADDED: canonical, not in course sources -->
 *Proof.* The triangle with sides $\mathbf u$, $\mathbf v$, $\mathbf u-\mathbf v$ gives, by the law of cosines, $\lVert\mathbf u-\mathbf v\rVert^2=\lVert\mathbf u\rVert^2+\lVert\mathbf v\rVert^2-2\lVert\mathbf u\rVert\lVert\mathbf v\rVert\cos\theta$. Expanding the left side by bilinearity gives $\lVert\mathbf u\rVert^2+\lVert\mathbf v\rVert^2-2\,\mathbf u\cdot\mathbf v$; compare.
 
 Consequences: $\mathbf u\perp\mathbf v\iff\mathbf u\cdot\mathbf v=0$; the angle is acute iff the product is positive; and $\lvert\mathbf u\cdot\mathbf v\rvert\le\lVert\mathbf u\rVert\lVert\mathbf v\rVert$ (Cauchy–Schwarz), with equality iff the vectors are parallel.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Projections
 The **scalar projection** of $\mathbf u$ onto $\mathbf v$ is $\operatorname{comp}_{\mathbf v}\mathbf u=\frac{\mathbf u\cdot\mathbf v}{\lVert\mathbf v\rVert}$ and the **vector projection** is
 $$\operatorname{proj}_{\mathbf v}\mathbf u=\frac{\mathbf u\cdot\mathbf v}{\lVert\mathbf v\rVert^2}\,\mathbf v ,$$
 the unique multiple of $\mathbf v$ with $\mathbf u-\operatorname{proj}_{\mathbf v}\mathbf u\perp\mathbf v$ (general version: [[Orthogonal Projection]]).
 
+<!-- ADDED: canonical, not in course sources -->
 ### Direction cosines and work
 The direction angles $\alpha,\beta,\gamma$ of $\mathbf u\in\mathbb R^3$ with the axes satisfy $\cos\alpha=u_1/\lVert\mathbf u\rVert$ (and so on) and $\cos^2\alpha+\cos^2\beta+\cos^2\gamma=1$. A constant force $\mathbf F$ moving an object along the displacement $\mathbf D$ does work $W=\mathbf F\cdot\mathbf D$. For a variable force this becomes a [[Line Integral]].
 

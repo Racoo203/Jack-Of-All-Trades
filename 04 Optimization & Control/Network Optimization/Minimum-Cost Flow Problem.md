@@ -25,9 +25,11 @@ The node equations are **flow conservation**. A feasible solution requires $\sum
 - [[Shortest Path Problem]]: send one unit from $s$ to $t$ ($b_s=1$, $b_t=-1$) with arc lengths as costs.
 - [[Maximum Flow Problem]]: add a return arc $t\to s$ with cost $-1$ and minimize, which maximizes the circulating flow.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Integrality theorem
 The constraint matrix is the node–arc incidence matrix: each column has one $+1$ and one $-1$. It is **totally unimodular**. So if all $b_i$, $l_{ij}$ and $u_{ij}$ are integers, every basic feasible solution is integral, and the simplex method returns an integral optimal flow. This is why these models need no [[Integer Programming|integer constraints]].
 
+<!-- ADDED: canonical, not in course sources -->
 ### Spanning-tree bases
 The basic feasible solutions correspond to spanning trees of the network: the basic arcs form a tree, which has $\lvert V\rvert-1$ arcs because one conservation equation is redundant. The **network simplex method** pivots between trees. It uses node potentials $u_i$ with $u_i-u_j=c_{ij}$ on tree arcs (the dual variables) and reduced costs $c_{ij}-u_i+u_j$ on the non-tree arcs. It is the [[Simplex Method]] specialized to this structure and runs much faster in practice. The transportation algorithm's $u_i+v_j$ method is a special case (see [[Transportation Problem]]).
 

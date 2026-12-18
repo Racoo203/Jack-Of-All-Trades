@@ -23,6 +23,7 @@ $$\mathbf x(t)=e^{At}\mathbf x_0 .$$
 ### It solves the system
 Differentiate the series term by term: $\frac{d}{dt}e^{At}=\sum_{k\ge1}\frac{A^kt^{k-1}}{(k-1)!}=Ae^{At}$. With $e^{A\cdot0}=I$, uniqueness ([[Existence and Uniqueness Theorem (ODE)]]) makes $e^{At}\mathbf x_0$ the solution.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Algebra
 - $e^{A(t+s)}=e^{At}e^{As}$ and $(e^{At})^{-1}=e^{-At}$, so $e^{At}$ is always invertible.
 - $e^{(A+B)t}=e^{At}e^{Bt}$ **only if** $AB=BA$.

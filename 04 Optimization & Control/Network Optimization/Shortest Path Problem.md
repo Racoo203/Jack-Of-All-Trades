@@ -8,7 +8,7 @@ course_unit: "Reto - Tema 2. Formulación de modelos de redes"
 level: BSc
 status: drafted
 confidence: 0
-source: mixed
+source: canonical
 source_ref: "MA2001B Reto Tema 2 (problemas de camino más corto)"
 tags: [deterministic-optimization, network-optimization, graph-algorithms]
 ---

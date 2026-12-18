@@ -28,6 +28,7 @@ For $y''+ay'+by=R(x)$ with constant $a,b$ and a forcing $R$ built from polynomia
 <!-- CORRECTED: original said the pure sine/cosine row should be checked against "p ± qi"; changed because for R = C cos(qx) the relevant root is ±qi (p = 0); p ± qi is the check for e^{px} times sine/cosine. -->
 
 ## Properties
+<!-- ADDED: canonical, not in course sources -->
 ### Why it works
 Each admissible $R$ is annihilated by a constant-coefficient operator $M(D)$ (e.g. $(D-k)$ for $e^{kx}$, $D^2+q^2$ for $\cos qx$, $D^{n+1}$ for $P_n$). Applying $M(D)$ to $L(D)y=R$ gives the homogeneous equation $M(D)L(D)y=0$, whose solutions are known from the [[Homogeneous Linear ODE with Constant Coefficients|characteristic roots]]. Dropping the terms already in $y_h$ leaves exactly the trial form above; the factor $x^r$ appears when $M$ and $L$ share a root.
 

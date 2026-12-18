@@ -19,9 +19,11 @@ The **feasible region** (feasible set) of an optimization problem is the set of 
 For a [[Linear Programming|linear program]] the feasible region $P=\{x:Ax\le b,\ x\ge0\}$ is a **polyhedron**: an intersection of finitely many closed half-spaces. It is a closed [[Convex Set]], and it may be bounded (a polytope) or unbounded.
 
 ## Properties
+<!-- ADDED: canonical, not in course sources -->
 ### Vertices
 An **extreme point** (vertex, corner point) of $P$ is a point that is not a strict convex combination of two other points of $P$. Algebraically, in the standard form $Ax=b$, $x\ge0$ with $A$ of full row rank $m$, the extreme points are exactly the **basic feasible solutions**: choose $m$ linearly independent columns $B$, set the other variables to $0$, solve $x_B=B^{-1}b$, and require $x_B\ge0$. A polyhedron has finitely many vertices (at most $\binom nm$), and one that contains no line has at least one.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Fundamental theorem of linear programming
 If an LP in standard form has an optimal solution, it has an optimal basic feasible solution, i.e. an optimal vertex.
 *Sketch.* Take an optimal $x$ with the fewest positive entries. If its positive columns were linearly dependent, $Ad=0$ for some $d\ne0$ supported on them. Moving along $\pm d$ keeps $Ax=b$, and the objective must be constant along $d$ (otherwise one direction improves on an optimum). Moving until a positive entry hits $0$ gives an optimal point with fewer positive entries, a contradiction. So the positive columns are independent, which means $x$ is basic.
@@ -38,6 +40,7 @@ Special cases show up clearly in the picture:
 - **Redundant constraint:** removing it does not change the region.
 - **Degenerate vertex:** more than two constraints pass through it.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Beyond LP
 In nonlinear programming the feasible region need not be convex or polyhedral. Convexity of the region together with a convex objective is what makes local optima global (see [[Convex Set]], [[Nonlinear Programming Problem]]).
 

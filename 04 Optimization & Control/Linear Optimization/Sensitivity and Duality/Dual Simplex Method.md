@@ -24,6 +24,7 @@ The **dual simplex method** works on a tableau that is **optimal but infeasible*
 5. Pivot on $\bar a_{rk}$ and go to step 1.
 
 ## Properties
+<!-- ADDED: canonical, not in course sources -->
 ### Why the ratio test keeps optimality
 After the pivot, row 0 becomes $\bar c_j-\frac{\bar c_k}{\bar a_{rk}}\bar a_{rj}$. With $\bar a_{rk}<0$, choosing the smallest $\lvert\bar c_j/\bar a_{rj}\rvert$ over the negative entries keeps every coefficient $\ge0$. Meanwhile $z$ moves monotonically toward the optimum from the "too good" side (down for a max, up for a min). It is the mirror image of the primal ratio test.
 
@@ -32,6 +33,7 @@ After the pivot, row 0 becomes $\bar c_j-\frac{\bar c_k}{\bar a_{rk}}\bar a_{rj}
 - **Problems with $\ge$ constraints and nonnegative costs** in a min problem. Multiplying the $\ge$ rows by $-1$ gives a slack basis that is dual feasible but primal infeasible, which avoids the artificial variables of [[Big M and Two-Phase Methods]].
 - **Inside [[Branch and Bound]]:** each branch adds one bound to an already-optimal LP.
 
+<!-- ADDED: canonical, not in course sources -->
 ## Examples
 $\min z=3x_1+2x_2$ subject to $3x_1+x_2\ge3$, $4x_1+3x_2\ge6$, $x_1+x_2\le3$, $x\ge0$. Writing the $\ge$ rows as $-3x_1-x_2+s_1=-3$ and $-4x_1-3x_2+s_2=-6$ gives the starting basis $(s_1,s_2,s_3)=(-3,-6,3)$. The costs $3,2\ge0$ already pass the optimality test of a min problem.
 1. **First pivot.** $s_2=-6$ leaves. Ratios $\lvert3/(-4)\rvert=0.75$ and $\lvert2/(-3)\rvert\approx0.67$, so $x_2$ enters. Now $x_2=2$, $z=4$, and $s_1=-1$ is still negative.

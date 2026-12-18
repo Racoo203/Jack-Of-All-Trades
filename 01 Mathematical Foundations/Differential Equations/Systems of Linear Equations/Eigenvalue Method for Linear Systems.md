@@ -39,6 +39,7 @@ so $(A-\lambda I)\mathbf k=\mathbf 0$ (true) and $(A-\lambda I)\mathbf p=\mathbf
 ### Derivation of case 3
 $\mathbf ke^{(\alpha+\beta i)t}=(\mathbf b_1+i\mathbf b_2)e^{\alpha t}(\cos\beta t+i\sin\beta t)$ is a complex solution; since $A$ is real, its real and imaginary parts are real solutions, and they are $\mathbf x_1,\mathbf x_2$. The conjugate eigenvalue gives nothing new.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Long-run behaviour
 Every solution is a combination of $t^je^{\lambda t}$ terms, so $\mathbf x(t)\to\mathbf 0$ for every initial condition iff every eigenvalue has negative real part. This is the basis of [[Stability of Critical Points]] and the [[Trace-Determinant Plane]].
 

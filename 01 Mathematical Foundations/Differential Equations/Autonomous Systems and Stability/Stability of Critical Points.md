@@ -27,6 +27,7 @@ For $\mathbf X'=A\mathbf X$ with $\det A\neq0$ (so $\mathbf 0$ is the only criti
 3. For $n=2$ with purely imaginary eigenvalues ($\Delta>0$, $\tau=0$) every solution is periodic: $\mathbf 0$ is a **centre**, stable but not asymptotically stable.
 <!-- CORRECTED: the slides state "X(t) is periodic iff the eigenvalues have zero real part" for general n; changed to the n = 2 statement because for n ≥ 3 a deficient (repeated) imaginary eigenvalue produces t·cos/t·sin terms, which are unbounded, not periodic. -->
 
+<!-- ADDED: canonical, not in course sources -->
 ### Why "dominant exponential" decides
 As $t\to\infty$ the term $t^je^{\lambda t}$ with the largest $\operatorname{Re}\lambda$ dominates; polynomial factors $t^j$ cannot beat a negative exponential, and cannot rescue a positive one.
 

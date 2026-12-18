@@ -9,7 +9,7 @@ unit: "Functions of Several Variables"
 level: BSc
 status: drafted
 confidence: 0
-source: mixed
+source: canonical
 source_ref: "MA1029 Semana 2 (Funciones de varias variables)"
 tags: [multivariable-calculus, multivariable-functions]
 ---

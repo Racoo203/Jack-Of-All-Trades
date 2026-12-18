@@ -21,6 +21,7 @@ $$\int\frac{dy}{h(y)}=\int g(x)\,dx+C,$$
 then solve for $y$ if possible (otherwise leave the solution implicit). Separately check the **constant solutions** $y\equiv y^*$ with $h(y^*)=0$; they are lost by the division.
 
 ## Properties
+<!-- ADDED: canonical, not in course sources -->
 ### Justification
 If $y(x)$ solves the ODE and $H'(y)=1/h(y)$, then $\frac{d}{dx}H(y(x))=\frac{y'(x)}{h(y(x))}=g(x)$, so $H(y(x))=G(x)+C$ with $G'=g$. The "multiply by $dx$" manipulation is shorthand for this chain-rule argument.
 

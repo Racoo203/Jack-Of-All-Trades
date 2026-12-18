@@ -31,6 +31,7 @@ Separate and use partial fractions, $\frac{N}{P(N-P)}=\frac1P+\frac{1}{N-P}$:
 $$\int\left(\frac1P+\frac{1}{N-P}\right)dP=\int r\,dt\;\Rightarrow\;\ln\frac{P}{N-P}=rt+C,$$
 and solving for $P$ gives the formula above.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Qualitative picture
 Equilibria $P=0$ (unstable) and $P=N$ (stable). $P'$ is largest at $P=N/2$, the inflection point of the S-curve. Every solution with $0<P_0<N$ increases to $N$; with $P_0>N$ it decreases to $N$.
 

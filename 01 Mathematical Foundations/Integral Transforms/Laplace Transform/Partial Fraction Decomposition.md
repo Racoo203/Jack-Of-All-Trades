@@ -26,6 +26,7 @@ A proper rational function $F(s)=\dfrac{N(s)}{D(s)}$ ($\deg N<\deg D$) can be wr
 If $\deg N\ge\deg D$, divide first. Writing the quadratic numerator as $B(s-\alpha)+C\beta$ makes each term an exact entry of the [[Laplace Transform]] table: $e^{\alpha t}\cos\beta t$ and $e^{\alpha t}\sin\beta t$.
 
 ## Properties
+<!-- ADDED: canonical, not in course sources -->
 ### Existence and uniqueness
 Over $\mathbb C$, $D(s)=\prod(s-p_k)^{m_k}$ and the space of proper fractions with denominator $D$ has dimension $\deg D$; the simple fractions $(s-p_k)^{-j}$ are $\deg D$ linearly independent elements, so they form a basis and the coefficients are unique. Pairing conjugate poles gives the real form.
 

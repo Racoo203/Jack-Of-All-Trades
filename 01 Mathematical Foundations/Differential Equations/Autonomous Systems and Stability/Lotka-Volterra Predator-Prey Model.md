@@ -24,6 +24,7 @@ $R(a-bF)=0$ and $F(-c+dR)=0$ give $(0,0)$ and $\left(\frac cd,\frac ab\right)$. 
 - At $(0,0)$: eigenvalues $a,-c$, a saddle (unstable).
 - At $(c/d,a/b)$: $\begin{pmatrix}0&-bc/d\\ad/b&0\end{pmatrix}$, eigenvalues $\pm i\sqrt{ac}$: a linear centre, so [[Linearization]] is inconclusive.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Closed orbits from a conserved quantity
 Divide the equations: $\frac{dF}{dR}=\frac{F(-c+dR)}{R(a-bF)}$ is [[Separable Differential Equation|separable]]: $\int\frac{a-bF}{F}dF=\int\frac{-c+dR}{R}dR$, so
 $$H(R,F)=dR-c\ln R+bF-a\ln F=\text{const}$$

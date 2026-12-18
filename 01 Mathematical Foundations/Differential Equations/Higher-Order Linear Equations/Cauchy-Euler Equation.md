@@ -33,6 +33,7 @@ With $t=\ln x$, $\frac{dt}{dx}=\frac1x$: $y'=\frac1x\frac{dy}{dt}$ and $y''=\fra
 ### Direct substitution
 $y=x^m$ gives $x^m\left[m(m-1)+am+b\right]=0$, the same equation $m^2+(a-1)m+b=0$.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Where it shows up
 $x=0$ is a regular singular point, so this is the model case of the [[Frobenius Method]]: its indicial equation is exactly the one above. It appears in separation of variables in polar and spherical coordinates (e.g. $r^2R''+rR'-n^2R=0$ for [[Laplace's Equation]] in a disc, solutions $r^{\pm n}$). For $x<0$ replace $x$ by $\lvert x\rvert$. Nonhomogeneous versions are solved by [[Variation of Parameters]] after dividing by $x^2$.
 

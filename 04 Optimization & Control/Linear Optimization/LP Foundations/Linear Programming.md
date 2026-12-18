@@ -39,6 +39,7 @@ The simplex method works with the **standard form** $\max c^Tx$ s.t. $Ax=b$, $x\
 ### Possible outcomes
 Exactly one of these happens: the LP is **infeasible** (empty [[Feasible Region]]); it is **unbounded** (the objective improves without limit); or it has an optimal solution, which may be unique or one of infinitely many (alternative optima). If an optimum exists, one is attained at a vertex of the feasible region (see [[Feasible Region]]), which is what the [[Simplex Method]] exploits.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Convexity
 The feasible set is a convex polyhedron and the objective is linear (both convex and concave), so every local optimum is global. LP is the simplest case of the [[Nonlinear Programming Problem]], and its optimality conditions are the [[Karush–Kuhn–Tucker conditions]] with linear data, which is [[LP Duality]].
 

@@ -29,12 +29,14 @@ The type of the critical point $\mathbf 0$ is determined by where $(\tau,\Delta)
 | $\tau^2=4\Delta$ | repeated real | **degenerate node** (or a star if $A=\lambda I$), stable iff $\tau<0$ |
 
 ## Properties
+<!-- ADDED: canonical, not in course sources -->
 ### Why the table holds
 $\Delta<0$ means $\lambda_1\lambda_2<0$: one growing and one decaying direction (saddle, the eigenvector lines are the separatrices). $\Delta>0$ means equal signs (real case) or a conjugate pair; then the sign of $\tau=2\operatorname{Re}\lambda$ decides stability. The discriminant $\tau^2-4\Delta$ separates real (nodes) from complex (spirals, rotation at frequency $\beta=\tfrac12\sqrt{4\Delta-\tau^2}$).
 
 ### Asymptotic stability in one line
 $\mathbf 0$ is asymptotically stable iff $\Delta>0$ and $\tau<0$, the interior of the second quadrant of the $(\tau,\Delta)$-plane. This is the $2\times2$ case of [[Stability of Critical Points]] and of the Routh–Hurwitz conditions for $\lambda^2+a_1\lambda+a_0$ ($a_1=-\tau>0$, $a_0=\Delta>0$).
 
+<!-- ADDED: canonical, not in course sources -->
 ### Geometry of nodes and spirals
 In a node, trajectories approach tangent to the eigenvector of the eigenvalue closer to zero (the slow direction). In a spiral the rotation sense is read from one vector of the field, e.g. the sign of $y'$ on the positive $x$-axis ($c$).
 

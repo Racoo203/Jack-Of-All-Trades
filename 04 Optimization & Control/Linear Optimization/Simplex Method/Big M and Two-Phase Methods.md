@@ -19,6 +19,7 @@ When an LP has $\ge$ or $=$ constraints, the slacks do not give a starting basic
 - **Two-phase method.** *Phase 1:* $\min w=\sum_ia_i$ subject to the original constraints. If $w^*>0$, the original LP is infeasible. If $w^*=0$, the final basis (after pivoting out any artificial at zero level) is a BFS of the original problem. *Phase 2:* drop the artificial columns, restore the original objective, and continue with the simplex method from that basis.
 
 ## Properties
+<!-- ADDED: canonical, not in course sources -->
 ### Preparing row 0
 The artificials are basic at the start, so row 0 must be rewritten without them. Subtract $M$ times (Big M) or $1$ times (Phase 1) each artificial row from row 0. Forgetting this is the most common hand error: the "optimality test" then reads a row 0 that is not in canonical form.
 
@@ -26,9 +27,11 @@ The artificials are basic at the start, so row 0 must be rewritten without them.
 - Big M: if the final optimal tableau still has an artificial at a positive level, the original LP is infeasible (for $M$ large enough).
 - Two-phase: infeasible iff $w^*>0$. This test does not depend on choosing $M$.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Which to use
 The Big M method is simple by hand but numerically fragile on a computer: mixing $M$ with ordinary coefficients causes round-off. Software uses the two-phase method (or treats $M$ symbolically). Both pass through the same sequence of bases when $M$ is treated as symbolically huge.
 
+<!-- ADDED: canonical, not in course sources -->
 ## Examples
 **Big M.** Minimize $2x_1+3x_2$ subject to $\tfrac12x_1+\tfrac14x_2\le4$, $x_1+3x_2\ge20$, $x_1+x_2=10$, $x\ge0$. Introduce slack $s_1$, surplus $e_2$, and artificials $a_2,a_3$:
 $$\min\;2x_1+3x_2+M(a_2+a_3)$$

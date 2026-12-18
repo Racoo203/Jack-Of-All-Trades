@@ -9,7 +9,7 @@ unit: "Geometry of Space"
 level: BSc
 status: drafted
 confidence: 0
-source: mixed
+source: canonical
 source_ref: "MA1029 Semana 1, Actividad 4 (ecuación de la recta y del plano)"
 tags: [multivariable-calculus, analytic-geometry]
 ---

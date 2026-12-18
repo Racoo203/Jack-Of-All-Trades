@@ -33,6 +33,7 @@ Write $\mathbf g(\mathbf X)=A(\mathbf X-\mathbf X_1)+\mathbf r(\mathbf X)$ with 
 If some eigenvalue has zero real part, i.e. $\tau=0$ with $\Delta>0$ (linear centre) or $\Delta=0$, the nonlinear terms decide: a linear centre may be a centre, a stable spiral or an unstable spiral of the full system.
 <!-- CORRECTED: the slides list τ² = 4Δ among the cases with "no conclusion"; changed because on the parabola τ² = 4Δ (with Δ > 0, τ ≠ 0) the eigenvalues are real with the sign of τ, so STABILITY is still decided; only the node/spiral TYPE can change (a degenerate node may become a spiral). -->
 
+<!-- ADDED: canonical, not in course sources -->
 ### Same idea elsewhere
 The first-order Taylor expansion $f(x,y)\approx f(x_1,y_1)+f_x(x-x_1)+f_y(y-y_1)$ is the multivariable version of the tangent line; control engineers use the same step to linearize a nonlinear plant around an operating point before writing a [[Transfer Function]] or [[State-Space Representation]].
 

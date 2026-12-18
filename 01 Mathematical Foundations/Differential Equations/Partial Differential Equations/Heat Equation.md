@@ -32,6 +32,7 @@ Higher modes decay faster ($\propto n^2$), so the profile smooths out and tends 
 - Insulated ends $u_x(0,t)=u_x(L,t)=0$: cosine modes and a constant term; $u\to$ the average of $f$.
 - Ends at fixed nonzero temperatures $T_0,T_1$: subtract the steady state $\psi(x)=T_0+(T_1-T_0)x/L$ (which solves $\psi''=0$) and solve the homogeneous problem for $u-\psi$.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Heat versus wave
 First order in time: one initial condition, exponential decay, infinite propagation speed, smoothing. The [[Wave Equation]] is second order in time: two initial conditions, oscillation, finite speed, no smoothing. The steady state of either ($u_t=0$) satisfies [[Laplace's Equation]].
 

@@ -25,13 +25,16 @@ Integrality is what lets linear models express indivisible units, logical condit
 ### LP relaxation and bounds
 Dropping integrality gives the **LP relaxation**. Its feasible set contains the IP's, so for a max problem $z_{LP}^*\ge z_{IP}^*$: the relaxation gives an upper bound. If the relaxation's optimum happens to be integral, it solves the IP. Any feasible integer point gives a lower bound. [[Branch and Bound]] closes the gap between the two.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Rounding is not enough
 Rounding the LP optimum can be infeasible, or feasible but far from optimal. The integer optimum need not be near the LP optimum at all.
 - In $\max5x_1+8x_2$ s.t. $x_1+x_2\le6$, $5x_1+9x_2\le45$, the LP optimum is $(2.25,3.75)$. Rounding to $(2,4)$ violates the second constraint, and rounding down to $(2,3)$ gives $34$. The true integer optimum is $(0,5)$ with $40$.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Computational difficulty
 General IP is NP-hard: the [[Knapsack Problem]] and the travelling salesman problem are special cases, and no polynomial algorithm is known. Practical solvers combine [[Branch and Bound]] with cutting planes (valid inequalities that cut off fractional LP points) and heuristics. Model strength matters: a formulation whose relaxation is tighter (closer to the convex hull of the integer points) solves much faster. That is why the smallest valid big-$M$ is preferred.
 
+<!-- ADDED: canonical, not in course sources -->
 ### When LP gives integers for free
 If $A$ is **totally unimodular** (every square submatrix has determinant $0$ or $\pm1$) and $b$ is integral, every vertex of $\{Ax\le b,\ x\ge0\}$ is integral. So the LP relaxation solves the IP. Node–arc incidence matrices of networks are totally unimodular, which is why the [[Transportation Problem]], the [[Assignment Problem]] and the [[Minimum-Cost Flow Problem]] can be solved as LPs.
 

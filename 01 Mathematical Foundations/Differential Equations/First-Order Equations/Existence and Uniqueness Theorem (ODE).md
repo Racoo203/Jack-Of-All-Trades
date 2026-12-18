@@ -25,6 +25,7 @@ The same statement holds for systems $\mathbf x'=\mathbf f(t,\mathbf x)$ with th
 <!-- ADDED: canonical, not in source notes -->
 The IVP is equivalent to the integral equation $y(x)=y_0+\int_{x_0}^x f(s,y(s))\,ds$. Continuity of $\partial f/\partial y$ on the compact $R$ gives a Lipschitz bound $\lvert f(x,y_1)-f(x,y_2)\rvert\le L\lvert y_1-y_2\rvert$. Then the map $T[y](x)=y_0+\int_{x_0}^x f(s,y(s))ds$ is a [[Contraction Mapping]] on continuous functions over a short enough interval ($hL<1$, and $h\le\min(a,b/M)$ with $M=\max_R\lvert f\rvert$ to stay inside $R$), so it has a unique fixed point. The fixed point is the limit of the **Picard iterates** $y_{k+1}=T[y_k]$, $y_0(x)\equiv y_0$.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Why each hypothesis matters
 - Without continuity of $\partial f/\partial y$, uniqueness can fail: $y'=3y^{2/3}$, $y(0)=0$ has $y\equiv0$ and $y=x^3$ (and infinitely many spliced solutions). Here $\partial f/\partial y=2y^{-1/3}$ blows up at $y=0$.
 - The interval can be short even for smooth $f$: $y'=y^2$, $y(0)=1$ has $y=1/(1-x)$, which exists only for $x<1$ (finite-time blow-up). The global statement needs linearity.

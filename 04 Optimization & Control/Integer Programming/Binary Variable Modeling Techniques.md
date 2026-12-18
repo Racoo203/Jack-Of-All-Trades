@@ -47,12 +47,14 @@ If $f(x)>0$, the second constraint forces $z=0$, and the first then forces $g(x)
 ### Choosing one of several right-hand sides or capacity sets
 "Exactly one of $N$ plants is used, with capacities $b^{(1)},\dots,b^{(N)}$": $a^Tx\le\sum_kb^{(k)}y_k$ with $\sum_ky_k=1$. When the constraint rows themselves differ by plant, use one either–or constraint per plant: $a^{(k)T}x\le b^{(k)}+M(1-y_k)$.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Discrete values
 "$x$ takes one of the values $v_1,\dots,v_K$": $x=\sum_kv_ky_k$ with $\sum_ky_k=1$.
 
 ### Redundant constraints as a tool
 A constraint that does not change the feasible region for the given data can still be useful, for example as the inactive half of an either–or pair. But data changes can make it binding, so redundancy is a property of the data, not of the model.
 
+<!-- ADDED: canonical, not in course sources -->
 ### Choosing $M$
 Too large an $M$ weakens the LP relaxation and causes numerical trouble; too small cuts off valid solutions. Derive $M$ from the data, e.g. $x_j\le\min(\text{capacity},\text{demand})\cdot y_j$.
 
