@@ -9,7 +9,7 @@ level: BSc
 status: drafted
 confidence: 0
 source: mixed
-source_ref: "MA3001B Models and TDA course repo (Models_MA3001B): semana-04 slides, notebook N1, propuesta section 4"
+source_ref: "MA3001B Models and TDA course repo (Models_MA3001B): semana-04 slides, notebook N1, propuesta section 4; TC2035 deck 08 Otros modelos de aprendizaje profundo (RNN desenrollada, BPTT, mapeos de entradas a salidas, modelado de lenguaje, traducción automática); class resource Recurrent Neural Networks (Serrano.Academy)"
 tags: [models-tda, deep-learning, sequence-models]
 ---
 
@@ -38,8 +38,23 @@ For $n=1$, $H=32$: $32+1024+64=1120$. A [[Gated Recurrent Units|GRU]] has three 
 ### Long-range dependencies
 Training uses backpropagation through time. The gradient that reaches a step $k$ positions back is a product of $k$ Jacobians, so it shrinks or blows up geometrically: the [[Vanishing Gradient Problem]]. In practice a simple RNN only learns short windows, which motivated gated cells ([[Long Short-Term Memory]], [[Gated Recurrent Units]]) and attention ([[Self-Attention]], [[Transformer]]).
 
+### Course notation and language modelling (TC2035)
+TC2035 writes the unrolled RNN as
+$$
+s_t=f(Ux_t+Ws_{t-1}),\qquad o_t=\operatorname{softmax}(Vs_t),\qquad s_{-1}=\mathbf 0,
+$$
+with $f$ = tanh or ReLU and the same $U,V,W$ at every step: the same task applied to each element, which keeps the parameter count small. Here $s_t$ is the network's memory, and $o_t$ depends only on it. Outputs (and inputs) are not needed at every step.
+
+In **language modelling**, $x_t$ is a one-hot (or embedded) word and $o_t$ is a [[Softmax Function|softmax]] distribution over the vocabulary. Training sets the target $o_t=x_{t+1}$, and the loss is the sum of per-step [[Cross-Entropy Loss|cross-entropies]]. Sampling from $o_t$ and feeding the sample back in generates new text. **Backpropagation through time** unrolls the graph, computes a loss at each step and sums the gradients that each step contributes to the shared $U,V,W$ (see [[Backpropagation]]).
+
+**Input–output mappings:**
+- one-to-many: image captioning, with CNN features as input;
+- many-to-one: sentiment of a sentence or text classification;
+- many-to-many, unaligned: machine translation, where output starts only after the whole source sentence has been read (encoder–decoder);
+- many-to-many, aligned: tagging each word, or OCR and speech-recognition frames.
+
 ## Examples
 The course's opening problem: a simple RNN trained on a trending monthly series with long windows ($L=96$) reaches a flat, high loss, and its forecast is almost a straight line. A naive forecast $\hat y_t=y_{t-1}$ beats it by a wide margin. The lesson is that every network result must be compared with a naive baseline under a chronological split (see [[Forecast Accuracy Measures]]).
 
 ## See also
-[[Long Short-Term Memory]], [[Gated Recurrent Units]], [[Vanishing Gradient Problem]], [[Transformer]], [[Neural Networks]], [[Time Series]]
+[[Long Short-Term Memory]], [[Gated Recurrent Units]], [[Vanishing Gradient Problem]], [[Transformer]], [[Neural Networks]], [[Time Series]], [[Backpropagation]], [[Softmax Function]]
