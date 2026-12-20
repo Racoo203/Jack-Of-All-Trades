@@ -10,7 +10,7 @@ level: BSc
 status: drafted
 confidence: 0
 source: mixed
-source_ref: "TC2004B M3 slides (Metricas, Resampling y Encoding: matriz de confusion, precision, recall, F1) and M4 slides (metricas, promedios); notebook SVClassifier (classification_report); scikit-learn User Guide §3.4"
+source_ref: "TC2004B M3 slides (Metricas, Resampling y Encoding: matriz de confusion, precision, recall, F1) and M4 slides (metricas, promedios); notebook SVClassifier (classification_report); scikit-learn User Guide §3.4; TC2034 deck 03 (métricas de evaluación), notebook DT_y_RF_con_ScikitLearn"
 tags: [data-science-analysis, model-evaluation, metrics]
 ---
 
@@ -43,6 +43,9 @@ $$
 
 ### $F_1$ is the harmonic mean
 $F_1=\left(\tfrac12\left(\tfrac1P+\tfrac1R\right)\right)^{-1}$. The harmonic mean is pulled toward the smaller of the two, so $F_1$ is high only when precision *and* recall are high. Substituting $P=TP/(TP+FP)$ and $R=TP/(TP+FN)$ gives $\frac{2TP}{2TP+FP+FN}$; TN does not appear, which is why $F_1$ is insensitive to a large pool of easy negatives. The weighted version $F_\beta=\frac{(1+\beta^2)PR}{\beta^2P+R}$ treats recall as $\beta$ times as important as precision.
+
+> [!warning] Course deck (TC2034)
+> The metrics slide calls $F_1$ "a kind of geometric mean of precision and recall". It is the harmonic mean, as shown above. For $P=0.9$ and $R=0.1$, the geometric mean is $0.30$ but $F_1=0.18$.
 
 ### $F_1$ and the Jaccard index
 The **Jaccard index** of the predicted-positive and actual-positive sets is $J=\frac{TP}{TP+FP+FN}$. $F_1$ is the **Dice coefficient** of the same two sets, not the Jaccard index. They are monotonically related: from $F_1=\frac{2TP}{2TP+FP+FN}$,

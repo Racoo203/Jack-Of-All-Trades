@@ -10,7 +10,7 @@ level: BSc
 status: drafted
 confidence: 0
 source: mixed
-source_ref: "MA2003B Módulo I slides (Análisis de Conglomerados); TC2035 deck 05 Aprendizaje competitivo (algoritmo K-means, función de costo, variantes)"
+source_ref: "MA2003B Módulo I slides (Análisis de Conglomerados); TC2035 deck 05 Aprendizaje competitivo (algoritmo K-means, función de costo, variantes); TC2034 deck 05 Aprendizaje No Supervisado (k-means, método del codo, coeficiente de silueta, problemas de k-means)"
 tags: [multivariate-data-analysis, cluster-analysis, interdependence-analysis]
 ---
 ## Definition
@@ -43,6 +43,20 @@ $$
 $$
 with a learning rate $\gamma_j$ that decreases as $j$ grows. Taking $\gamma=1/n_q$, where $n_q$ is the number of points the centroid has absorbed, makes $\boldsymbol\mu_q$ exactly their running mean. This is winner-take-all [[Competitive Learning]], and its soft-neighbourhood version is the [[Self-Organizing Map]]. Example: with $\boldsymbol\mu_q=(1,1)$, $\mathbf x=(3,5)$ and $\gamma=0.25$, the centroid moves to $(1.5,\ 2)$.
 
+### Choosing $k$ (TC2034)
+**Elbow method.** Plot the **inertia** (within-cluster SSE, the cost $J$ above, scikit-learn's `inertia_`) against $k$ and pick the $k$ where the curve bends: after it, extra clusters buy little reduction.
+<!-- ADDED: canonical, not in source notes -->
+The optimal inertia never increases with $k$. Take an optimal $k$-cluster partition and move any single point that is not alone in its cluster into a new cluster of its own: that point's squared distance becomes $0$ and the old cluster's SSE can only fall, because the mean minimises SSE. So $J^*(k+1)\le J^*(k)$, and $J^*(n)=0$ with one point per cluster. That is why the minimum of $J$ cannot choose $k$ and one looks for the elbow instead. The elbow is often not sharp, so the choice is a judgement.
+
+**Silhouette.** For each $k$, compute the mean silhouette $s=(b-a)/\max(a,b)$ over all points, and choose the $k$ that maximises it. Here $a$ is a point's mean distance to its own cluster and $b$ its mean distance to the nearest other cluster. Values near $+1$ mean well-separated clusters, near $0$ a point on a boundary, and negative values a point probably in the wrong cluster. The per-point silhouette plot, one bar per point grouped by cluster, also shows cluster sizes and weak clusters. Definitions and other indices are in [[Clustering Evaluation Metrics]].
+
+### Known weaknesses (TC2034)
+- The result depends on the initial centroids (hence several restarts, or k-means++).
+- $k$ must be fixed in advance.
+- Means are pulled by outliers (k-medoids, below, is the robust alternative).
+- Only numerical features: a mean of categories is undefined (k-modes or k-prototypes handle them).
+- The implicit model is roughly spherical clusters of similar size and spread, so k-means does badly on clusters of different sizes or densities and on non-convex shapes. [[DBSCAN]], [[Spectral Clustering]] or a [[Gaussian Mixture Model]] fit those better.
+
 ### K-medoids (Partitioning Around Medoids, PAM)
 A **medoid** is defined as the object *within* a cluster whose average dissimilarity to all other objects in that same cluster is minimal — i.e. an actual observed data point located most centrally within the group, unlike a k-means centroid (which is an arithmetic average and need not correspond to any real observation). The **Voronoi iteration** method:
 1. Select $k$ initial medoids.
@@ -53,5 +67,12 @@ K-medoids is generally preferred over K-means when the data contains outliers or
 ## Examples
 A small PAM walk-through: with $k=2$ initial medoids $c_1=(3,4)$ and $c_2=(7,4)$ (using Manhattan/city-block distance rather than Euclidean), the algorithm checks whether reassigning the medoid role to a candidate alternative point improves the total within-cluster dissimilarity; in the worked instance, swapping $c_2$ for a nearby candidate point does not improve the objective, so the original medoids are retained.
 
+**k-means on a line (TC2034 style).** Points $1,2,3,10,11,12$, $k=2$, initial centroids $1$ and $2$.
+1. Assign: $\{1\}$ to the first centroid and $\{2,3,10,11,12\}$ to the second. Update: $\mu_1=1$, $\mu_2=7.6$.
+2. Assign: $3$ is now closer to $1$ (distance $2$) than to $7.6$ (distance $4.6$), so the clusters become $\{1,2,3\}$ and $\{10,11,12\}$. Update: $\mu_1=2$, $\mu_2=11$.
+3. Assign: no change, so the algorithm stops.
+
+Inertia: $125.5$ for $k=1$, $4$ for $k=2$, and $2.5$ for the best $k=3$ (for example $\{1,2,3\},\{10,11\},\{12\}$). The elbow is clearly at $k=2$.
+
 ## See also
-[[Hierarchical Cluster Analysis]], [[Statistical Distance and Mahalanobis Distance]], [[Data Scaling and Standardization]], [[Competitive Learning]], [[Self-Organizing Map]]
+[[Unsupervised Learning]], [[Clustering Evaluation Metrics]], [[Hierarchical Cluster Analysis]], [[Statistical Distance and Mahalanobis Distance]], [[Data Scaling and Standardization]], [[Competitive Learning]], [[Self-Organizing Map]]

@@ -9,7 +9,7 @@ level: BSc
 status: drafted
 confidence: 0
 source: mixed
-source_ref: "MA2003B Modulo II slides (Regresion lineal multiple); TC2004B W5D1 slides (Multiple regression analysis: self-concept and academic achievement example, N=103)"
+source_ref: "MA2003B Modulo II slides (Regresion lineal multiple); TC2004B W5D1 slides (Multiple regression analysis: self-concept and academic achievement example, N=103); TC2034 deck 02 Aprendizaje Supervisado (slides 9-17: gradient descent), notebooks LinearRegression (from scratch) and LinearRegressionExample (scikit-learn, diabetes)"
 tags: [multivariate-data-analysis, regression, dependence-analysis, data-science-analysis]
 ---
 ## Definition
@@ -53,7 +53,38 @@ For $q=1$ this $F$ equals $t^2$ for the added coefficient.
 ### t tests and standardized coefficients
 Each coefficient is tested with $t=\hat\beta_j/\operatorname{SE}(\hat\beta_j)$ on $n-k-1$ degrees of freedom. Raw coefficients cannot be compared across predictors measured in different units; the **standardized** (beta) coefficients $\hat\beta_j^{*}=\hat\beta_j\,s_{X_j}/s_Y$ are the coefficients obtained after z-scoring every variable (see [[Data Scaling and Standardization]]) and are on a common scale. Under [[Multicollinearity]] even standardized coefficients are unstable, so comparisons need care.
 
+### Fitting by gradient descent (TC2034)
+Machine-learning courses fit the same model iteratively instead of with the normal equations. Write $\hat y=X\beta$, with a column of ones in $X$, and use the mean squared error as the loss:
+$$
+\text{MSE}(\beta)=\frac1n\sum_{i=1}^n(y_i-\hat y_i)^2=\frac1n\lVert y-X\beta\rVert^2,\qquad
+\frac{\partial\,\text{MSE}}{\partial\beta_j}=-\frac2n\sum_{i=1}^n x_{ij}(y_i-\hat y_i),\qquad
+\nabla\text{MSE}=\frac2nX^\top(X\beta-y).
+$$
+The algorithm ([[Steepest Descent]] on this loss):
+1. Initialise $\beta$ with zeros or random values.
+2. Compute $\hat y=X\beta$ and the gradient.
+3. Update $\beta\leftarrow\beta-\alpha\nabla\text{MSE}$, where $\alpha$ is the learning rate.
+4. Repeat until a maximum number of iterations, or until the loss stops improving.
+
+The course's one-feature version, $\hat y=wx+b$, has $\dfrac{\partial J}{\partial w}=\dfrac1N\sum_i2x_i(\hat y_i-y_i)$ and $\dfrac{\partial J}{\partial b}=\dfrac1N\sum_i2(\hat y_i-y_i)$. Vectorised with NumPy, $dw=\frac2N X^\top(\hat y-y)$ replaces the loop over observations.
+
+**The learning rate.** Too small and the loss falls slowly. A good value falls fast and settles. Too large and the iterates oscillate across the valley, and much too large makes the loss diverge.
+<!-- ADDED: canonical, not in source notes -->
+The threshold is exact here. The Hessian is $H=\frac2nX^\top X$, and the error $e_t=\beta_t-\hat\beta$ evolves as $e_{t+1}=(I-\alpha H)e_t$. In the eigenbasis of $H$ each component is multiplied by $1-\alpha\lambda_k$ per step, so with $X$ of full column rank the iteration converges if and only if
+$$
+0<\alpha<\frac{2}{\lambda_{\max}(H)} .
+$$
+The slowest component shrinks by $\lvert1-\alpha\lambda_{\min}\rvert$ per step, so a large condition number $\lambda_{\max}/\lambda_{\min}$ means slow progress. Features on very different scales cause exactly that, which is why gradient descent needs [[Data Scaling and Standardization|scaled features]] while the normal equations do not.
+
+**Gradient descent or the normal equations?** Both reach the same $\hat\beta$, because the MSE is convex. The closed form costs $O(np^2+p^3)$ once. Gradient descent costs $O(np)$ per iteration and extends to mini-batches ([[Stochastic Gradient Descent]]), so it wins when $p$ or $n$ is very large, when data arrive in a stream, and for models with no closed form, such as [[Logistic Regression]].
+
 ## Examples
+**One gradient step (TC2034 style).** Data $x=(1,2,3)$, $y=(2,4,6)$, start $w=b=0$, $\alpha=0.1$. Then $\hat y=0$ and
+$$
+dw=\tfrac23\big(1(-2)+2(-4)+3(-6)\big)=-18.67,\qquad db=\tfrac23(-2-4-6)=-8,
+$$
+so $w=1.867$ and $b=0.8$. The loss drops from $\tfrac13(4+16+36)=18.67$ to $\tfrac13\big((2.667-2)^2+(4.533-4)^2+(6.4-6)^2\big)=0.297$. The exact fit is $w=2$, $b=0$.
+
 **Self-concept and academic achievement** (TC2004B, $n=103$). Academic achievement (AA) is predicted from academic self-concept (ASC) and general self-concept (GSC):
 $$
 \hat Y=36.83+3.52\,X_{\text{ASC}}-0.44\,X_{\text{GSC}} .
@@ -68,4 +99,4 @@ $$
 **Applied papers.** Quinde-Rosales et al. (*Dom. Cien.* 2018) apply multiple regression to model investment and financing for Ecuador's agricultural sector against macroeconomic predictors; Ferniza Garza's orthopedics thesis fits a multiple regression model relating bone mineral density to hip radiograph measurements — both are real-world instances of the same "several quantitative predictors, one continuous response" setup as the course's own shear-strength example.
 
 ## See also
-[[Simple Linear Regression and Least Squares]], [[F distribution]], [[Regularization]], [[Multicollinearity]], [[Model Selection Criteria for Regression]], [[Regression Diagnostics - Outliers and Influential Observations]], [[Confidence and Prediction Intervals in Regression]], [[Matrix Algebra Foundations for Multivariate Analysis]]
+[[Steepest Descent]], [[Supervised Learning]], [[Simple Linear Regression and Least Squares]], [[F distribution]], [[Regularization]], [[Multicollinearity]], [[Model Selection Criteria for Regression]], [[Regression Diagnostics - Outliers and Influential Observations]], [[Confidence and Prediction Intervals in Regression]], [[Matrix Algebra Foundations for Multivariate Analysis]]

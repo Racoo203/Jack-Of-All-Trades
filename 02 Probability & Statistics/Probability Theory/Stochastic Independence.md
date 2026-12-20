@@ -43,4 +43,4 @@ For independent $X,Y$: $E[XY]=E[X]E[Y]$, so $\operatorname{Cov}(X,Y)=0$ and $\op
 Coin tosses: $P(\text{heads on toss 2}\mid\text{heads on toss 1})=1/2=P(\text{heads on toss 2})$, so tosses are independent. In the smokers table of [[Conditional Probability]], $P(\text{woman}\cap\text{smoker})=0.190\ne P(\text{woman})P(\text{smoker})=0.476\times0.333=0.159$, so sex and smoking are dependent there.
 
 ## See also
-[[Conditional Probability]], [[Probability Space]], [[Joint distribution]], [[Independent and Identically Distributed (i.i.d)]], [[Chi-Square Test of Independence]]
+[[Conditional Probability]], [[Probability Space]], [[Joint distribution]], [[Independent and Identically Distributed (i.i.d)]], [[Chi-Square Test of Independence]], [[Conditional Independence]]

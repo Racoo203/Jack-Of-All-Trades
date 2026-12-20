@@ -10,7 +10,7 @@ level: BSc
 status: drafted
 confidence: 0
 source: mixed
-source_ref: "TC2004B M4 slides (curva ROC y AUC); Fawcett, An introduction to ROC analysis, Pattern Recognition Letters 27 (2006)"
+source_ref: "TC2004B M4 slides (curva ROC y AUC); Fawcett, An introduction to ROC analysis, Pattern Recognition Letters 27 (2006); TC2034 deck 03 (curva ROC, AUC), notebooks AprendizajeSupervisado and DT_y_RF_con_ScikitLearn"
 tags: [data-science-analysis, model-evaluation, metrics]
 ---
 
@@ -26,6 +26,8 @@ from $(0,0)$ to $(1,1)$, where $P$ and $N$ are the numbers of actual positives a
 - $(0,1)$ is a perfect classifier; AUC $=1$.
 - The diagonal TPR $=$ FPR is a classifier that guesses at random; AUC $=0.5$.
 - A curve below the diagonal means the scores are inverted; flipping them gives AUC $1-\text{AUC}$.
+
+**Rule of thumb (TC2034 deck).** AUC $\ge0.9$ is an excellent classifier and AUC $\ge0.8$ a good one. This is a convention that depends on the field, not a theorem. The deck also says AUC "takes values between 0.5 and 1". That holds only for classifiers at least as good as chance. In general AUC lies in $[0,1]$, and values below $0.5$ mean inverted scores, as above.
 
 ### Probabilistic meaning of AUC
 AUC equals the probability that a randomly chosen positive gets a higher score than a randomly chosen negative (ties counting $\tfrac12$):

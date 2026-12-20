@@ -33,7 +33,7 @@ The Bellman equation for $v_\pi$ has a unique solution provided $\gamma<1$, or t
 Unlike the (linear) policy-evaluation Bellman equation, the Bellman *optimality* equations are **non-linear** (because of the $\max$), with no general closed-form solution. This is the central obstacle that [[Dynamic programming]] (iterative policy/value iteration), and later [[Monte Carlo Learning]] and [[Temporal-Difference Learning]], are built to circumvent.
 
 ### Why exact solutions are rarely attainable in practice
-Even though $v_*,q_*$ are well-defined, finding them exactly is almost always infeasible because: (i) the dynamics $p$ are often unknown; (ii) the state/action space is too large computationally; or (iii) the observed states lack the Markov property (partial observability). These three failure modes motivate, respectively: [[Monte Carlo Learning|model-free learning]], [[Nonlinear Functional Approximation|function approximation]], and (beyond this module's scope) POMDP methods.
+Even though $v_*,q_*$ are well-defined, finding them exactly is almost always infeasible because: (i) the dynamics $p$ are often unknown; (ii) the state/action space is too large computationally; or (iii) the observed states lack the Markov property (partial observability). These three failure modes motivate, respectively: [[Monte Carlo Learning|model-free learning]], [[Nonlinear Functional Approximation|function approximation]], and (beyond this module's scope) [[Partially Observable Markov Decision Process|POMDP]] methods.
 
 ## Examples
 See the worked Gridworld examples throughout [[Markov Decision Process]] and [[Dynamic programming]] for hand-computed instances of both the evaluation and optimality forms.
