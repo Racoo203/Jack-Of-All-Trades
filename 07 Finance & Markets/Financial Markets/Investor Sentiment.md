@@ -40,8 +40,21 @@ More shares had been sold short than were available for trading. Users of a Redd
 > [!note] How much was the squeeze?
 > The SEC staff report found that purchases to cover short positions were a small part of the buying volume. Continued buying by investors with a positive view sustained the high price for weeks.
 
+### Sentiment index and the cross-section of returns
+<!-- ADDED: from BE352 Asset Pricing -->
+**Baker and Wurgler (2006)** build an index as the first principal component ([[Principal Component Analysis]]) of six proxies: the discount of closed-end funds (negative weight), turnover, number of new listings and their first-day return, the proportion of equity in new issues, and the dividend premium (negative weight).
+
+Sentiment at the start of the year changes *which* companies do better afterwards:
+
+| Sentiment | Later returns of small, young, volatile, unprofitable, extreme-growth or distressed companies |
+|---|---|
+| low | relatively high |
+| high | relatively low |
+
+**Stambaugh, Yu and Yuan (2012)**: the [[Asset Pricing Anomalies]] are stronger after high sentiment, and the difference comes from the *short* leg. It is what is expected if overvaluation is more difficult to correct than undervaluation ([[Limits of Arbitrage]]).
+
 ## Examples
 A short seller sells 100 shares at \$20 and receives \$2,000. At \$120 they must pay \$12,000 to close, a loss of \$10,000, five times the initial proceeds. The most a short position can gain is \$2,000, if the price falls to zero.
 
 ## See also
-[[Information Demand]], [[Textual Sentiment Analysis]], [[Alternative Data]], [[Efficient Market Hypothesis]], [[Long and Short Positions]]
+[[Information Demand]], [[Textual Sentiment Analysis]], [[Alternative Data]], [[Efficient Market Hypothesis]], [[Long and Short Positions]], [[Limits of Arbitrage]], [[Asset Pricing Anomalies]]

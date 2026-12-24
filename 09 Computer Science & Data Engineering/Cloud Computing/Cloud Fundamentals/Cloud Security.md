@@ -58,4 +58,4 @@ password = client.get_secret("sql-password").value
 **Review of a small project**: is any database open to every address? Which identities are Owner, and do they need it? Are there keys in the repository or in the output of a notebook? Does anybody receive the alerts?
 
 ## See also
-[[Access Control]], [[Secrets Management]], [[System Hardening]], [[Cloud Service Models]], [[Azure Resource Hierarchy]], [[Azure SQL Database]], [[Data Ethics and Privacy]]
+[[Access Control]], [[Secrets Management]], [[System Hardening]], [[Cloud Service Models]], [[Azure Resource Hierarchy]], [[Azure SQL Database]], [[Data Ethics and Privacy]], [[Transport Layer Security (TLS)]], [[Firewall]]

@@ -46,4 +46,4 @@ Predictability does not refute the [[Efficient Market Hypothesis]] by itself, be
 FTSE 100 daily returns, recursive forecasts for the last 1,000 days of the class data: an AR(1) has $R^2_{OS}=0.18\%$ against the recursive mean. The [[Diebold-Mariano Test]] gives $0.50$, so this is not distinguishable from zero.
 
 ## See also
-[[Efficient Market Hypothesis]], [[Alpha signal]], [[Diebold-Mariano Test]], [[Factor model]], [[Information Demand]], [[Regularization]]
+[[Efficient Market Hypothesis]], [[Alpha signal]], [[Diebold-Mariano Test]], [[Factor model]], [[Information Demand]], [[Regularization]], [[Asset Pricing Anomalies]]

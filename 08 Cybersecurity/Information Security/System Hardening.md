@@ -40,6 +40,28 @@ Hardening by hand is lost at the next reinstallation. It is written in files (im
 ### Dependencies are part of the surface
 Most of the code of a project was written by others. Fixed versions ([[Python Project Structure]]), automatic warnings of vulnerabilities, small base images, and care with names: `reqeusts` is not `requests`. In machine learning, the *models* downloaded are also code if they come in `pickle`. Prefer formats with data only, such as `safetensors`.
 
+### What to look at on each system
+<!-- ADDED: from MA2005B Cryptography and Security Applications -->
+To *check* a machine (one's own, or with permission):
+
+| Question | Linux | Windows |
+|---|---|---|
+| Version and patches | `uname -a`, `apt list --upgradable` | `systeminfo`, `Get-HotFix` |
+| Who has an account | `/etc/passwd` | `net user` |
+| Who is administrator | `getent group sudo` | `net localgroup administrators` |
+| What is listening | `ss -tulpn` | `netstat -ano` |
+| Which services run | `systemctl list-units --type=service` | `Get-Service` |
+| What runs by itself | `crontab -l`, `/etc/cron.*`, timers | `schtasks /query` |
+| Firewall | `nft list ruleset` or `iptables -L` | `Get-NetFirewallProfile` |
+| Policy and audit | `/etc/ssh/sshd_config`, `journalctl` | `gpresult /r`, `auditpol /get /category:*` |
+
+In Windows, Microsoft's *Security Compliance Toolkit* compares the configuration with a recommended one.
+
+> [!warning] Course deck
+> `/etc/shadow` does not contain *encrypted* passwords, but their **hashes**, with salt and a slow function. There is no key with which to recover them. Only the administrator can read it, because with the hashes passwords can be tested offline.
+
+One takes the output once when the system is in order and compares later: the *difference* is what matters.
+
 ## Examples
 **Hardening the service** of [[Model Serving API]]:
 
@@ -60,4 +82,4 @@ docker run --read-only --tmpfs /tmp --cap-drop ALL \
 If someone manages to execute code inside, they find a system where they cannot write, without privileges and with little memory. It does not prevent the entry. It limits what comes next.
 
 ## See also
-[[Access Control]], [[Secrets Management]], [[Docker Containers]], [[Data Protection Techniques]], [[Model Serving API]], [[Data Governance]]
+[[Access Control]], [[Secrets Management]], [[Docker Containers]], [[Data Protection Techniques]], [[Model Serving API]], [[Data Governance]], [[CIS Controls]], [[Vulnerability Assessment]], [[Firewall]], [[Port Scanning]], [[OWASP Top 10]]

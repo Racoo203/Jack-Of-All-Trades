@@ -71,4 +71,4 @@ def pseudonym(value, key: bytes):
 **Test data.** Copying production into the test environment and masking the names is not enough: dates and postcodes remain. It is safer to generate synthetic data, and to check that no real row was reproduced.
 
 ## See also
-[[Sensitive Data Classification]], [[Secrets Management]], [[Access Control]], [[RSA Cryptosystem]], [[k-Anonymity]], [[Differential Privacy]], [[Data Ethics and Privacy]]
+[[Sensitive Data Classification]], [[Secrets Management]], [[Access Control]], [[RSA Cryptosystem]], [[k-Anonymity]], [[Differential Privacy]], [[Data Ethics and Privacy]], [[Symmetric Encryption]]

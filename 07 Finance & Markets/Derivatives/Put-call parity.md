@@ -55,4 +55,4 @@ p_t = c_t - S_t + Ke^{-r(T-t)} + De^{-r(T_1-t)} = 7-100+105e^{-0.025}+2e^{-0.012
 $$
 
 ## See also
-[[Call option]], [[Put option]], [[No-arbitrage principle]], [[Bounds for Option Prices]], [[American Options]]
+[[Call option]], [[Put option]], [[No-arbitrage principle]], [[Bounds for Option Prices]], [[American Options]], [[Law of One Price]]

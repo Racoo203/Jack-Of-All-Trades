@@ -61,6 +61,10 @@ The quadratic is increasing, which is not realistic: a richer investor would put
 <!-- ADDED: canonical, not in source notes -->
 If $W\sim N(\mu,\sigma^2)$ and $U=-e^{-aW}$, $E[U]=-e^{-a(\mu-a\sigma^2/2)}$. So the certainty equivalent is exactly $\mu-\frac a2\sigma^2$, a mean-variance objective.
 
+### Constant aversion: an amount that does not change
+<!-- ADDED: from BE352 Asset Pricing -->
+With $A(W)=c$ the amount in the risky asset is independent of wealth. For an asset with two results and $U=-e^{-cW}$ the solution is explicit: [[Optimal Portfolio Choice under Expected Utility]].
+
 ## Examples
 **From the course.** $U=W+\ln W$: $U'=1+\frac1W$, $U''=-\frac1{W^2}$, and
 $$
@@ -71,4 +75,4 @@ which decreases with $W$: DARA.
 **The approximation.** $U=\ln W$, $W=100$, a gamble of $\pm10$. $CE=\sqrt{90\cdot110}=99.499$, so $\pi=0.501$. The formula gives $\frac12\cdot100\cdot\frac1{100}=0.5$.
 
 ## See also
-[[Relative Risk Aversion]], [[Risk Aversion]], [[Utility function]], [[Expected utility]], [[Markowitz model]]
+[[Relative Risk Aversion]], [[Risk Aversion]], [[Utility function]], [[Expected utility]], [[Markowitz model]], [[Optimal Portfolio Choice under Expected Utility]]

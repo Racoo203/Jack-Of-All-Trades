@@ -59,4 +59,4 @@ If a service needs *all* of its components, and they fail independently, its ava
 **Availability.** A web app (99.95%) that needs its database (99.99%) is available $0.9995\cdot0.9999\approx99.94\%$ of the time, about 26 minutes down in a 730-hour month. Two independent copies of a 99% service reach $1-0.01^2=99.99\%$.
 
 ## See also
-[[Cloud Computing]], [[Cloud Monitoring]], [[Cloud Cost Management]], [[Azure App Service]], [[Serverless Computing]], [[Queueing System]], [[Little's Law]]
+[[Cloud Computing]], [[Cloud Monitoring]], [[Cloud Cost Management]], [[Azure App Service]], [[Serverless Computing]], [[Queueing System]], [[Little's Law]], [[Denial-of-Service Attack]]

@@ -46,4 +46,4 @@ Verifying: $\hat m = 134^{23} \equiv 134\cdot(134^2)^{11} \equiv \cdots \equiv 8
 - Small textbook instance: $p=61,\ q=53,\ e=17 \Rightarrow n=3233,\ \varphi(n)=3120$ (`ActividadRSA.pdf`, Problem 5).
 
 ## See also
-[[Euler's Totient Function]], [[Fermat-Euler Theorem]], [[Extended Euclidean Algorithm]], [[Carmichael Function]], [[Chinese Remainder Theorem]], [[Direct Product of Groups]], [[Digital Signature Scheme]]
+[[Euler's Totient Function]], [[Fermat-Euler Theorem]], [[Extended Euclidean Algorithm]], [[Carmichael Function]], [[Chinese Remainder Theorem]], [[Direct Product of Groups]], [[Digital Signature Scheme]], [[Public-Key Cryptography]], [[Modular Exponentiation]], [[Fundamental Theorem of Arithmetic]]

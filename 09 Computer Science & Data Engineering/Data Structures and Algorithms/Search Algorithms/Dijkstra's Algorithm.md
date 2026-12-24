@@ -161,4 +161,4 @@ Result for the graph above:
 | B | 5 | A, D, B |
 
 ## See also
-[[Dynamic programming]], [[Graph (Topology)]], [[Shortest Path Problem]], [[Breadth First Search]], [[Uniform-Cost Search]], [[A-Star Search]], [[Binary Heap]], [[Graph Codifying]]
+[[Dynamic programming]], [[Graph (Topology)]], [[Shortest Path Problem]], [[Breadth First Search]], [[Uniform-Cost Search]], [[A-Star Search]], [[Binary Heap]], [[Graph Codifying]], [[IP Routing]]

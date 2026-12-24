@@ -27,5 +27,11 @@ which is in general **inconsistent** (over-determined) — no replicating portfo
 ### Practical implication
 In an incomplete market, the price of a derivative is no longer pinned down uniquely by no-arbitrage; instead a *range* of no-arbitrage prices is consistent with the model, and choosing among them requires extra assumptions (e.g. about risk preferences) or additional traded instruments.
 
+### Rank condition
+<!-- ADDED: from BE352 Asset Pricing -->
+With $S$ states and payoff matrix $x$ (rows are states, columns securities), the market is complete if and only if $\operatorname{rank}(x)=S$: the payoffs of the portfolios, $xz$, then cover all of $\mathbb R^S$. At least as many securities as states are needed, without counting the redundant ones.
+
+If moreover there is no arbitrage, the state prices $\alpha\gg0$ with $p=\alpha x$ are unique when the market is complete, and infinitely many when it is not ([[Fundamental Theorem of Asset Pricing]]). The trinomial tree with one share and one bond has rank 2 and $S=3$. A second bond does not raise the rank, but an option on the share does.
+
 ## See also
-[[Replicating Portfolio]], [[Self-Financing Strategy]], [[Binomial option pricing model]], [[Risk-neutral pricing]], [[Equivalent Probability Measures]]
+[[Replicating Portfolio]], [[Self-Financing Strategy]], [[Binomial option pricing model]], [[Risk-neutral pricing]], [[Equivalent Probability Measures]], [[Fundamental Theorem of Asset Pricing]], [[Arrow Securities and State Prices]]

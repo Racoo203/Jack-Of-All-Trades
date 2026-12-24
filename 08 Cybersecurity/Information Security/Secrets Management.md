@@ -65,4 +65,4 @@ def check(password: str, salt: bytes, saved: bytes):
 For random numbers use `secrets` and not `random`: the second is predictable after observing enough outputs. In a real system, use the library of the framework and do not write this by hand.
 
 ## See also
-[[Access Control]], [[System Hardening]], [[Data Protection Techniques]], [[Git and GitHub Workflow]], [[Docker Containers]], [[CI-CD for Machine Learning]], [[Shannon entropy]], [[Cloud Security]]
+[[Access Control]], [[System Hardening]], [[Data Protection Techniques]], [[Git and GitHub Workflow]], [[Docker Containers]], [[CI-CD for Machine Learning]], [[Shannon entropy]], [[Cloud Security]], [[Cryptographic Key Management]], [[Cryptographic Hash Function]]

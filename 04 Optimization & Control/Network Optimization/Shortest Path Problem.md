@@ -51,4 +51,4 @@ Arcs (lengths): $s\to a$ 4, $s\to b$ 2, $b\to a$ 1, $a\to c$ 5, $b\to c$ 8, $b\t
 The shortest path is $s\to b\to a\to c\to d\to t$ with length $12$.
 
 ## See also
-[[Minimum-Cost Flow Problem]], [[Maximum Flow Problem]], [[Breadth First Search]], [[Dynamic programming]], [[Bellman equation]], [[Vehicle Routing Problem]], [[Graph (Topology)]], [[Uniform-Cost Search]], [[A-Star Search]]
+[[Minimum-Cost Flow Problem]], [[Maximum Flow Problem]], [[Breadth First Search]], [[Dynamic programming]], [[Bellman equation]], [[Vehicle Routing Problem]], [[Graph (Topology)]], [[Uniform-Cost Search]], [[A-Star Search]], [[IP Routing]]

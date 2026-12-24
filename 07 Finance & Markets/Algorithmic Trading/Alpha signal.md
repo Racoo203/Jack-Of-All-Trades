@@ -37,4 +37,4 @@ The defence is an out-of-sample test in time order ([[Time Series Cross-Validati
 A signal with $\mathrm{IC}=0.02$ applied to 500 stocks once a month gives at most $500\times12=6{,}000$ bets per year and $\mathrm{IR}\approx0.02\sqrt{6000}=1.55$. The bets on stocks in the same sector are correlated. If only 1,000 are effectively independent, $\mathrm{IR}\approx0.63$.
 
 ## See also
-[[Transaction costs]], [[Factor model]], [[Stock Return Predictability]], [[Efficient Market Hypothesis]], [[Information Demand]], [[Sharpe ratio]]
+[[Transaction costs]], [[Factor model]], [[Stock Return Predictability]], [[Efficient Market Hypothesis]], [[Information Demand]], [[Sharpe ratio]], [[Momentum Effect]]

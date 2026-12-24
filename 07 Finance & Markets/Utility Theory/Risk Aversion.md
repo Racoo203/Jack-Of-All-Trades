@@ -60,4 +60,4 @@ With $W=W_0(1+R_F)+a(R-R_F)$, the derivative of $E[U(W)]$ at $a=0$ is $U'(W_0(1+
 - $U=W^2$: $2>1$, accepts. $CE=1.414$.
 
 ## See also
-[[Absolute Risk Aversion]], [[Relative Risk Aversion]], [[Utility function]], [[Expected utility]], [[Second-order stochastic dominance]], [[Prospect Theory]], [[Convex Function]]
+[[Absolute Risk Aversion]], [[Relative Risk Aversion]], [[Utility function]], [[Expected utility]], [[Second-order stochastic dominance]], [[Prospect Theory]], [[Convex Function]], [[Optimal Portfolio Choice under Expected Utility]]

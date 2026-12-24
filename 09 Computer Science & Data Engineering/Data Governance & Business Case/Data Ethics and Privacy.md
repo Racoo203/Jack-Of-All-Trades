@@ -42,4 +42,4 @@ Identify the need for data and define the scope; access data efficiently, ethica
 A bank trains a credit model on past approvals. If past approvals were biased against a group, a model that never sees the group attribute can still learn the bias through proxies such as neighbourhood. An outcome audit compares approval and error rates by group before deployment. Dropping the sensitive column alone does not fix it.
 
 ## See also
-[[CRISP-DM]], [[Types of Data]], [[Machine Learning Problem Definition]], [[Data Governance]], [[Sensitive Data Classification]], [[k-Anonymity]], [[Algorithmic Bias]], [[Fairness Metrics]]
+[[CRISP-DM]], [[Types of Data]], [[Machine Learning Problem Definition]], [[Data Governance]], [[Sensitive Data Classification]], [[k-Anonymity]], [[Algorithmic Bias]], [[Fairness Metrics]], [[Cybercrime Legislation]]

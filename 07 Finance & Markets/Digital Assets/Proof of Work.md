@@ -60,4 +60,4 @@ print(nonce, h(f"block 1|prev 00|tx root|{nonce}")[:12])
 Output: `2912 000fac12f899`. With four zeros the nonce found is 20,197 (65,536 expected).
 
 ## See also
-[[Blockchain]], [[Proof of Stake]], [[Bitcoin]], [[Poisson process]], [[Gambler's Ruin]]
+[[Blockchain]], [[Proof of Stake]], [[Bitcoin]], [[Poisson process]], [[Gambler's Ruin]], [[Cryptographic Hash Function]], [[Byzantine Fault Tolerance]]

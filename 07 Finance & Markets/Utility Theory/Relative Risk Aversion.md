@@ -57,10 +57,14 @@ With $R=1$ it is the Kelly fraction ([[Kelly Criterion & Risk Parity]]).
 | $1-e^{-aW}$ | $aW$ | IRRA |
 | $aW-bW^2$ | $\frac{2bW}{a-2bW}$ | IRRA |
 
+### In consumption models
+<!-- ADDED: canonical, not in source notes -->
+With $U'(c)=c^{-\gamma}$ (here $\gamma$ is the aversion itself), the premium of an asset is approximately $\gamma\operatorname{Cov}(g,R)$, with $g$ the growth of consumption ([[Consumption CAPM]]). $1/\gamma$ is also the elasticity of intertemporal substitution: the same number measures the aversion to risk and to changes over time.
+
 ## Examples
 **Who is more averse?** (course). Investor A has $\gamma=1$ and B $\gamma=0.5$. $R_A=0$, risk neutral, and $R_B=0.5$. B is more averse.
 
 **How big is a coefficient.** A gamble of $\pm50\%$ of wealth 100. With $R=1$, $CE=\sqrt{50\cdot150}=86.6$: B would pay 13.4 % of wealth to avoid it. With $R=5$, $CE=\left(\frac{50^{-4}+150^{-4}}2\right)^{-1/4}=59.3$, so 40.7 %.
 
 ## See also
-[[Absolute Risk Aversion]], [[Risk Aversion]], [[Utility function]], [[Kelly Criterion & Risk Parity]], [[Expected utility]]
+[[Absolute Risk Aversion]], [[Risk Aversion]], [[Utility function]], [[Kelly Criterion & Risk Parity]], [[Expected utility]], [[Optimal Portfolio Choice under Expected Utility]], [[Consumption CAPM]]

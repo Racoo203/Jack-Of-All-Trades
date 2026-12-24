@@ -41,9 +41,9 @@ So $x=23,\, y=-1$ is a Bézout pair for $\gcd(7,160)=1$, giving $7(23) \equiv 1 
 Bézout's identity gives $ax \equiv \gcd(a,n) \pmod n$. When $\gcd(a,n)=1$, this reads $ax \equiv 1 \pmod n$, so $x \bmod n$ is the [[Modular Inverse]] of $a$. This is the mechanism behind every modular-inverse computation in the course (RSA's $d$, ElGamal's $s^{-1}$, the slope denominators $\lambda,\mu$ in the [[Elliptic Curve Group Law]]).
 
 ## Examples
-- $12^{-1} \bmod 13$: from $13(1) + 12(-1) = 1$, $12^{-1} \equiv -1 \equiv 12 \pmod {13}$ (used in the elliptic-curve doubling worked in `A01722401_Actividad_Criptografía_Elíptica.pdf`).
+- $12^{-1} \bmod 13$: from $13(1) + 12(-1) = 1$, $12^{-1} \equiv -1 \equiv 12 \pmod {13}$ (used in the elliptic-curve doubling worked in `[student-id]_Actividad_Criptografía_Elíptica.pdf`).
 - $6x \equiv 14 \pmod{20}$: written as $6x - 20y = 14$; the extended Euclidean algorithm on $(20,6)$ gives $20=6(3)+2,\ 6=2(3)+0$, so $\gcd=2$ and (since $2\mid 14$) the congruence has $2$ solutions, $x \equiv 9, 19 \pmod{20}$ (see [[Linear Congruence]]).
 - $11x \equiv 16 \pmod{23}$: since $\gcd(11,23)=1$, back-substitution gives $11^{-1}\equiv -2 \equiv 21 \pmod{23}$, so $x \equiv 16 \cdot 21 \equiv 14 \pmod{23}$.
 
 ## See also
-[[Modular Inverse]], [[Linear Congruence]], [[Congruence Relation]], [[RSA Cryptosystem]]
+[[Modular Inverse]], [[Linear Congruence]], [[Congruence Relation]], [[RSA Cryptosystem]], [[Fundamental Theorem of Arithmetic]]

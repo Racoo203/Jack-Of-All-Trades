@@ -43,4 +43,4 @@ With $T$ i.i.d. normal observations, the standard error of $\hat S$ is approxima
 **Comparison.** Fund $A$: 12 % with deviation 20 %. Fund $B$: 9 % with 10 %. $R_F=3\%$. $S_A=0.45$ and $S_B=0.6$. Borrowing to double $B$ gives $2(9)-3=15\%$ with the same 20 % of $A$.
 
 ## See also
-[[Sortino ratio]], [[Optimal risky portfolio]], [[Capital market line]], [[Risk-free asset]], [[Differential Sharpe ratio]], [[Kelly Criterion & Risk Parity]]
+[[Sortino ratio]], [[Optimal risky portfolio]], [[Capital market line]], [[Risk-free asset]], [[Differential Sharpe ratio]], [[Kelly Criterion & Risk Parity]], [[GRS Test]], [[Stochastic Discount Factor]]

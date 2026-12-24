@@ -37,8 +37,45 @@ In a *permissionless* chain (Bitcoin, Ethereum) anyone can take part and read th
 ### The trade-off
 Public chains are said to face a trilemma between decentralisation, security and scale. Improving throughput with larger blocks makes it more expensive to run a node, and so reduces decentralisation.
 
+### Who can read and who can write
+<!-- ADDED: from MA2005B Cryptography and Security Applications -->
+| Type | Reads | Writes and validates | Example |
+|---|---|---|---|
+| **Public** | anyone | anyone | Bitcoin, Ethereum |
+| **Private** | authorised | one organisation | an internal network with Hyperledger Fabric |
+| **Consortium** | members, or also others | several organisations, by agreement | trade finance among banks with Corda |
+| **Hybrid** | part public and part not | one organisation decides which part | private records with their hash in a public chain |
+
+### When it is worth it
+<!-- ADDED: from MA2005B Cryptography and Security Applications -->
+1. Is a shared record needed? If not, no.
+2. Do *several* parties write? If only one does, a database.
+3. Do they distrust each other, and is there no third party they all accept? If there is one, a database run by that party ([[Database Transaction]]).
+4. Are they known? If they are, a consortium. If not, a public chain.
+5. Must the data be erased some day? If they are personal, they should not be on the chain, not even encrypted. Only a hash with a random secret, if anything ([[Data Ethics and Privacy]]).
+
+For most business cases the answer is a database.
+
+### Security compared with a company network
+<!-- ADDED: from MA2005B Cryptography and Security Applications -->
+| | Company network | Public blockchain |
+|---|---|---|
+| Aim | confidentiality and integrity | integrity and availability |
+| Protection | perimeter, permissions | copies and consensus |
+| Denial of service | too many connections | filling the blocks, at the price of the fees |
+| Error in the code | is corrected | stays in the [[Smart Contract]] |
+| Lost password | is reset | the coins are lost |
+| Abuse from inside | an employee with permissions | more than half of the power or of the stake |
+
+> [!warning] Course deck
+> Four statements to be corrected:
+> - "The address is the public key." In Bitcoin and Ethereum it normally comes from a *hash* of it.
+> - "The hash is encrypted with the private key to sign." Signing is not encrypting. It only resembles it in textbook RSA, and [[ECDSA]], the one Bitcoin uses, does nothing similar. RSA rests on factoring, and not on discrete logarithms.
+> - "Data cannot be changed", and data are "encrypted". Changing is very expensive, not impossible. Public chains sign and hash. They do not encrypt.
+> - Identical nodes are protected by the trust of the chain. They are not: one error in the software affects them all. That is why it is good that several different programs exist.
+
 ## Examples
 Three blocks with toy hashes: block 1 has hash `a1`, block 2 stores `a1` and has hash `b7`, block 3 stores `b7`. If someone alters block 1, its hash becomes `f4`. Block 2 still says `a1`, so every node detects the mismatch and rejects the altered chain.
 
 ## See also
-[[Proof of Work]], [[Proof of Stake]], [[Bitcoin]], [[Smart Contract]], [[Digital Signature Scheme]], [[Tokenization]]
+[[Proof of Work]], [[Proof of Stake]], [[Bitcoin]], [[Smart Contract]], [[Digital Signature Scheme]], [[Tokenization]], [[Cryptographic Hash Function]], [[Merkle Tree]], [[Byzantine Fault Tolerance]], [[Zero-Knowledge Proof]]

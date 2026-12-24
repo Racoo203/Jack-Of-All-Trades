@@ -56,4 +56,4 @@ $$
 $$
 
 ## See also
-[[Beta (CAPM)]], [[Factor model]], [[CAPM]], [[Portfolio variance]], [[Simple Linear Regression and Least Squares]], [[Markowitz model]]
+[[Beta (CAPM)]], [[Factor model]], [[CAPM]], [[Portfolio variance]], [[Simple Linear Regression and Least Squares]], [[Markowitz model]], [[Beta Estimation]]

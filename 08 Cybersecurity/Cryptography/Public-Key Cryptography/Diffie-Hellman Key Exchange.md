@@ -41,4 +41,4 @@ $S_A = S_B = 2$, the shared secret.
 - [[ECDH]] is the identical protocol with the multiplicative group $U(p)$ replaced by the point group of an elliptic curve and $g^k$ replaced by scalar multiplication $kG$.
 
 ## See also
-[[Discrete Logarithm Problem]], [[Group of Units U(n)]], [[Congruence Relation]], [[ECDH]], [[ElGamal Encryption]]
+[[Discrete Logarithm Problem]], [[Group of Units U(n)]], [[Congruence Relation]], [[ECDH]], [[ElGamal Encryption]], [[Primitive Root]], [[Public-Key Cryptography]], [[Transport Layer Security (TLS)]], [[Man-in-the-Middle Attack]]

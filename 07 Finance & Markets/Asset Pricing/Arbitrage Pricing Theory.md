@@ -60,4 +60,4 @@ A portfolio with $b=(2,0)$ must return 12.
 **Arbitrage with one factor.** $E[R]=0.08+0.05\,b$ is the line of $A$ and $B$; a third portfolio $C$ is above it. See [[Arbitrage portfolio]].
 
 ## See also
-[[Factor model]], [[Arbitrage portfolio]], [[CAPM]], [[Fama-French Three-Factor Model]], [[No-arbitrage principle]], [[Diversification]]
+[[Factor model]], [[Arbitrage portfolio]], [[CAPM]], [[Fama-French Three-Factor Model]], [[No-arbitrage principle]], [[Diversification]], [[Fundamental Theorem of Asset Pricing]], [[Fama-MacBeth Regression]]

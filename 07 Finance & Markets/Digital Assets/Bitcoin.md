@@ -42,4 +42,4 @@ Its high volatility makes it a poor unit of account and an inconvenient means of
 A block contains 3,000 transactions with an average fee of $0.00005$ BTC. The miner receives $3.125+0.15=3.275$ BTC, of which fees are 4.6%.
 
 ## See also
-[[Blockchain]], [[Proof of Work]], [[Stablecoin]], [[Digital Signature Scheme]], [[Central Bank Digital Currency]]
+[[Blockchain]], [[Proof of Work]], [[Stablecoin]], [[Digital Signature Scheme]], [[Central Bank Digital Currency]], [[Merkle Tree]], [[Internet Anonymity]]

@@ -72,4 +72,4 @@ print(V)
 ```
 
 ## See also
-[[Single-index model]], [[Arbitrage Pricing Theory]], [[Fama-French Three-Factor Model]], [[Principal Component Analysis]], [[Factor Analysis - The Orthogonal Factor Model]], [[Multiple Linear Regression]]
+[[Single-index model]], [[Arbitrage Pricing Theory]], [[Fama-French Three-Factor Model]], [[Principal Component Analysis]], [[Factor Analysis - The Orthogonal Factor Model]], [[Multiple Linear Regression]], [[Stochastic Discount Factor]], [[Fama-MacBeth Regression]]

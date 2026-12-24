@@ -37,4 +37,4 @@ Continuous hedging is assumed to be free in the [[Black-Scholes formula]]. With 
 A strategy earns 12% gross per year and turns the portfolio over once per week, buying and selling the full capital: $\tau=2\times52=104$. The break-even cost is $0.12/104=0.115\%$, or 11.5 basis points per unit traded. With costs of 5 basis points the net return is $12\%-5.2\%=6.8\%$. With 15 basis points it is $-3.6\%$.
 
 ## See also
-[[Implementation Shortfall]], [[Market impact]], [[Spread, Ask & bid price]], [[Alpha signal]], [[Optimal Execution]], [[Hedging]]
+[[Implementation Shortfall]], [[Market impact]], [[Spread, Ask & bid price]], [[Alpha signal]], [[Optimal Execution]], [[Hedging]], [[Limits of Arbitrage]]

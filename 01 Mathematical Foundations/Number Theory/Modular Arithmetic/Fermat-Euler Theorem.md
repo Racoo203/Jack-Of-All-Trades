@@ -43,4 +43,4 @@ Because $a^{\varphi(n)}\equiv 1$, any exponent $k$ can be reduced modulo $\varph
 - The entire correctness argument for [[RSA Cryptosystem]] key generation with $p=11,q=17,e=7,d=23$ rests on Euler's theorem with $\varphi(187)=160$.
 
 ## See also
-[[Euler's Totient Function]], [[Congruence Relation]], [[Order of an Element]], [[Group of Units U(n)]], [[RSA Cryptosystem]]
+[[Euler's Totient Function]], [[Congruence Relation]], [[Order of an Element]], [[Group of Units U(n)]], [[RSA Cryptosystem]], [[Modular Exponentiation]]

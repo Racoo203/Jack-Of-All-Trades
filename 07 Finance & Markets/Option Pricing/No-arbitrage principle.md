@@ -23,5 +23,9 @@ If the forward price $F_t$ on a non-dividend-paying asset satisfies $F_t > S_te^
 ### Bounds on option prices
 The no-arbitrage principle also produces model-free bounds on option prices before any pricing formula is derived — see [[Bounds for Option Prices]] and [[Put-call parity]].
 
+### Formal definition with states
+<!-- ADDED: from BE352 Asset Pricing -->
+A portfolio $z$ with cost $p\cdot z$ and payoffs $xz$ is an arbitrage if $p\cdot z\le0$ and $xz\ge0$, with at least one strict inequality. The gain does not have to be certain: it is enough that it is possible and that one can never lose. The absence of arbitrage is equivalent to the existence of positive state prices ([[Fundamental Theorem of Asset Pricing]]). In practice, [[Limits of Arbitrage]] can let a mispricing last.
+
 ## See also
-[[Forward contract]], [[Put-call parity]], [[Replicating Portfolio]], [[Bounds for Option Prices]], [[Binomial option pricing model]], [[Arbitrage portfolio]]
+[[Forward contract]], [[Put-call parity]], [[Replicating Portfolio]], [[Bounds for Option Prices]], [[Binomial option pricing model]], [[Arbitrage portfolio]], [[Fundamental Theorem of Asset Pricing]], [[Law of One Price]], [[Limits of Arbitrage]]

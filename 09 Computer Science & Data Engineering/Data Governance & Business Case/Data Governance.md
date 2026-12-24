@@ -64,4 +64,4 @@ Measure results and not documents: share of critical data with an owner, share o
 Governance decides: *active member* = current contract and no payment more than 30 days late. It has an owner (the head of Operations), one table where it is calculated, and a date from which it applies. The other two quantities keep existing with different names. A model that predicts cancellations needs this decision before any training ([[Machine Learning Problem Definition]]).
 
 ## See also
-[[Data Quality]], [[Data Ownership and Stewardship]], [[Business Case]], [[Data Ethics and Privacy]], [[Data Lineage]], [[CRISP-DM]], [[Relational Database]]
+[[Data Quality]], [[Data Ownership and Stewardship]], [[Business Case]], [[Data Ethics and Privacy]], [[Data Lineage]], [[CRISP-DM]], [[Relational Database]], [[ISO-IEC 27001]]

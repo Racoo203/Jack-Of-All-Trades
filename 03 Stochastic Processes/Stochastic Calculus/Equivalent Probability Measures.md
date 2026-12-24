@@ -30,4 +30,4 @@ $$
 A key qualitative fact (made precise by [[Girsanov theorem|Girsanov's theorem]]): given a standard Brownian motion $W_t$ under $P$, and $X_t=\gamma t+\sigma W_t$, there exists a measure $Q\sim P$ under which $X_t$ is itself a standard Brownian motion **if and only if $\sigma=1$**. That is, an equivalent change of measure can shift the *drift* of a Brownian motion but never its *volatility* — this is exactly why [[Stochastic volatility]] models are hard to hedge, and why the constant-$\sigma$ assumption of [[Black-Scholes model|Black-Scholes]] is preserved across the change to $Q$.
 
 ## See also
-[[Girsanov theorem]], [[Risk-neutral pricing]], [[Binomial option pricing model]], [[Martingale Representation Theorem]]
+[[Girsanov theorem]], [[Risk-neutral pricing]], [[Binomial option pricing model]], [[Martingale Representation Theorem]], [[Stochastic Discount Factor]]

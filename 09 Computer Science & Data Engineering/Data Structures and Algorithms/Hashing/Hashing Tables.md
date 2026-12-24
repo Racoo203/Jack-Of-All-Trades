@@ -92,4 +92,4 @@ $$
 The order of the keys is lost, so finding the minimum, the next key or a range means reading everything. For those use a [[Binary Search Tree]] or a sorted list.
 
 ## See also
-[[Linked List]], [[Congruence Relation]], [[Dictionary]], [[Universal Hashing]], [[Binary Search Tree]], [[Big-O Notation]], [[Injective, Surjective and Bijective Functions]]
+[[Linked List]], [[Congruence Relation]], [[Dictionary]], [[Universal Hashing]], [[Binary Search Tree]], [[Big-O Notation]], [[Injective, Surjective and Bijective Functions]], [[Cryptographic Hash Function]]

@@ -46,4 +46,4 @@ The [[Capital market line]] uses $\sigma$ and contains only efficient portfolios
 **Mispricing.** With that line, a share with $\beta=1.2$ should return 12.6 %. If 14 % is expected, $\alpha=1.4$: it is undervalued.
 
 ## See also
-[[CAPM]], [[Beta (CAPM)]], [[Capital market line]], [[Arbitrage portfolio]], [[Zero-Beta CAPM]]
+[[CAPM]], [[Beta (CAPM)]], [[Capital market line]], [[Arbitrage portfolio]], [[Zero-Beta CAPM]], [[Asset Pricing Anomalies]]

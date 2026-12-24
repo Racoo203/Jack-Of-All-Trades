@@ -39,4 +39,4 @@ Each comes from the basic form by adding slacks or splitting free variables.
 $A=\begin{pmatrix}1&2\\1&1\end{pmatrix}$ and $b=(1,-1)^T$. System 1 has no solution: the second row says $x_1+x_2=-1$ with $x\ge0$. A certificate is $y=(0,1)$: $A^Ty=(1,1)\ge0$ and $b^Ty=-1<0$. It is exactly the multiplier that exposes the second row.
 
 ## See also
-[[LP Duality]], [[Karush–Kuhn–Tucker conditions]], [[Feasible Region]], [[Convex Set]], [[Linear Programming]]
+[[LP Duality]], [[Karush–Kuhn–Tucker conditions]], [[Feasible Region]], [[Convex Set]], [[Linear Programming]], [[Fundamental Theorem of Asset Pricing]]

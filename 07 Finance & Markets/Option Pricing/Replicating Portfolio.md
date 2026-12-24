@@ -32,4 +32,4 @@ $$
 is exactly a one-period replicating strategy for the derivative with payoffs $f_1^0,f_1^1$.
 
 ## See also
-[[Self-Financing Strategy]], [[Complete and Incomplete Financial Markets]], [[No-arbitrage principle]], [[Binomial option pricing model]], [[Risk-neutral pricing]]
+[[Self-Financing Strategy]], [[Complete and Incomplete Financial Markets]], [[No-arbitrage principle]], [[Binomial option pricing model]], [[Risk-neutral pricing]], [[Law of One Price]], [[Arrow Securities and State Prices]]

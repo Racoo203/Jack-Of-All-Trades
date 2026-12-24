@@ -51,4 +51,4 @@ Remarkably, checking the risk-neutral variance with the same $u,d$ (replacing $p
 Two-year European put, $K=52$, $S_0=50$, $u=1.2,d=0.8$, $r=5\%$, $q=0.6282$: $f_0 = e^{-0.1}\{0.6282^2(0)+2(0.6282)(0.3718)(4)+0.3718^2(20)\}=4.1923$. As an **American** put on the same tree, testing early exercise at each node raises the value to $5.0894$.
 
 ## See also
-[[Replicating Portfolio]], [[Self-Financing Strategy]], [[Complete and Incomplete Financial Markets]], [[Volatility (Financial)]], [[American Options]], [[Black-Scholes model]], [[Equivalent Probability Measures]]
+[[Replicating Portfolio]], [[Self-Financing Strategy]], [[Complete and Incomplete Financial Markets]], [[Volatility (Financial)]], [[American Options]], [[Black-Scholes model]], [[Equivalent Probability Measures]], [[Arrow Securities and State Prices]]

@@ -40,8 +40,18 @@ Without penalties a validator could confirm every competing version of the chain
 ### Speed
 Block time is a design choice and does not follow from PoS alone. In Ethereum there is one slot every 12 seconds (the slides give a rounder figure of 15). A block becomes *final*, reversible only if a third of the stake is destroyed, after about 13 minutes.
 
+### Delegated proof of stake
+<!-- ADDED: from MA2005B Cryptography and Security Applications -->
+In **DPoS** the holders do not validate. They *vote*, with weight proportional to their coins, for a small number of delegates who take turns (EOS had 21). Agreement among few is quick. The price is concentration: with 21 delegates, 8 that act together exceed a third and can stop it ([[Byzantine Fault Tolerance]]).
+
+### Proof of history
+<!-- ADDED: from MA2005B Cryptography and Security Applications -->
+Solana adds to proof of stake a clock, the **proof of history (PoH)**: a chain $h_{i+1}=H(h_i)$ that can only be calculated step by step. If an event is inserted in step $i$, it is shown that it existed before step $i+1$. Verifying is faster than generating, because the chain is cut in pieces that are checked in parallel.
+
+It is *not* a consensus rule. It orders events and saves messages. The votes, weighted by stake, are still what decides.
+
 ## Examples
 A validator with 32 coins out of 32 million staked is chosen to propose a block with probability $10^{-6}$ per slot. With 7,200 slots per day, the expected number of proposals is $0.0072$ per day, about 2.6 per year.
 
 ## See also
-[[Proof of Work]], [[Blockchain]], [[Smart Contract]], [[Decentralized Finance]]
+[[Proof of Work]], [[Blockchain]], [[Smart Contract]], [[Decentralized Finance]], [[Byzantine Fault Tolerance]]

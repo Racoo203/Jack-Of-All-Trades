@@ -60,4 +60,4 @@ Debt raises the beta of the shares. With riskless debt and without taxes, $\beta
 **Blume** (course). Betas 1.5, 1.3, 0.8, 0.9 become 1.36, 1.22, 0.88, 0.95: all closer to 1.
 
 ## See also
-[[CAPM]], [[Security market line]], [[Single-index model]], [[Diversification]], [[Zero-Beta CAPM]], [[Simple Linear Regression and Least Squares]]
+[[CAPM]], [[Security market line]], [[Single-index model]], [[Diversification]], [[Zero-Beta CAPM]], [[Simple Linear Regression and Least Squares]], [[Beta Estimation]]

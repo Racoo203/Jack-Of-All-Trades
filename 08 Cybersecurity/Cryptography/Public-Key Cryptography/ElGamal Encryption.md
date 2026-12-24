@@ -53,4 +53,4 @@ Decryption: $s = 7^5 \equiv 7\cdot(7^2)^2 \equiv 7\cdot11^2 \equiv 11 \pmod{19}$
 - A second, larger instance ($p=89,g=3,x=25,m=42,k=17$) gives $(c_1,c_2)=(6,63)$ and correctly recovers $\hat m=42$.
 
 ## See also
-[[Discrete Logarithm Problem]], [[Modular Inverse]], [[Group of Units U(n)]], [[Diffie-Hellman Key Exchange]]
+[[Discrete Logarithm Problem]], [[Modular Inverse]], [[Group of Units U(n)]], [[Diffie-Hellman Key Exchange]], [[Public-Key Cryptography]]

@@ -49,8 +49,21 @@ For money, maximising expected monetary value ([[Decision Making Under Risk]]) i
 ### Known violations
 Human choices break the axioms systematically: the Allais paradox (certainty effect) violates substitutability, and the Ellsberg paradox shows aversion to unknown probabilities (ambiguity). These motivate descriptive theories such as prospect theory; MEU stays the normative standard for designing agents.
 
+### Allais with numbers
+<!-- ADDED: canonical, not in source notes -->
+Payoffs in millions:
+
+| | 10 % | 89 % | 1 % |
+|---|---|---|---|
+| $A$ | 1 | 1 | 1 |
+| $B$ | 5 | 1 | 0 |
+| $C$ | 1 | 0 | 1 |
+| $D$ | 5 | 0 | 0 |
+
+Many people prefer $A$ to $B$ and $D$ to $C$. $A$ and $B$ coincide in the 89 % column, and so do $C$ and $D$. By independence that column does not count, and without it $A$ is the same as $C$, and $B$ as $D$. So $A\succ B$ requires $C\succ D$. No $U$ can represent both choices: $A\succ B$ says $0.11\,U(1)>0.10\,U(5)+0.01\,U(0)$, and $D\succ C$ says the opposite.
+
 ## Examples
 A bet pays 1,000 with probability 0.5 and 0 otherwise. With $U(x)=\sqrt x$: $U(L)=0.5\sqrt{1000}\approx15.8$, the utility of a sure $250$. This agent would accept any sure amount above 250 instead of the bet, whose expected value is 500; the gap of 250 is its risk premium.
 
 ## See also
-[[Utility function]], [[Risk Aversion]], [[Decision Network]], [[Decision Making Under Risk]], [[Expected Value of Perfect Information]], [[Expected Value]], [[First-order stochastic dominance]], [[Prospect Theory]], [[Second-order stochastic dominance]]
+[[Utility function]], [[Risk Aversion]], [[Decision Network]], [[Decision Making Under Risk]], [[Expected Value of Perfect Information]], [[Expected Value]], [[First-order stochastic dominance]], [[Prospect Theory]], [[Second-order stochastic dominance]], [[Optimal Portfolio Choice under Expected Utility]]

@@ -53,4 +53,4 @@ The gain is certain, whatever the factor does.
 > In the exercise with the plane $10+b_1+2b_2$ and a portfolio $D$ with $b=(2,0)$ that returns 10 % instead of 12 %, one buys £100 of $A$ and £100 of $C$ and sells £200 of $D$. The solution gives a gain of £400. The returns are in percent, so it is £4.
 
 ## See also
-[[Arbitrage Pricing Theory]], [[Factor model]], [[No-arbitrage principle]], [[Long and Short Positions]], [[Security market line]]
+[[Arbitrage Pricing Theory]], [[Factor model]], [[No-arbitrage principle]], [[Long and Short Positions]], [[Security market line]], [[Limits of Arbitrage]]

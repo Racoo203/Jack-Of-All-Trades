@@ -38,8 +38,16 @@ Volume is not liquidity. In the [[Flash Crash]] volume was very high while depth
 > [!note] Another meaning
 > *Funding liquidity* is the ability to obtain cash or roll over debt. The two interact: forced sales by firms short of cash reduce market liquidity.
 
+### Liquidity and expected returns
+<!-- ADDED: from BE352 Asset Pricing -->
+Two different effects:
+- **Level.** Illiquid shares cost more to trade, so investors demand a higher return before costs (Amihud, 2002).
+- **Risk.** Market liquidity changes over time, and falls in crises. Shares whose return falls when market liquidity falls must offer a premium. Pastor and Stambaugh (2003) estimate about 7.5 % a year between the extremes of this sensitivity, after adjusting for size, value and momentum.
+
+Part of the premium of small companies is of this type ([[Asset Pricing Anomalies]]).
+
 ## Examples
 Stock X quotes \$20.00-\$20.01 with 5,000 shares on each side. Stock Y quotes \$20.00-\$20.20 with 300 shares. Buying and selling 100 shares costs \$1 in X and \$20 in Y. In addition, an order for 5,000 shares fits in X's first level but moves the price of Y.
 
 ## See also
-[[Spread, Ask & bid price]], [[Market makers]], [[Market impact]], [[Price Discovery]], [[Limit Order Books (LOBs)]]
+[[Spread, Ask & bid price]], [[Market makers]], [[Market impact]], [[Price Discovery]], [[Limit Order Books (LOBs)]], [[Asset Pricing Anomalies]], [[Limits of Arbitrage]]

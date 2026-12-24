@@ -28,5 +28,17 @@ Once discounted prices are $Q$-martingales, no-arbitrage pricing collapses to a 
 ### Martingale representation
 The **[[Martingale Representation Theorem]]** is the rigorous tool that guarantees a replicating strategy actually exists in the continuous-time complete market — it is what makes the risk-neutral pricing formula constructive rather than merely a consistency check.
 
+### One period with discrete states
+<!-- ADDED: from BE352 Asset Pricing -->
+With states of probability $\pi_s$, the price of a payoff $X$ is
+$$
+P=\frac1{1+r}\sum_s\hat\pi_sX_s,\qquad\hat\pi_s=(1+r)\,\pi_sm_s=(1+r)\,\alpha_s,
+$$
+where $m$ is the [[Stochastic Discount Factor]] and $\alpha_s$ the price of the [[Arrow Securities and State Prices|Arrow security]] of $s$. They are positive and add up to 1, because $\sum_s\pi_sm_s=E[m]=\frac1{1+r}$.
+
+$\hat\pi_s>\pi_s$ in the states where $m_s>E[m]$, the bad times. The measure is not what the market believes: it mixes probability with the value of a pound in each state.
+
+*Example* (course). A share is worth 50 and will be worth 60 or 40, with probability ½; $r=1\%$. $\hat\pi_u=\frac{50.5-40}{20}=0.525$. A payoff of 6 only in the low state is worth $\frac{0.475\cdot6}{1.01}=2.82$.
+
 ## See also
-[[Girsanov theorem]], [[Equivalent Probability Measures]], [[Martingale Representation Theorem]], [[Black-Scholes formula]], [[Complete and Incomplete Financial Markets]], [[Replicating Portfolio]], [[Conditional Expectation]], [[Brownian motion]]
+[[Girsanov theorem]], [[Equivalent Probability Measures]], [[Martingale Representation Theorem]], [[Black-Scholes formula]], [[Complete and Incomplete Financial Markets]], [[Replicating Portfolio]], [[Conditional Expectation]], [[Brownian motion]], [[Stochastic Discount Factor]], [[Arrow Securities and State Prices]]

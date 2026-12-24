@@ -51,6 +51,14 @@ Carhart adds momentum (winners minus losers of the last year). Fama and French (
 ### Is it APT?
 It is a [[Factor model]] with factors chosen for their empirical results, and [[Arbitrage Pricing Theory]] is one possible justification of the linear prices.
 
+### Five factors
+<!-- ADDED: canonical, not in source notes -->
+The model of 2015 adds
+$$
+r_i\,\mathrm{RMW}_t+c_i\,\mathrm{CMA}_t ,
+$$
+*robust minus weak* (high against low profitability) and *conservative minus aggressive* (low against high investment). In their data HML becomes redundant: its average return is explained by the other four. Momentum is still not explained ([[Momentum Effect]]).
+
 ## Examples
 **Simulated regression**: with a true $\alpha=0$, the method recovers the coefficients.
 
@@ -69,4 +77,4 @@ print(b.round(2), (b / se).round(1))
 The share behaves as a small growth company with somewhat more market risk than the average.
 
 ## See also
-[[Factor model]], [[CAPM]], [[Arbitrage Pricing Theory]], [[Multiple Linear Regression]], [[Efficient Market Hypothesis]]
+[[Factor model]], [[CAPM]], [[Arbitrage Pricing Theory]], [[Multiple Linear Regression]], [[Efficient Market Hypothesis]], [[Value Premium]], [[Momentum Effect]], [[Portfolio Sorting]]

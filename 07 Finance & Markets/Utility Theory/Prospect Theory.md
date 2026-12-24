@@ -71,4 +71,4 @@ The four problems of the course, with the 1992 parameters:
 They coincide with the choices reported in the slides.
 
 ## See also
-[[Expected utility]], [[Risk Aversion]], [[Utility function]], [[Efficient Market Hypothesis]], [[Decision Making Under Risk]]
+[[Expected utility]], [[Risk Aversion]], [[Utility function]], [[Efficient Market Hypothesis]], [[Decision Making Under Risk]], [[Investor Sentiment]]

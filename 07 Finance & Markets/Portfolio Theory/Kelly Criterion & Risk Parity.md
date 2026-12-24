@@ -68,4 +68,4 @@ print(w.round(3), (w * (V @ w) / sd).round(2), round(sd, 2))
 ```
 
 ## See also
-[[Constantly Rebalanced Portfolio]], [[Optimal risky portfolio]], [[Portfolio variance]], [[Relative Risk Aversion]], [[Sharpe ratio]], [[Diversification]]
+[[Constantly Rebalanced Portfolio]], [[Optimal risky portfolio]], [[Portfolio variance]], [[Relative Risk Aversion]], [[Sharpe ratio]], [[Diversification]], [[Optimal Portfolio Choice under Expected Utility]]

@@ -57,4 +57,4 @@ def l_diversity(df, quasi, sensitive):
 They give 2 and 1.
 
 ## See also
-[[Differential Privacy]], [[Sensitive Data Classification]], [[Data Protection Techniques]], [[Data Ethics and Privacy]], [[NP-Hardness]]
+[[Differential Privacy]], [[Sensitive Data Classification]], [[Data Protection Techniques]], [[Data Ethics and Privacy]], [[NP-Hardness]], [[Internet Anonymity]]

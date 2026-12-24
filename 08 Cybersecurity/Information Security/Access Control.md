@@ -63,4 +63,4 @@ REVOKE analyst FROM luis;                       -- changed area
 Ana can analyse and cannot see names. If tomorrow `members` gains a column of injuries, it is not exposed, because the view lists its columns one by one. With `SELECT *` it would depend on the database.
 
 ## See also
-[[Secrets Management]], [[System Hardening]], [[Sensitive Data Classification]], [[SQL View]], [[Data Governance]], [[Digital Signature Scheme]], [[Cloud Security]]
+[[Secrets Management]], [[System Hardening]], [[Sensitive Data Classification]], [[SQL View]], [[Data Governance]], [[Digital Signature Scheme]], [[Cloud Security]], [[AAA Protocols]], [[Information Security Properties]], [[OWASP Top 10]]

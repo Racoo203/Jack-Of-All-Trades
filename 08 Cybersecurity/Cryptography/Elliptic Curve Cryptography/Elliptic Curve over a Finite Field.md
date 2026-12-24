@@ -23,7 +23,7 @@ The curve is required to be **non-singular**, i.e. $4c_1^3 + 27c_0^2 \not\equiv 
 ### Verifying membership by direct substitution
 The only check needed is arithmetic: substitute $(x_1,y_1)$ into $y^2$ and $x^3+c_1x+c_0$ and compare mod $p$.
 
-**Worked example** (`A01722401_Actividad_Criptografía_Elíptica.pdf`): for $E: y^2=x^3+2x+3 \pmod{13}$ and $P=(3,6)$:
+**Worked example** (`[student-id]_Actividad_Criptografía_Elíptica.pdf`): for $E: y^2=x^3+2x+3 \pmod{13}$ and $P=(3,6)$:
 $$
 6^2 = 36 \equiv 10, \qquad 3^3+2\cdot3+3 = 36 \equiv 10 \pmod{13},
 $$

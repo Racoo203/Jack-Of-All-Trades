@@ -52,10 +52,22 @@ $\alpha_i=E[R_i]-\big[R_F+\beta_i(E[R_M]-R_F)\big]$ (Jensen). In the model it is
 ### Relaxing the assumptions
 Without a risk-free asset, with taxes, or without short sales: [[Zero-Beta CAPM]]. Without mean-variance: [[Arbitrage Pricing Theory]].
 
+### Historical tests
+<!-- ADDED: from BE352 Asset Pricing -->
+- **Fama and MacBeth (1973)**, NYSE 1926-1968, 20 portfolios by beta: positive premium for beta, and no effect of $\beta^2$ or of the residual risk. In favour ([[Fama-MacBeth Regression]]).
+- **Banz (1981)**: with the same beta, small companies earn more.
+- **Fama and French (1992)**: after separating size from beta, the relation of beta with returns is flat.
+
+The joint test that all alphas are 0 is the [[GRS Test]], and the patterns that remain are the [[Asset Pricing Anomalies]].
+
+### From the discount factor
+<!-- ADDED: from BE352 Asset Pricing -->
+The CAPM is the case in which the [[Stochastic Discount Factor]] is linear in the market return, $m=a-bR_M$. The more general version is the [[Consumption CAPM]].
+
 ## Examples
 **Two assets that form the market** (course). $A$ and $B$ with market weights ⅓ and ⅔, $E[R_M]=13\%$, $\sigma_M=9\%$ and $\beta_A=\frac{35}{27}$. As $\frac13\beta_A+\frac23\beta_B=1$, $\beta_B=\frac{23}{27}$. With $R_F=6.25\%$, $E[R_A]=6.25+\frac{35}{27}(6.75)=15\%$ and $E[R_B]=12\%$, and $\frac{15+24}3=13$.
 
 **Is it well valued?** $R_F=3$, $E[R_M]=11$, $\beta=2$: the CAPM gives 19 %. A share for which 16 % is expected has $\alpha=-3$: it is expensive.
 
 ## See also
-[[Beta (CAPM)]], [[Security market line]], [[Capital market line]], [[Optimal risky portfolio]], [[Zero-Beta CAPM]], [[Fama-French Three-Factor Model]], [[Arbitrage Pricing Theory]], [[Efficient Market Hypothesis]]
+[[Beta (CAPM)]], [[Security market line]], [[Capital market line]], [[Optimal risky portfolio]], [[Zero-Beta CAPM]], [[Fama-French Three-Factor Model]], [[Arbitrage Pricing Theory]], [[Efficient Market Hypothesis]], [[Consumption CAPM]], [[GRS Test]], [[Fama-MacBeth Regression]]
