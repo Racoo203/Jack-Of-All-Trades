@@ -6,43 +6,49 @@ course_code: "MA3001B"
 course_name: "Final Semester Data Science Modules"
 course_unit: "Course 1 - Operationalize machine learning models (MLOps), Module 2"
 level: BSc
-status: seeding
+status: drafted
 confidence: 0
-source: "Microsoft Learn module text"
+source: mixed
+source_ref: "Original text; topic outline from the Microsoft Learn MLOps path"
 tags: [mlops, azure-ml]
 ---
-## Preprocess data and configure featurization
-Before you can run an automated machine learning (AutoML) experiment, you need to prepare your data. When you want to train a machine learning model, you only need to provide the training data.
+## Definition
+**Featurization** in an AutoML run is the automatic preprocessing placed in front of each candidate algorithm. The unit that is trained and compared is therefore a *pipeline* (transformations followed by a model), not a bare model.
 
-After you collected the data, you need to create a **data asset** in Azure Machine Learning. In order for AutoML to understand how to read the data, you need to create a **MLTable** data asset that includes the schema of the data.
+## Properties
+### What is applied
+- **Scaling**, always, for numeric columns. The scaler is part of the search, so different candidates may use different ones. See [[Data Scaling and Standardization]].
+- **Optional steps**, on by default and configurable: imputing missing values, encoding categories, expanding dates into parts, and dropping columns that look like identifiers (almost every value distinct).
 
-You can create a MLTable data asset when your data is stored in a folder together with a MLTable file. After you created the data asset, you can specify it as input with the following code:
+See [[Missing Data Handling]], [[Categorical Encoding]] and [[Feature Engineering]] for the techniques themselves.
 
-```
-from azure.ai.ml.constants import AssetTypes
+### Data guardrails
+Alongside featurization the run checks the data for class imbalance, missing values and very high cardinality. Each check reports one of three outcomes: nothing found, found and handled, or found and left for you to handle. The last two deserve reading before trusting any score.
+
+### Why it must sit inside cross-validation
+A scaler or imputer has parameters, such as a mean. If they are estimated on all the data before splitting, each validation fold has already influenced its own preprocessing and the score is optimistic. Fitting the whole pipeline inside each [[Cross-Validation]] fold avoids this.
+
+### When to override it
+- A numeric code (postcode, product id) is a category. Automatic type detection may treat it as a quantity.
+- A missing value may carry information. "No last visit" is not the same as an average last visit, so add an indicator instead of only imputing.
+- Domain features, such as visits this month divided by visits last month, are not invented by the tool.
+
+## Examples
+Tabular jobs read their training data as an `MLTABLE` asset, a folder holding the files plus a small definition of how to parse them. Overriding the defaults for the gym data:
+
+```python
 from azure.ai.ml import Input
+from azure.ai.ml.automl import ColumnTransformer
 
-my_training_data_input = Input(type=AssetTypes.MLTABLE, path="azureml:input-data-automl:1")
+train = Input(type="mltable", path="azureml:gym-churn-train:3")
+
+job.set_featurization(
+    mode="custom",
+    column_name_and_types={"home_branch": "Categorical"},   # stored as an integer code
+    transformer_params={"imputer": [
+        ColumnTransformer(fields=["age"], parameters={"strategy": "median"})]},
+)
 ```
-
-Once you created the data asset, you can configure the AutoML experiment. Before AutoML trains a classification model, preprocessing transformations can be applied to your data.
-### Understand scaling and normalization
-
-AutoML applies scaling and normalization to numeric data automatically, helping prevent any large-scale features from dominating training. During an AutoML experiment, multiple scaling or normalization techniques are applied.
-### Configure optional featurization
-
-You can choose to have AutoML apply preprocessing transformations, such as:
-
-- Missing value imputation to eliminate nulls in the training dataset.
-- Categorical encoding to convert categorical features to numeric indicators.
-- Dropping high-cardinality features, such as record IDs.
-- Feature engineering (for example, deriving individual date parts from DateTime features)
-
-By default, AutoML performs featurization on your data. You can disable it if you don't want the data to be transformed.
-
-If you do want to make use of the integrated featurization function, you can customize it. For example, you can specify which imputation method should be used for a specific feature.
-
-After an AutoML experiment is completed, you can review which scaling and normalization methods were applied. You get notified if AutoML detected any issues with the data, like whether there are missing values or class imbalance.
 
 ## See also
-[[Automated Machine Learning (AutoML)]], [[Data Scaling and Standardization]], [[Data Ingestion for Machine Learning]]
+[[Automated Machine Learning (AutoML)]], [[Data Scaling and Standardization]], [[Data Ingestion for Machine Learning]], [[Feature Engineering]], [[Categorical Encoding]], [[Missing Data Handling]]

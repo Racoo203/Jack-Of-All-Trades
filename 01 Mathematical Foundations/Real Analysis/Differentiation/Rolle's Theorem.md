@@ -32,4 +32,4 @@ Between two zeros of a differentiable $f$ there is a zero of $f'$. Hence if $f'$
 $f(x)=x^3+x-1$ has exactly one real root. It has at least one by the intermediate value theorem, since $f(0)=-1<0<1=f(1)$. It has at most one because $f'(x)=3x^2+1>0$, so Rolle forbids a second zero.
 
 ## See also
-[[Mean Value Theorem]], [[Extreme Value Theorem]], [[Taylor's Theorem]], [[Optimality Conditions (Unconstrained)]]
+[[Mean Value Theorem]], [[Extreme Value Theorem]], [[Taylor's Theorem]], [[Optimality Conditions (Unconstrained)]], [[Polynomial Interpolation]]

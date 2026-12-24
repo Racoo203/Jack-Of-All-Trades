@@ -66,4 +66,4 @@ $$
 Three lives observed between ages $x$ and $x+1$: Life 1 in State 0 throughout ($t^{(0)}_1=1$); Life 2: State 1 → State 0 at $t=0.3$ → State 1 at $t=0.5$ → State 2 at $t=0.8$ ($t^{(0)}_2=0.2$, $t^{(1)}_2=0.6$, one $1\to0$, one $0\to1$, one $1\to2$); Life 3: State 0 → State 1 at $t=0.4$ → State 0 at $t=0.6$ → State 1 at $t=0.9$, still State 1 at $t=1$ ($t^{(0)}_3=0.7$, $t^{(1)}_3=0.3$, two $0\to1$, one $1\to0$). Totals: $T^{(0)}=1.9$, $T^{(1)}=0.9$, $D^{01}=3$, $D^{02}=0$, $D^{10}=2$, $D^{12}=1$. Estimates: $\hat\mu^{01}_x=3/1.9$, $\hat\mu^{02}_x=0$, $\hat\mu^{10}_x=2/0.9$, $\hat\mu^{12}_x=1/0.9$; ${}_1p^{00}_x=\exp(-(\hat\mu^{01}_x+\hat\mu^{02}_x)) = e^{-3/1.9}$; $\text{Var}(\hat\mu^{01}_x)=(\hat\mu^{01}_x)^2/D^{01}=3/1.9^2$, and a Wald-type CI follows as $\hat\mu^{01}_x \pm 1.96\sqrt{\text{Var}(\hat\mu^{01}_x)}$.
 
 ## See also
-[[Two-State Model]], [[Exposed to Risk]], [[Chapman-Kolmogorov Equation]], [[Kolmogorov Forward Equations]], [[Wald Test]]
+[[Two-State Model]], [[Exposed to Risk]], [[Chapman-Kolmogorov Equation]], [[Kolmogorov Forward Equations]], [[Wald Test]], [[Generator Matrix]]

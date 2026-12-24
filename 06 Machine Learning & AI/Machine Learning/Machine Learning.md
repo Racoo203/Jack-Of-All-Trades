@@ -21,7 +21,7 @@ Mitchell's operational form: a program **learns** from experience $E$ with respe
 
 ## Properties
 ### AI, ML and deep learning
-The three are nested: **artificial intelligence** is the study of agents that perceive an environment through sensors and act on it through actuators (see [[Agent-environment Interface]]). **Machine learning** is the part of AI where that behaviour is learned from data. **Deep learning** is the part of ML that uses [[Neural Networks]] with many layers. The course's milestones for AI are Deep Blue beating Kasparov (May 1997), Watson winning *Jeopardy!* (February 2011) and AlphaGo beating Lee Sedol (March 2016).
+The three are nested: **[[Artificial Intelligence|artificial intelligence]]** is the study of agents that perceive an environment through sensors and act on it through actuators (see [[Agent-environment Interface]]). **Machine learning** is the part of AI where that behaviour is learned from data. **Deep learning** is the part of ML that uses [[Neural Networks]] with many layers. The course's milestones for AI are Deep Blue beating Kasparov (May 1997), Watson winning *Jeopardy!* (February 2011) and AlphaGo beating Lee Sedol (March 2016).
 
 ### The three paradigms
 | Paradigm | Data | Goal | Typical models |

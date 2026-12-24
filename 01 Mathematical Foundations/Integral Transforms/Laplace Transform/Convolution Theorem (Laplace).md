@@ -43,4 +43,4 @@ using $\int_0^t\cos(6\tau-3t)d\tau=\frac{\sin3t-\sin(-3t)}{6}=\frac{\sin3t}{3}$.
 $$f(t)=\frac{1}{18}\sin3t-\frac{t}{6}\cos3t.$$
 
 ## See also
-[[Laplace Transform]], [[Transfer Function]], [[Initial and Final Value Theorems]]
+[[Laplace Transform]], [[Transfer Function]], [[Initial and Final Value Theorems]], [[Convolution]]

@@ -88,7 +88,7 @@ $$
 **Thinning applied.** $N(t)$ = number of fridge failures up to day $t$, $N(t)\sim$ Poisson process, rate $\lambda$; each failed fridge is thrown away (independently) with probability $p$, otherwise a service call is made. Then the number of service calls $M(t)$ is a thinned Poisson process with rate $\lambda(1-p)$, and the number of fridges thrown away $L(t)$ is a thinned Poisson process with rate $\lambda p$. So $M(3)\sim\text{Pois}(3\lambda(1-p))$, and by independence of increments $E(L(2)-L(1)\mid L(3)-L(2)=0) = E(L(2)-L(1)) = \lambda p$.
 
 ## See also
-- [[Renewal process]]
+- [[Renewal process]], [[Aggregate claims process]]
 - [[Counting Process]]
 - [[Markov Jump Process]]
 - [[Kolmogorov Forward Equations]]

@@ -56,4 +56,4 @@ The weights come from a theory of fuzzy simplicial sets: the graph is the 1-skel
 **Course notebook.** `umap.UMAP(n_neighbors=5, n_components=3, min_dist=0.12, metric='braycurtis', random_state=42)` on the TF-IDF microbiome matrix (68 samples). `n_neighbors` is small because $n$ is small.
 
 ## See also
-[[t-SNE]], [[Multidimensional Scaling]], [[Principal Component Analysis]], [[Mapper Filter Functions]], [[Mapper Hyperparameter Ranking]], [[Simplicial Complex]]
+[[t-SNE]], [[Multidimensional Scaling]], [[Principal Component Analysis]], [[Mapper Filter Functions]], [[Mapper Hyperparameter Ranking]], [[Simplicial Complex]], [[Graph (Topology)]], [[Metric Space]], [[Stochastic Gradient Descent]]

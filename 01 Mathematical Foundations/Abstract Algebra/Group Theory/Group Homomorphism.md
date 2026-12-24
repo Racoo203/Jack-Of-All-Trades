@@ -36,4 +36,4 @@ An immediate corollary of the previous property plus injectivity — see the ful
 - The map $k \mapsto kP$ from $(\mathbb{Z}, +)$ to the point group of an elliptic curve (restricted to $\{0,1,\dots,n-1\}$ for $n=|P|$) is a group isomorphism onto $\langle P\rangle$ — the structural reason [[ECDH]] mirrors [[Diffie-Hellman Key Exchange]] exactly.
 
 ## See also
-[[Group (Definition)]], [[Automorphism]], [[Order of an Element]], [[Direct Product of Groups]]
+[[Group (Definition)]], [[Automorphism]], [[Order of an Element]], [[Direct Product of Groups]], [[Kernel and Image]]

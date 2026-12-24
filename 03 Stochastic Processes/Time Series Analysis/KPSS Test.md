@@ -44,4 +44,4 @@ Over-differencing a stationary series introduces a non-invertible MA component; 
 On the monthly Mauna Loa CO2 series (526 months): the level gives ADF $p=0.999$ and KPSS $p=0.01$ (unit root, difference it); the first difference gives ADF $p<0.001$ and KPSS $p=0.10$ (stationary). A simulated series $y_t=0.05t+\varepsilon_t$ gives ADF $p=0.94$ and KPSS $p=0.01$ with the level versions, but ADF $p<0.001$ and KPSS $p=0.10$ with the trend versions: it is trend-stationary, and the fix is detrending rather than differencing.
 
 ## See also
-[[Dickey-Fuller Test]], [[Stationarity]], [[Weak Stationarity]], [[Random Walk]], [[Time Series - Trend and Seasonal Decomposition]], [[ARIMA Model]]
+[[Dickey-Fuller Test]], [[Stationarity]], [[Weak Stationarity]], [[Random Walk]], [[Time Series - Trend and Seasonal Decomposition]], [[ARIMA Model]], [[P-value]]

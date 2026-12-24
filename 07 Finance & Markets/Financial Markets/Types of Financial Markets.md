@@ -38,4 +38,4 @@ An interbank, over-the-counter (OTC) market. The rate for immediate delivery is 
 An **index** is a (usually weighted-average) measure derived from a set of underlying assets — most commonly stocks (e.g. FTSE 100, DJIA), but also bonds and commodities.
 
 ## See also
-[[Derivative contract]], [[Forward contract]], [[Future contract]], [[Call option]], [[Put option]], [[Swap contract]]
+[[Derivative contract]], [[Forward contract]], [[Future contract]], [[Call option]], [[Put option]], [[Swap contract]], [[Over-the-Counter (OTC)]], [[Electronic Markets]]

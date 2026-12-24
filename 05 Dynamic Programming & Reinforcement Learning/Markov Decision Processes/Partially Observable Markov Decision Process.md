@@ -41,4 +41,4 @@ A policy that maps only the current observation to an action can be arbitrarily 
 **Tiger problem.** A tiger is behind the left or the right door, $b=\langle0.5,0.5\rangle$. Opening the tiger door costs 100, the other door pays 10; "listen" costs 1 and reports the correct side with probability 0.85. After one "hear left", $b(\text{left})=0.85$. After two consistent readings, $b(\text{left})=0.85^2/(0.85^2+0.15^2)\approx0.970$ (the transition is the identity while listening, so only the update step changes the belief). Opening the right door at $b=0.5$ has expected reward $0.5(10)+0.5(-100)=-45$, so listening first is clearly better.
 
 ## See also
-[[Markov Decision Process]], [[Hidden Markov Model]], [[Forward Algorithm]], [[Bellman equation]], [[Value Iteration Equation]], [[Kalman Filter]], [[Exploration vs Exploitation]]
+[[Markov Decision Process]], [[Hidden Markov Model]], [[Forward Algorithm]], [[Bellman equation]], [[Value Iteration Equation]], [[Kalman Filter]], [[Exploration vs Exploitation]], [[Sufficient statistic]], [[Belief-State Search]]

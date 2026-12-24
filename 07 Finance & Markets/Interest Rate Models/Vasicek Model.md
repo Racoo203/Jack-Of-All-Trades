@@ -44,4 +44,4 @@ $$
 <!-- UNVERIFIED: transcribed from a heavily-annotated scanned slide; the derivation via $f(t,T)=-\partial_T\ln B(t,T)$ should be reconstructed and checked -->
 
 ## See also
-[[Ornstein-Uhlenbeck Process]], [[Interest rate models]], [[Cox-Ingersoll-Ross (CIR) Process]], [[Hull-White Model]]
+[[Ornstein-Uhlenbeck Process]], [[Interest rate models]], [[Cox-Ingersoll-Ross (CIR) Process]], [[Hull-White Model]], [[Brownian motion]], [[Normal distribution]]

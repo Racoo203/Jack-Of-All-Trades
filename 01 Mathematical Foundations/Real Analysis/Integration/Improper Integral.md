@@ -37,4 +37,4 @@ $\int_{-\infty}^\infty x\,dx$ diverges, although $\lim_{t\to\infty}\int_{-t}^tx\
 - $\int_0^1\ln x\,dx=\lim_{t\to0^+}[x\ln x-x]_t^1=-1$.
 
 ## See also
-[[Laplace Transform]], [[Gamma Function]], [[Double Integrals in Polar Coordinates]], [[Fubini's Theorem]], [[Probability Density Function (PDF)]]
+[[Laplace Transform]], [[Gamma Function]], [[Double Integrals in Polar Coordinates]], [[Fubini's Theorem]], [[Probability Density Function (PDF)]], [[Numerical Integration]]

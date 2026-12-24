@@ -21,4 +21,4 @@ Volatility is the single unobservable parameter in the whole pricing framework: 
 Two broad approaches: (i) **historical volatility**, estimated from a time series of past returns; (ii) **[[Implied Volatility]]**, inferred from quoted option prices by inverting the Black-Scholes formula. Historical volatility need not predict future volatility well, which is one motivation for [[Implied Volatility]] and, further, for [[Stochastic volatility]] models.
 
 ## See also
-[[Implied Volatility]], [[Stochastic volatility]], [[Black-Scholes formula]], [[Greeks]], [[Binomial option pricing model]]
+[[Implied Volatility]], [[Stochastic volatility]], [[Black-Scholes formula]], [[Greeks]], [[Binomial option pricing model]], [[Realized Volatility]], [[GARCH Model]]

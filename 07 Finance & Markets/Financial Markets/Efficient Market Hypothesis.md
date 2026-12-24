@@ -24,4 +24,4 @@ The course motivates modelling share prices with [[Brownian motion]] precisely b
 If the EMH held exactly and prices were driven by ordinary Brownian motion, an investor could not use technical analysis (patterns in past prices) to earn abnormal returns, since the conditional distribution of $B_t$ given the entire history up to $s<t$ depends only on $B_s$.
 
 ## See also
-[[Brownian motion]], [[Martingale]], [[Bachelier's Model]], [[Geometric Brownian Motion]]
+[[Brownian motion]], [[Martingale]], [[Bachelier's Model]], [[Geometric Brownian Motion]], [[CAPM]], [[Fama-French Three-Factor Model]], [[Prospect Theory]], [[Stock Return Predictability]], [[Price Discovery]]

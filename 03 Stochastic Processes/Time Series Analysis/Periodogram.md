@@ -46,4 +46,4 @@ If a cycle does not fit a whole number of times in the sample, its power spills 
 Monthly CO2 with the STL trend removed: the Hann-windowed periodogram has prominent peaks at periods $11.95$ and $5.98$ months, the annual cycle and its first harmonic. The same 12-month period appears as spikes at lags 12, 24 and 36 in the [[Autocorrelation Function|ACF]]. A common mistake is confusing frequency with period: $f=1/12$ is one cycle every 12 months.
 
 ## See also
-[[Discrete Fourier Transform]], [[Fourier Series]], [[Autocorrelation Function]], [[Autocovariance function]], [[White Noise]], [[Time Series - Trend and Seasonal Decomposition]]
+[[Discrete Fourier Transform]], [[Fourier Series]], [[Autocorrelation Function]], [[Autocovariance function]], [[White Noise]], [[Time Series - Trend and Seasonal Decomposition]], [[Fourier Transform]]

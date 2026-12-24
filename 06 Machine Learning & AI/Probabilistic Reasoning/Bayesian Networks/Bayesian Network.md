@@ -67,4 +67,4 @@ A query by enumeration: $P(B\mid j,m)=\alpha\sum_{e}\sum_{a}P(B)P(e)P(a\mid B,e)
 **PBL 2 pattern** (health data): add a derived Overweight column, discretise the continuous columns, fix the graph as a parent dictionary, estimate every CPT by counting, then query the network with different evidence and compare posteriors.
 
 ## See also
-[[Joint distribution]], [[Conditional Independence]], [[D-separation]], [[Variable Elimination]], [[Approximate Inference in Bayesian Networks]], [[Naive Bayes Classifier]], [[Hidden Markov Model]], [[Decision Network]], [[Bayes' theorem]]
+[[Joint distribution]], [[Conditional Independence]], [[D-separation]], [[Variable Elimination]], [[Approximate Inference in Bayesian Networks]], [[Naive Bayes Classifier]], [[Hidden Markov Model]], [[Decision Network]], [[Bayes' theorem]], [[Graph (Topology)]], [[Conditional Probability]]

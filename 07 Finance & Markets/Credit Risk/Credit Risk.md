@@ -29,4 +29,4 @@ There is no single universal definition of "default," but recognised triggering 
 3. **Intensity-based models** — a continuous-time variant of reduced-form models, typically including jumps between discrete states (e.g. credit ratings) governed by transition intensities $\lambda$. See [[Reduced-Form Credit Risk Model]].
 
 ## See also
-[[Merton Model (Credit Risk)]], [[Reduced-Form Credit Risk Model]], [[Hazard Function]], [[Black-Scholes formula]]
+[[Merton Model (Credit Risk)]], [[Reduced-Form Credit Risk Model]], [[Hazard Function]], [[Black-Scholes formula]], [[Fintech Lending]], [[Moral Hazard]]

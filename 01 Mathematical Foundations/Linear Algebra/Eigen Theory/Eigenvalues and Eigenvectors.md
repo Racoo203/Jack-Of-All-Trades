@@ -54,4 +54,4 @@ $A=\begin{pmatrix}4&1\\2&3\end{pmatrix}$: $\operatorname{tr}A=7$, $\det A=10$, s
 Check: $A(1,-2)^T=(2,-4)^T=2(1,-2)^T$ ✓. Power iteration from any $x_0$ not parallel to $(1,-2)$ converges to $(1,1)/\sqrt2$ at rate $(2/5)^k$.
 
 ## See also
-[[Diagonalization]], [[Spectral Theorem]], [[Invertible Matrix Theorem]], [[Kernel and Image]], [[Principal Component Analysis]], [[Definiteness of Quadratic Forms]], [[Spectral Decomposition of a Transition Matrix]], [[State-Space Representation]]
+[[Diagonalization]], [[Spectral Theorem]], [[Invertible Matrix Theorem]], [[Kernel and Image]], [[Principal Component Analysis]], [[Definiteness of Quadratic Forms]], [[Spectral Decomposition of a Transition Matrix]], [[State-Space Representation]], [[Jacobi and Gauss-Seidel Methods]]

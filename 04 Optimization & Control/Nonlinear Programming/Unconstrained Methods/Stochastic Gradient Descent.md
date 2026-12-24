@@ -52,4 +52,4 @@ Least squares with one parameter: $\ell_i(\theta)=\tfrac12(\theta-x_i)^2$ on dat
 - **SGD**, sweeping in order 1, 2, 6: $\theta=0\to0.5\to1.25\to3.625$. That is one epoch, three noisy updates, and the iterate hovers around 3 rather than settling. A decaying $\eta_t$ makes it converge.
 
 ## See also
-[[Steepest Descent]], [[Nesterov Momentum]], [[Adam Optimizer]], [[Stochastic Approximation]], [[Backpropagation]], [[Line Search]]
+[[Steepest Descent]], [[Nesterov Momentum]], [[Adam Optimizer]], [[Stochastic Approximation]], [[Backpropagation]], [[Line Search]], [[Gradient]]

@@ -54,4 +54,4 @@ Stacked layers grow the receptive field: two $3\times3$ layers see a $5\times5$ 
 **By hand.** $f=\begin{pmatrix}1&2&0\\0&1&3\\2&1&0\end{pmatrix}$ with correlation kernel $w=\begin{pmatrix}1&0\\0&-1\end{pmatrix}$, $S=1$, $P=0$ gives a $2\times2$ map: $(1-1,\ 2-3,\ 0-1,\ 1-0)=\begin{pmatrix}0&-1\\-1&1\end{pmatrix}$.
 
 ## See also
-[[Convolutional Neural Networks]], [[Convolution]], [[Backpropagation]], [[Activation functions]], [[Batch Normalization]]
+[[Convolutional Neural Networks]], [[Convolution]], [[Backpropagation]], [[Activation functions]], [[Batch Normalization]], [[Dot Product]]

@@ -12,58 +12,75 @@ domain: Computer Science & Data Engineering
 
 Course code `MA3001B` (final-semester MLOps module). Notes live by concept under `09 Computer Science & Data Engineering/MLOps/`.
 
-**Microsoft Certified: Machine Learning Operations Engineer Associate.** Demonstrate skills setting up infrastructure for machine learning operations (MLOps) and generative AI operations (GenAIOps) solutions on Azure, together referred to as AI operations (AIOps).
+The module follows two Microsoft Learn paths that prepare for the *Machine Learning Operations Engineer Associate* certification: one on classical machine learning operations (MLOps), one on generative AI operations (GenAIOps). The notes here are written in my own structure with their own examples (a gym predicting cancellations). For the original lessons, go to Microsoft Learn.
 
-As a candidate for this Microsoft Certification, you should have subject matter expertise in setting up infrastructure for machine learning operations (MLOps) and generative AI operations (GenAIOps) solutions on Azure, together referred to as AI operations (AIOps). You need experience training, optimizing, deploying, and maintaining traditional machine learning models by using Azure Machine Learning, in addition to experience deploying, evaluating, monitoring, and optimizing generative AI applications and agents by using Microsoft Foundry.
+## Concept narrative
 
-You should have a data science background with experience in Python programming and an entry-level understanding of DevOps practices, including using tools like GitHub Actions and working with command-line interfaces (CLIs).
+A model in a notebook helps one person once. MLOps is the set of habits that make it useful repeatedly: decide what to predict and why, get data to the model reliably, record every experiment, turn the winner into a script that anyone can rerun, deploy it in the mode its users need, and notice when it stops working. Each habit removes one reason a result could not be reproduced or trusted.
 
-Additionally, you need knowledge and experience in MLOps by using:
-- Machine Learning.
-- Foundry.
-- GitHub Actions.
-- Infrastructure as code (IaC) practices with Bicep and Azure CLI.
+GenAIOps keeps the same loop and changes the objects in it. Prompts and agent definitions are versioned alongside code, and evaluation needs rubrics or model-based graders because there is seldom a single right answer.
 
-Your responsibilities for this role include:
-- Designing and implementing MLOps infrastructure.
-- Implementing machine learning model lifecycle and operations.
-- Designing and implementing GenAIOps infrastructure.
-- Implementing generative AI quality assurance and observability.
-- Optimizing generative AI systems and model performance.
+## Concept map
 
-You work with data scientists, DevOps teams, and stakeholders to deliver scalable AI solutions with comprehensive automation and monitoring.
-# Course 1.  Operationalize machine learning models (MLOps)
-Follow an end-to-end MLOps workflow across two stages. First, design a training solution, experiment with models, track training with MLflow, and tune hyperparameters. Then, build pipelines, plan an MLOps solution, automate model training with GitHub Actions, and deploy and monitor a model.
-## Module 1. Get started with machine learning in Azure
-Choose this module if you want to design a machine learning training solution and select Azure Machine Learning services and compute.
-- Notes: [[Machine Learning Problem Definition]], [[Data Ingestion for Machine Learning]], [[Azure Machine Learning Workspace and Compute]], [[Real-time vs Batch Deployment]]
-## Module 2. Experiment with Azure Machine Learning
-Choose this module if you want to compare models by using automated machine learning, MLflow, and the Responsible AI dashboard.
-- Notes: [[AutoML Featurization]], [[Automated Machine Learning (AutoML)]], [[MLflow Tracking]], [[Responsible AI Dashboard]]
-## Module 3. Run training scripts and track models with MLflow in Azure Machine Learning
-Choose this module if you want to convert notebooks to training scripts, run command jobs, and track models with MLflow.
-- Notes: [[Notebook to Script Conversion]], [[Azure ML Command Jobs]], [[MLflow Tracking]], [[Querying MLflow Runs]]
-## Module 4. Perform hyperparameter tuning with Azure Machine Learning
-Choose this module if you want to optimize model training by tuning hyperparameters with sweep jobs in Azure Machine Learning.
-## Module 5. Run pipelines in Azure Machine Learning
-Choose this module if you want to automate multistep machine learning workflows with reusable components and Azure Machine Learning pipelines.
-## Module 6. Automate model training with GitHub Actions
-Choose this module if you want to automate and validate model training with GitHub Actions and Azure Machine Learning pipelines.
-## Module 7. Deploy and monitor a model in Azure Machine Learning
-Choose this module if you want to register, deploy, monitor, and roll back models by using GitHub Actions and protected environments.
-# Course 2. Operationalize generative AI applications (GenAIOps)
-Learn how to operationalize generative AI applications using the complete GenAIOps lifecycle. This learning path covers planning and preparing GenAIOps solutions, managing prompts for agents with version control, evaluating and optimizing agents through structured experiments, fine-tuning models for agents with Managed Training in Microsoft Foundry, automating evaluations with Microsoft Foundry and GitHub Actions, monitoring application performance and costs, and implementing distributed tracing to debug complex AI workflows.
-## Module 1. Plan and prepare a GenAIOps solution
-Learn how to plan and prepare a generative AI solution by defining agent specifications, designing and optimizing an agent, and applying the generative AI Operations (GenAIOps) lifecycle.
-## Module 2. Manage prompts for agents in Microsoft Foundry with GitHub
-Learn how to manage AI prompts as versioned assets using GitHub. Apply software engineering best practices to create, test, and promote prompt versions used in Microsoft Foundry as part of a GenAIOps workflow.
-## Module 3. Evaluate and optimize AI agents through structured experiments
-Learn how to optimize AI agents through structured evaluation that transforms guesswork into evidence-based engineering decisions. You'll explore how to design evaluation experiments with clear metrics for quality, cost, and performance; organize experiments using Git-based workflows; create evaluation rubrics for consistent scoring; and compare results to make informed optimization decisions.
-## Module 4. Fine-tune models for AI agents with managed training in Microsoft Foundry
-Explore training approaches in Microsoft Foundry and focus on Managed Training to fine-tune models for AI agents. Select fine-tuning methods, prepare training data, configure hyperparameters, and evaluate results against a baseline.
-## Module 5. Automate AI evaluations with Microsoft Foundry and GitHub Actions
-Learn how to implement automated evaluations for AI agent responses using Microsoft Foundry evaluators, create evaluation datasets from production data and synthetic generation, run batch evaluations with Python scripts, and integrate evaluation workflows into GitHub Actions for continuous quality assurance.
-## Module 6. Monitor your generative AI application
-Learn how to monitor the performance of your generative AI application using Microsoft Foundry. This module teaches you to track key metrics like latency and token usage to make informed, cost-effective deployment decisions.
-## Module 7. Analyze and debug your generative AI app with tracing
-Learn how to implement tracing in your generative AI applications using Microsoft Foundry and OpenTelemetry. This module teaches you to capture detailed execution flows, debug complex workflows, and understand application behavior for better reliability and optimization.
+### Course 1. MLOps
+**Module 1, before training** ([[1.1 Get started with machine learning in Azure]])
+- [[Machine Learning Problem Definition]]: unit, target, decision, success criterion; act when $p>c_{FP}/(c_{FP}+c_{FN})$
+- [[Data Ingestion for Machine Learning]]: ETL or ELT; idempotent, point-in-time correct pipelines
+- [[Azure Machine Learning Workspace and Compute]]: the record versus the hardware; Amdahl's law
+- [[Real-time vs Batch Deployment]]: decided by when the prediction is consumed
+
+**Module 2, experimenting** ([[1.2 Experiment with Azure Machine Learning]])
+- [[AutoML Featurization]]: preprocessing is part of the searched pipeline
+- [[Automated Machine Learning (AutoML)]]: the CASH problem; the winner's score is biased upwards
+- [[MLflow Tracking]]: experiments, runs, parameters, metrics, artifacts
+- [[Responsible AI Dashboard]]: error analysis, explanations, counterfactuals, causal analysis
+
+**Module 3, from notebook to job** ([[1.3 Run training scripts and track models with MLflow in Azure Machine Learning]])
+- [[Notebook to Script Conversion]]: explicit inputs, testable functions
+- [[Azure ML Command Jobs]]: code + command + environment + compute
+- [[Querying MLflow Runs]]: `search_runs` and its filter language
+
+**Modules 4 to 7, automating and deploying**
+- [[Optuna]]: sweeps where each trial is chosen from the previous ones; TPE maximises $\ell(x)/g(x)$; pruning
+- [[Machine Learning Pipelines]]: steps as a DAG; caching; critical path
+- [[CI-CD for Machine Learning]]: tests of code, data and model; retraining from GitHub Actions
+- [[Model Registry]]: fixed versions, movable aliases; rollback is moving a pointer
+- [[Model Deployment Strategies]]: shadow, canary, A/B; how long a canary must last
+- [[Data Drift and Model Monitoring]]: $P(X)$ or $P(Y\mid X)$ changed; PSI and its noise $\approx(B-1)/n$
+
+### Course 2. GenAIOps
+- [[GenAIOps]]: what changes with respect to MLOps; versioning prompts; agents
+- [[LLM Evaluation]]: code, people or a model as graders; Cohen's kappa; how many cases
+- [[LLM Fine-Tuning]]: when it is worth it; LoRA, $W'=W+\frac{\alpha}{r}BA$
+- [[LLM Observability]]: traces, latency in two parts, token cost that grows with the square of the steps
+
+### Class topics and project tools
+The class contents were Python projects, pipelines, containers, dashboards and deployment.
+- [[Python Project Structure]]: `pyproject.toml`, lock file, `src/`
+- [[Git and GitHub Workflow]]: the history as a graph; branches and pull requests
+- [[Kedro]]: nodes, pipeline and data catalog
+- [[Docker Containers]]: image versus container; layers and cache
+- [[Model Dashboards]]: design from the decision; Streamlit
+- [[Model Serving API]]: FastAPI; validation; tail latency
+
+## Key dependency chains
+
+```
+Problem definition -> Data ingestion -> Featurization -> AutoML (baseline)
+                                                     \-> Notebook + MLflow
+                                                              |
+                              Script conversion <- chosen approach
+                                     |
+                               Command job + MLflow -> Query runs -> Responsible AI checks
+                                                                          |
+                                                              Real-time or batch deployment
+
+Python project + Git -> Pipeline (Kedro) -> Registry -> API in a container -> Canary -> Monitoring
+        ^                                                                                |
+        +------------------------- CI/CD, retraining <-----------------------------------+
+```
+
+## Open questions
+- [x] Modules 4 to 7 of Course 1 and all of Course 2: notes added 2026-12-23, from general knowledge, because the class left no slides.
+- [ ] The Dockerfile and the GitHub Actions workflow were checked for syntax only, not run.
+- [ ] Azure SDK snippets follow SDK v2 and were not run against a live workspace.

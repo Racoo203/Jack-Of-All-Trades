@@ -33,7 +33,7 @@ $\det(AB)=\det A\det B$. Geometrically: scale by $\lvert\det B\rvert$, then by $
 $\det A^T=\det A$ (so everything said about columns holds for rows); $\det(cA)=c^n\det A$ for $A\in M_{n\times n}$; $\det A=\prod_i\lambda_i$ (product of the [[Eigenvalues and Eigenvectors|eigenvalues]] with multiplicity); for orthogonal $Q$, $\det Q=\pm1$.
 
 ### Invertibility test
-$\det A\neq0\iff$ the columns are [[Linear Independence|independent]] $\iff A$ is invertible (the spanned box is not flattened). See [[Invertible Matrix Theorem]]. Cramer's rule and the adjugate formula $A^{-1}=\frac{1}{\det A}\operatorname{adj}A$ follow from cofactor expansion.
+$\det A\neq0\iff$ the columns are [[Linear Independence|independent]] $\iff A$ is invertible (the spanned box is not flattened). See [[Invertible Matrix Theorem]]. [[Cramer's Rule]] and the adjugate formula $A^{-1}=\frac{1}{\det A}\operatorname{adj}A$ follow from cofactor expansion.
 
 ### Why not to use cofactors for large $n$
 Cofactor expansion costs $O(n!)$; row reduction (LU) costs $O(n^3)$.
@@ -44,4 +44,4 @@ $$\text{area}=\tfrac12\left\lvert\det\begin{pmatrix}3&1\\1&4\end{pmatrix}\right\
 Its image under $T(x,y)=(2x+y,\ x-y)$ has area $\tfrac{11}{2}\cdot\lvert\det\begin{pmatrix}2&1\\1&-1\end{pmatrix}\rvert=\tfrac{11}{2}\cdot3=\tfrac{33}{2}$, and $T$ reverses orientation ($\det=-3<0$).
 
 ## See also
-[[Linear Transformation]], [[Invertible Matrix Theorem]], [[Eigenvalues and Eigenvectors]], [[Generalized Variance]], [[Matrix Algebra Foundations for Multivariate Analysis]]
+[[Linear Transformation]], [[Invertible Matrix Theorem]], [[Eigenvalues and Eigenvectors]], [[Generalized Variance]], [[Matrix Algebra Foundations for Multivariate Analysis]], [[Matrix Operations]], [[Gaussian Elimination]]

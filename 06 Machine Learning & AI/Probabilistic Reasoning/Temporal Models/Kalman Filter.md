@@ -63,4 +63,4 @@ One-dimensional random walk with $\mu_0=0$, $\sigma_0^2=1$, $q=r=1$.
 The variance falls toward its steady state ($\sigma^2\approx0.618$ here), so each new observation counts a fixed fraction.
 
 ## See also
-[[Forward Algorithm]], [[Hidden Markov Model]], [[Normal distribution]], [[The Multivariate Normal Distribution]], [[Linear-quadratic regulator (LQR)]], [[Partially Observable Markov Decision Process]]
+[[Forward Algorithm]], [[Hidden Markov Model]], [[Normal distribution]], [[The Multivariate Normal Distribution]], [[Linear-quadratic regulator (LQR)]], [[Partially Observable Markov Decision Process]], [[State-Space Representation]], [[Random Walk]]

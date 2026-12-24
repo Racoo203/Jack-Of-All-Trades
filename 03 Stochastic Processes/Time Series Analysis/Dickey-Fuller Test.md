@@ -34,4 +34,4 @@ The statistic is the usual $t$-ratio $\hat\delta/\operatorname{se}(\hat\delta)$,
 Because ADF's null is the unit root, failing to reject is weak evidence of non-stationarity, especially in short samples. The course therefore reads ADF together with the [[KPSS Test]], whose null is stationarity; the four-case decision table is in that note. Monthly CO2: the level gives ADF $p=0.999$, the first difference gives $p<0.001$.
 
 ## See also
-[[Stationarity]], [[Weak Stationarity]], [[Autoregressive Process]], [[Time Series]], [[KPSS Test]], [[ARIMA Model]], [[Random Walk]]
+[[Stationarity]], [[Weak Stationarity]], [[Autoregressive Process]], [[Time Series]], [[KPSS Test]], [[ARIMA Model]], [[Random Walk]], [[Classical Hypothesis Testing]]

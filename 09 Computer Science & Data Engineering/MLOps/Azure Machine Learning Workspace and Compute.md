@@ -6,84 +6,57 @@ course_code: "MA3001B"
 course_name: "Final Semester Data Science Modules"
 course_unit: "Course 1 - Operationalize machine learning models (MLOps), Module 1"
 level: BSc
-status: seeding
+status: drafted
 confidence: 0
-source: "Microsoft Learn module text"
+source: mixed
+source_ref: "Original text; topic outline from the Microsoft Learn MLOps path"
 tags: [mlops, azure-ml]
 ---
-## Train the model
-There are many services available to train machine learning models. Which service you use depends on factors like:
+## Definition
+An **Azure Machine Learning workspace** is the top-level resource that groups everything a project produces: data references, environments, jobs, metrics, registered models and endpoints. **Compute** is the separate, billable hardware that jobs run on. The workspace is the record; compute is what does the work and can be deleted without losing the record.
 
-- What type of model you need to train,
-- Whether you need full control over model training,
-- How much time you want to invest in model training,
-- Which services are already within your organization,
-- Which programming language you’re comfortable with.
+## Properties
+### What sits behind a workspace
+Creating one also attaches a storage account (files and artifacts), a key vault (secrets), monitoring and, once an environment is first built, a container registry (images). The same workspace can be driven from three interfaces: the browser studio, the Python SDK and the command line. Work done in one is visible in the others.
 
-Within Azure, there are several services available for training machine learning models. Some commonly used services are:
+### Kinds of compute
+| Compute | Lifetime | Use |
+|---|---|---|
+| Compute instance | runs until stopped | one person's notebooks |
+| Compute cluster | grows and shrinks between a minimum and maximum node count | training jobs, batch scoring |
+| Serverless compute | created per job | jobs without managing a cluster |
+| Kubernetes or managed endpoint | always on | real-time serving |
 
-| Icon                                                                                                                                                                        | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ![Icon of Azure Machine Learning.](https://learn.microsoft.com/en-us/training/wwl-data-ai/design-machine-learning-model-training-solution/media/03-01-machine-learning.png) | **Azure Machine Learning** gives you many different options to train and manage your machine learning models. You can choose to work with the Studio for a UI-based experience, or manage your machine learning workloads with the Python SDK, or CLI for a code-first experience. Learn more about [Azure Machine Learning](https://learn.microsoft.com/en-us/azure/machine-learning/overview-what-is-azure-machine-learning).                                                                                                                                        |
-| ![Icon of Azure Databricks.](https://learn.microsoft.com/en-us/training/wwl-data-ai/design-machine-learning-model-training-solution/media/03-01-databricks.png)             | **Azure Databricks** is a data analytics platform that you can use for data engineering and data science. Azure Databricks uses distributed Spark compute to efficiently process your data. You can choose to train and manage models with Azure Databricks or by integrating Azure Databricks with other services such as Azure Machine Learning. Learn more about [Azure Databricks](https://learn.microsoft.com/en-us/azure/databricks/what-is-databricks).                                                                                                         |
-| ![Icon of Microsoft Fabric.](https://learn.microsoft.com/en-us/training/wwl-data-ai/design-machine-learning-model-training-solution/media/fabric.png)                       | **Microsoft Fabric** is an integrated analytics platform designed to streamline data workflows between data analysts, data engineers, and data scientists. With Microsoft Fabric, you can prepare data, train a model, use the trained model to generate predictions, and visualize the data in Power BI reports. Learn more about [Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/get-started/microsoft-fabric-overview), and specifically about [the data science features in Microsoft Fabric](https://learn.microsoft.com/en-us/fabric/data-science/). |
-| ![Icon of Foundry Tools.](https://learn.microsoft.com/en-us/training/wwl-data-ai/design-machine-learning-model-training-solution/media/03-01-cognitive-services.png)        | **Foundry Tools** is a collection of prebuilt machine learning models you can use for common machine learning tasks such as object detection in images. The models are offered as an application programming interface (API), so you can easily integrate a model with your application. Some models can be customized with your own training data, saving time and resources to train a new model from scratch. Learn more about [Foundry Tools](https://learn.microsoft.com/en-us/azure/cognitive-services/what-are-cognitive-services).                             |
-### Features and capabilities of Azure Machine Learning
+A cluster whose minimum is 0 costs nothing while idle, at the price of a start-up delay for the first job. An instance someone forgot to stop is the classic surprise on the bill.
 
-Let's focus on **Azure Machine Learning**. Microsoft Azure Machine Learning is a cloud service for training, deploying, and managing machine learning models. It's designed to be used by data scientists, software engineers, devops professionals, and others to manage the end-to-end lifecycle of machine learning projects.
+### Choosing hardware
+- **CPU or GPU**: GPUs pay off when the work is large dense matrix products, as in [[Neural Networks]]. Tree ensembles on moderate tables are normally fine on CPU.
+- **Memory**: if the data has to fit in RAM, memory is the binding constraint, so choose a memory-optimised size rather than more cores.
+- **One big node or many**: parallelism helps only the part $p$ of the job that can be split. By Amdahl's law the speed-up on $n$ nodes is $\dfrac{1}{(1-p)+p/n}$, which never exceeds $1/(1-p)$.
 
-Azure Machine Learning supports tasks including:
-- Exploring data and preparing it for modeling.
-- Training and evaluating machine learning models.
-- Registering and managing trained models.
-- Deploying trained models for use by applications and services.
-- Reviewing and applying responsible AI principles and practices.
+Measure utilisation before resizing: a GPU at 15% is usually waiting for data, and a bigger one will not help.
 
-Azure Machine Learning provides the following features and capabilities to support machine learning workloads:
-- Centralized storage and management of datasets for model training and evaluation.
-- On-demand compute resources on which you can run machine learning jobs, such as training a model.
-- Automated machine learning (AutoML), which makes it easy to run multiple training jobs with different algorithms and parameters to find the best model for your data.
-- Visual tools to define orchestrated _pipelines_ for processes such as model training or inferencing.
-- Integration with common machine learning frameworks such as MLflow, which make it easier to manage model training, evaluation, and deployment at scale.
-- Built-in support for visualizing and evaluating metrics for responsible AI, including model explainability, fairness assessment, and others.
+### Alternatives to Azure Machine Learning
+- **Azure Databricks**: when the data already lives in Spark or is too large for one machine.
+- **Microsoft Fabric**: when analytics, modelling and Power BI reporting should share one platform.
+- **Prebuilt AI services**: when the task is generic, such as reading text in an image, and no custom model is needed.
 
-Next, let's see how we can get started with Azure Machine Learning in a user interface.
+## Examples
+A training job is 90% parallelisable and takes 10 hours on one node. On 4 nodes the speed-up is $1/(0.1+0.9/4)=3.08$, so it takes about 3.25 hours but bills $4\times3.25=13$ node-hours instead of 10. Scaling out bought time, not money.
 
-## Use Azure Machine Learning studio
-You can use **Azure Machine Learning studio**, a browser-based portal for managing your machine learning resources and jobs, to access many types of machine learning capabilities.
+A cluster that switches itself off when idle:
 
-In Azure Machine Learning studio, you can (among other things):
+```python
+from azure.ai.ml.entities import AmlCompute
 
-- Import and explore data.
-- Create and use compute resources.
-- Run code in notebooks.
-- Use visual tools to create jobs and pipelines.
-- Use automated machine learning to train models.
-- View details of trained models, including evaluation metrics, responsible AI information, and training parameters.
-- Deploy trained models for on-request and batch inferencing.
-- Import and manage models from a comprehensive model catalog.
-![[Pasted image 20261127000704.png]]
-
-### Provisioning Azure Machine Learning resources
-
-The primary resource required for Azure Machine Learning is an _Azure Machine Learning workspace_, which you can provision in an Azure subscription. Other supporting resources, including storage accounts, container registries, virtual machines, and others are created automatically as needed. You can create an Azure Machine Learning workspace in the _Azure portal_.
-##### Decide between compute options
-When you use Azure Machine Learning to train a model, you need to select **compute**. Compute refers to the computational resources required to perform the training process. Every time you train a model, you should monitor how long it takes to train the model and how much compute is used to execute your code. By monitoring the compute utilization, you know whether to scale your compute up or down.
-
-When you choose to work with Azure instead of training a model on a local device, you have access to scalable and cost-effective compute.
-
-| Compute options                                                                   | Considerations                                                                                                                                                                                                                                                                                          |
-| --------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Central Processing Unit** (**CPU**) or a **Graphics Processing Unit** (**GPU**) | For smaller tabular datasets, a CPU is sufficient and cost-effective. For unstructured data like images or text, GPUs are more powerful and efficient. GPUs can also be used for larger tabular datasets, if CPU compute is proving to be insufficient.                                                 |
-| **General purpose** or **memory optimized**                                       | Use general purpose to have a balanced CPU-to-memory ratio, which is ideal for testing and development with smaller datasets. Use memory optimized to have a high memory-to-CPU ratio. Great for in-memory analytics, which is ideal when you have larger datasets or when you're working in notebooks. |
-Which compute options best fit your needs is often a case of trial and error. When running code, you should monitor the compute utilization to understand how much compute resources you're using. If training your model takes too long, even with the largest compute size, you can use GPUs instead of CPUs. Alternatively, you can choose to distribute model training by using Spark compute which require you to rewrite your training scripts.
-### Azure Automated Machine Learning
-
-When you use Azure Machine Learning's Automated machine learning capabilities, you are automatically assigned compute. **Azure Automated machine learning** automates the time-consuming, iterative tasks of machine learning model development.
-
-In Azure Machine Learning studio, you can use Automated machine learning to design and run your training experiments with the same steps described in this module, without needing to write code. Azure Automated machine learning provides a step-by-step wizard that helps you run machine learning training jobs. The automated training can be used for many machine learning tasks, including regression, time-series forecasting, classification, computer vision, and natural language processing tasks. Within AutoML, you have access to your own datasets. Your trained machine learning models can be deployed as services.
-
-Next, let's look at model deployment options.
+ml_client.compute.begin_create_or_update(AmlCompute(
+    name="cpu-small",
+    size="Standard_DS3_v2",
+    min_instances=0,
+    max_instances=4,
+    idle_time_before_scale_down=180,   # seconds
+))
+```
 
 ## See also
-[[Automated Machine Learning (AutoML)]], [[Azure ML Command Jobs]], [[Real-time vs Batch Deployment]]
+[[Azure ML Command Jobs]], [[Automated Machine Learning (AutoML)]], [[Real-time vs Batch Deployment]], [[Machine Learning Problem Definition]], [[Azure Resource Hierarchy]], [[Azure ML Web Service Deployment]], [[Cloud Cost Management]]

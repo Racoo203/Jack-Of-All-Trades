@@ -54,4 +54,4 @@ def bag_of_words(text, vocab):
 ```
 
 ## See also
-[[Naive Bayes Classifier]], [[Feature Engineering]], [[Multinomial distribution]], [[Categorical Encoding]]
+[[Naive Bayes Classifier]], [[Feature Engineering]], [[Multinomial distribution]], [[Categorical Encoding]], [[Textual Sentiment Analysis]]

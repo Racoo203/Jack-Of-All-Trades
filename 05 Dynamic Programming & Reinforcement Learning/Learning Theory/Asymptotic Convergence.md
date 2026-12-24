@@ -31,4 +31,4 @@ Under linear approximation $v(s,w)=x(s)^\top w$: MC (via the update $w_{t+1}-w_t
 Nonlinear (neural-network) MC always converges, but only to a *local* optimum. Semi-gradient off-policy TD(0) under linear approximation can **diverge** — the Deadly Triad of bootstrapping + function approximation + off-policy learning (see [[Nonlinear Functional Approximation]] and [[Deep Reinforcement Learning]] for the explicit divergence example).
 
 ## See also
-[[Rate of Convergence]], [[Stationary & Non-stationary Environments]], [[Deep Reinforcement Learning]], [[Nonlinear Functional Approximation]], [[Stochastic Approximation]], [[Martingale]]
+[[Rate of Convergence]], [[Stationary & Non-stationary Environments]], [[Deep Reinforcement Learning]], [[Nonlinear Functional Approximation]], [[Stochastic Approximation]], [[Martingale]], [[Law of Large Numbers]]

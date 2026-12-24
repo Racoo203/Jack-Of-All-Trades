@@ -63,4 +63,4 @@ model.compile(optimizer=keras.optimizers.Adam(learning_rate=1e-3),
 ```
 
 ## See also
-[[Stochastic Gradient Descent]], [[Nesterov Momentum]], [[Steepest Descent]], [[Backpropagation]], [[Regularization]]
+[[Stochastic Gradient Descent]], [[Nesterov Momentum]], [[Steepest Descent]], [[Backpropagation]], [[Regularization]], [[Adaptive Federated Optimization]]

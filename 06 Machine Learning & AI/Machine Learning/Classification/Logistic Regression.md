@@ -76,4 +76,4 @@ The update has the same form as for linear regression ([[Multiple Linear Regress
 With $\beta_0=-4$ and $\beta_1=1$, a point with $x=5$ has $z=1$ and $p=\sigma(1)=0.731$, so it is classified positive. Each extra unit of $x$ multiplies the odds by $e\approx2.72$. The boundary is $x=4$, where $p=0.5$.
 
 ## See also
-[[Simple Linear Regression and Least Squares]], [[Maximum Likelihood Estimate]], [[Classification Metrics]], [[ROC Curve and AUC]], [[Regularization]], [[Linear Discriminant Analysis]], [[Activation functions]], [[Perceptron]], [[Cross-Entropy Loss]], [[Multiple Linear Regression]], [[Steepest Descent]], [[Supervised Learning]]
+[[Simple Linear Regression and Least Squares]], [[Maximum Likelihood Estimate]], [[Classification Metrics]], [[ROC Curve and AUC]], [[Regularization]], [[Linear Discriminant Analysis]], [[Activation functions]], [[Perceptron]], [[Cross-Entropy Loss]], [[Multiple Linear Regression]], [[Steepest Descent]], [[Supervised Learning]], [[Newton's Method (Optimization)]], [[Gradient]]

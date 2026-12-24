@@ -84,3 +84,6 @@ $$
 Pr\left(\sum_{t=1}^{n}X_t = b - a \right) = Pr\left(\sum_{t=m+1}^{n+m}X_t = b - a \right)
 $$
 and therefore time homogeneity is proven.
+
+## See also
+[[Brownian motion]]

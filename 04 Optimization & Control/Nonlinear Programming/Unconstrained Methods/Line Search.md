@@ -56,4 +56,4 @@ $f(x_0)=-0.367$, $\nabla f(x_0)=(0.440,-0.202)^T$, $\nabla f(x_0)^Tp_0=-1.083<0$
 So $x_1=x_0+0.5p_0=(-1.5,0.2)^T$.
 
 ## See also
-[[Steepest Descent]], [[Newton's Method (Optimization)]], [[Golden Section Search]], [[Fibonacci Search]], [[Quadratic Interpolation Search]], [[Powell's Method]]
+[[Steepest Descent]], [[Newton's Method (Optimization)]], [[Golden Section Search]], [[Fibonacci Search]], [[Quadratic Interpolation Search]], [[Powell's Method]], [[Gradient]]

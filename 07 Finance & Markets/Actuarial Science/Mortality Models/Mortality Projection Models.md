@@ -133,3 +133,4 @@ Even given a correctly specified model, forecasts carry several distinct sources
 - [[Poisson Model for Mortality]]
 - [[Multi-State Markov Model]]
 - [[Two-State Model]]
+- [[Random Walk]]

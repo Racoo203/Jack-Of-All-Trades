@@ -54,4 +54,4 @@ Toy frame with columns `a = [1, NaN, 2, NaN]`, `b = [NaN, 3, 3, 4]`:
 - `dropna()` keeps no row, since every row has a gap.
 
 ## See also
-[[Exploratory Data Analysis]], [[Outlier Detection]], [[Feature Engineering]], [[Train-Validation-Test Split]], [[Pandas DataFrames]]
+[[Exploratory Data Analysis]], [[Outlier Detection]], [[Feature Engineering]], [[Train-Validation-Test Split]], [[Pandas DataFrames]], [[Data Wrangling]], [[Data Quality]]

@@ -43,4 +43,4 @@ $$
 using the [[Central Limit Theorem (CLT)]]-justified Normal approximation to $S$.
 
 ## See also
-[[Collective Risk Model]], [[Adjustment coefficient]], [[Lundberg's inequality]], [[Central Limit Theorem (CLT)]]
+[[Collective Risk Model]], [[Adjustment coefficient]], [[Lundberg's inequality]], [[Central Limit Theorem (CLT)]], [[Poisson Process]], [[Independent Increments]], [[Probability of ruin]], [[Aggregate claims process]]

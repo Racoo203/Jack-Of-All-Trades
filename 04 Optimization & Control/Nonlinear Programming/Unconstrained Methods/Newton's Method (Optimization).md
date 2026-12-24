@@ -72,4 +72,4 @@ Iteration 1: $\nabla f(x_0)=(0.573,0.174)^T$ (matches the slide). Near the solut
 **Modified Newton, indefinite Hessian (slides).** Same $f$ at $x_0=(0.5,-0.3)$: $\nabla^2f(x_0)\approx\begin{pmatrix}-1.29&0.24\\0.24&-0.45\end{pmatrix}$ is negative definite (eigenvalues $\approx-1.36,-0.39$), so the pure Newton step would head for a maximum. Shifting by $\gamma\approx1.37$ gives a PD $M_0$ and a descent direction; the backtracking search then accepts $\alpha=1$.
 
 ## See also
-[[Steepest Descent]], [[Line Search]], [[Definiteness of Quadratic Forms]], [[Powell's Method]], [[Penalty and Merit Functions]], [[Davidon-Fletcher-Powell Method]]
+[[Steepest Descent]], [[Line Search]], [[Definiteness of Quadratic Forms]], [[Powell's Method]], [[Penalty and Merit Functions]], [[Davidon-Fletcher-Powell Method]], [[Gradient]]

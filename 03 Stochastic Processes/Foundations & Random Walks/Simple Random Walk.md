@@ -80,7 +80,7 @@ And finally, since both sides equate to this expression, the Markov property is 
 $$
 \mathbb{E}[S_n] = \mathbb{E}\left[S_0 + \sum_{t=1}^{n} X_t \right]
 $$
-By the [[linearity of expectation]],
+By the [[Expected Value|linearity of expectation]],
 $$
 \mathbb{E}[S_n] = S_0 + \sum_{t=1}^{n} \mathbb{E} \left[ X_t \right]
 $$

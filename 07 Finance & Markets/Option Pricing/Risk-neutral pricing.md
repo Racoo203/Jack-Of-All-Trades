@@ -29,4 +29,4 @@ Once discounted prices are $Q$-martingales, no-arbitrage pricing collapses to a 
 The **[[Martingale Representation Theorem]]** is the rigorous tool that guarantees a replicating strategy actually exists in the continuous-time complete market — it is what makes the risk-neutral pricing formula constructive rather than merely a consistency check.
 
 ## See also
-[[Girsanov theorem]], [[Equivalent Probability Measures]], [[Martingale Representation Theorem]], [[Black-Scholes formula]], [[Complete and Incomplete Financial Markets]], [[Replicating Portfolio]]
+[[Girsanov theorem]], [[Equivalent Probability Measures]], [[Martingale Representation Theorem]], [[Black-Scholes formula]], [[Complete and Incomplete Financial Markets]], [[Replicating Portfolio]], [[Conditional Expectation]], [[Brownian motion]]

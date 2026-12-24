@@ -37,4 +37,4 @@ Fix a best outcome $S_\top$ with $U=1$ and a worst $S_\bot$ with $U=0$. For any 
 $U(x)=\sqrt x$ for a lottery paying 1,000 or 0 with equal probability: $E[U]=15.8$, $CE=250$, risk premium $500-250=250$.
 
 ## See also
-[[Expected utility]], [[Non-satiation]], [[Risk Aversion]], [[Absolute Risk Aversion]], [[Relative Risk Aversion]], [[Decision Network]]
+[[Expected utility]], [[Non-satiation]], [[Risk Aversion]], [[Absolute Risk Aversion]], [[Relative Risk Aversion]], [[Decision Network]], [[Expected Value]], [[Convex Function]], [[Prospect Theory]]

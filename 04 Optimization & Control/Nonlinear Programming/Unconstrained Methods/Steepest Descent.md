@@ -49,4 +49,4 @@ Exact maximizer: $\nabla f=0\Rightarrow x^*=(\frac{23}{7},\frac{18}{7})\approx(3
 $x_1=(2,8)$, $\nabla f=(0,-96)$; $x_2=(2,-16)$, $\nabla f=(0,288)$; $x_3=(2,56)$, … The $x_1$-coordinate is exact after one step ($1-0.25\cdot4=0$), but the $x_2$-error is multiplied by $1-0.25\cdot16=-3$ each step. Here $\lambda_{\max}=16$, so ascent needs $\lambda<\frac{2}{16}=0.125$ — "$\lambda=0.25$ makes the gradient explode" (the exam's conclusion) is exactly this stability limit.
 
 ## See also
-[[Line Search]], [[Newton's Method (Optimization)]], [[Nesterov Momentum]], [[Powell's Method]], [[Optimality Conditions (Unconstrained)]]
+[[Line Search]], [[Newton's Method (Optimization)]], [[Nesterov Momentum]], [[Powell's Method]], [[Optimality Conditions (Unconstrained)]], [[Hill Climbing]]

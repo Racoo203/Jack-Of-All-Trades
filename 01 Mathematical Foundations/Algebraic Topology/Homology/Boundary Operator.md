@@ -37,4 +37,4 @@ Here $\ker(\partial_0) = \mathcal C_0(K)$ trivially split as computed elsewhere,
 For a triangle with its interior filled in, $K=\{a,b,c,ab,bc,ca,abc\}$, the matrix of $\partial_2$ (mapping the single $2$-simplex $abc$ to the three edges) is the column vector $(1,1,1)^T$, since $\partial_2(abc)=ab+bc+ca$.
 
 ## See also
-[[Chain Group]], [[Homology Group]], [[Betti Numbers]], [[Kernel and Image]]
+[[Chain Group]], [[Homology Group]], [[Betti Numbers]], [[Kernel and Image]], [[Group Homomorphism]]

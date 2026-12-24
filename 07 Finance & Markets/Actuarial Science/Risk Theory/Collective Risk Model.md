@@ -51,4 +51,4 @@ $$
 — a point mass of size $p$ at $0$, and exponential($p$) otherwise. This is a common pattern in risk theory: compound distributions frequently have a jump at zero (the probability $N=0$) with a continuous distribution above it.
 
 ## See also
-[[Moment Generating Function]], [[Mixed Poisson Distribution]], [[Ruin Theory]], [[Reinsurance]]
+[[Moment Generating Function]], [[Mixed Poisson Distribution]], [[Ruin Theory]], [[Reinsurance]], [[Aggregate claims process]]

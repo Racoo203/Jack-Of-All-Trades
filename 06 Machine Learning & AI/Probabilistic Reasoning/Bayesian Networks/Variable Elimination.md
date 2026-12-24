@@ -36,7 +36,7 @@ Summation distributes over products of terms that do not involve the summed vari
 ### Complexity
 Time and space are dominated by the largest factor created, which is exponential in its number of variables. That size depends on the elimination order.
 - On a **polytree** (at most one undirected path between any two nodes), a good order keeps every factor no larger than a CPT, so the cost is linear in the size of the network.
-- In general, exact inference in Bayesian networks is **NP-hard** (it can encode 3-SAT; counting the solutions makes it #P-hard). Finding the best elimination order is itself NP-hard; greedy heuristics such as "eliminate the variable that creates the smallest factor" work well in practice.
+- In general, exact inference in Bayesian networks is **[[NP-Hardness|NP-hard]]** (it can encode 3-SAT; counting the solutions makes it #P-hard). Finding the best elimination order is itself NP-hard; greedy heuristics such as "eliminate the variable that creates the smallest factor" work well in practice.
 - Enumeration, by contrast, is $O(d^n)$ in time even on a chain, because it recomputes the same sub-sums.
 
 ### Irrelevant variables

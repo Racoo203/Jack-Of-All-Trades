@@ -49,4 +49,4 @@ $$
 $A+B$, $4A+3B$, $A'$, $A^{-1}$, and $|A|$ and $|A'|$ (note $|A|=|A'|$ always, since transposing does not change a determinant). A second problem asks for the product $AB$ of a $3\times4$ and a $4\times2$ matrix, testing that matrix multiplication requires conforming inner dimensions. A third problem asks the student to compute, from four quantitative variables of a fast-food nutrition dataset, the mean vector, the covariance matrix, the correlation matrix, and the eigenvalues/eigenvectors of both — i.e., every quantity defined in [[Data Matrix, Mean Vector, and Covariance Matrix]] and this note, applied to real data.
 
 ## See also
-[[Data Matrix, Mean Vector, and Covariance Matrix]], [[Principal Component Analysis]], [[Statistical Distance and Mahalanobis Distance]], [[The Multivariate Normal Distribution]]
+[[Data Matrix, Mean Vector, and Covariance Matrix]], [[Principal Component Analysis]], [[Statistical Distance and Mahalanobis Distance]], [[The Multivariate Normal Distribution]], [[Matrix Operations]]

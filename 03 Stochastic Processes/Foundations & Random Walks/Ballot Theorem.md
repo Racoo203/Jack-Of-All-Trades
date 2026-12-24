@@ -40,3 +40,6 @@ and finally,
 $$
 \implies \frac{k-(n-k)}{n} = \frac{2k-n}{n}
 $$
+
+## See also
+[[Simple Random Walk]]

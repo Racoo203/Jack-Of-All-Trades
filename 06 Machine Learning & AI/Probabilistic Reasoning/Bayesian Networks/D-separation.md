@@ -52,4 +52,4 @@ In the burglary network (Burglary → Alarm ← Earthquake; Alarm → JohnCalls,
 Explaining away, numerically, with the CPTs in [[Bayesian Network]]: $P(b\mid a)\approx0.374$, but $P(b\mid a,e)\approx0.003$. The earthquake explains the alarm, so the burglary becomes unlikely again.
 
 ## See also
-[[Bayesian Network]], [[Conditional Independence]], [[Variable Elimination]], [[Joint distribution]]
+[[Bayesian Network]], [[Conditional Independence]], [[Variable Elimination]], [[Joint distribution]], [[Graph (Topology)]]

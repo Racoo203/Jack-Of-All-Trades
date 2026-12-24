@@ -51,4 +51,4 @@ Because $a^k \bmod n$ only depends on $a \bmod n$, congruences let you replace a
 - A playful instance from "As" (Stevie Wonder), who sings $8\times 8\times 8 = 4$: this is exactly $8^3 \equiv 4 \pmod n$, i.e. $n \mid (8^3-4) = 508 = 2^2\cdot 127$. Since the congruence $4$ requires $n>4$, the only valid moduli are $n \in \{127, 254, 508\}$.
 
 ## See also
-[[Modular Inverse]], [[Linear Congruence]], [[Chinese Remainder Theorem]], [[Group of Units U(n)]], [[Fermat-Euler Theorem]]
+[[Modular Inverse]], [[Linear Congruence]], [[Chinese Remainder Theorem]], [[Group of Units U(n)]], [[Fermat-Euler Theorem]], [[Equivalence Relation]]

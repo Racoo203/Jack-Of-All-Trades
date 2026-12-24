@@ -25,6 +25,17 @@ A random train/test split (ordinary $K$-fold) puts future observations in the tr
 - Shuffling *within* the training windows is fine; the test windows must always come after.
 - Compare all models on the same origins and horizons.
 
+### Forecasting schemes in finance (BE367)
+Three ways to obtain one-step forecasts over a test period, with first training sample of size $R$:
+
+| Scheme | Data used for the forecast at time $t$ | Best when |
+|---|---|---|
+| Static (fixed) | always the first $R$ observations | estimation is expensive |
+| Recursive (expanding) | all observations up to $t$ | parameters are stable |
+| Rolling (sliding) | the last $R$ observations | parameters change slowly |
+
+A rolling window forgets old regimes but has higher estimation variance. The forecasts of two models are then compared with the [[Diebold-Mariano Test]].
+
 ### Why several origins
 One test window can favour a model by chance (a level shift, an unusual year). Averaging over $K$ origins reduces this variance and shows whether a ranking is stable. `sklearn.model_selection.TimeSeriesSplit(n_splits, test_size, gap)` produces expanding-window folds; `gap` leaves a buffer between train and test.
 
@@ -32,4 +43,4 @@ One test window can favour a model by chance (a level shift, an unusual year). A
 Course week-8 benchmark: horizon $h=12$ months and 5 origins spaced 12 months apart near the end of the series. Each of the five models (seasonal naive, Holt-Winters, airline SARIMA, LSTM, Transformer) is refitted at each origin, and MAE, RMSE and MASE ([[Forecast Accuracy Measures]]) are averaged per model. The opening slide shows a single split where the LSTM wins and asks whether that result is reliable or luck of the split.
 
 ## See also
-[[Forecast Accuracy Measures]], [[Holt-Winters Method]], [[SARIMA Model]], [[Recurrent Neural Networks]], [[Prediction]]
+[[Forecast Accuracy Measures]], [[Holt-Winters Method]], [[SARIMA Model]], [[Recurrent Neural Networks]], [[Prediction]], [[Diebold-Mariano Test]], [[Stock Return Predictability]]

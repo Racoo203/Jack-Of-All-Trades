@@ -41,4 +41,4 @@ $$
 correlated with the asset's own Brownian motion — see [[Stochastic volatility]].
 
 ## See also
-[[Vasicek Model]], [[Hull-White Model]], [[Interest rate models]], [[Stochastic volatility]], [[Ornstein-Uhlenbeck Process]]
+[[Vasicek Model]], [[Hull-White Model]], [[Interest rate models]], [[Stochastic volatility]], [[Ornstein-Uhlenbeck Process]], [[Brownian motion]]

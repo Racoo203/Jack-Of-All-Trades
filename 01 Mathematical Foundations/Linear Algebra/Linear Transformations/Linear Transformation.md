@@ -56,4 +56,4 @@ Its [[Kernel and Image]] are computed in that note.
 The derivative on $P_2$ with basis $\{1,x,x^2\}$: $D(1)=0$, $D(x)=1$, $D(x^2)=2x$, so $[D]=\begin{pmatrix}0&1&0\\0&0&2\\0&0&0\end{pmatrix}$ (as a map $P_2\to P_2$).
 
 ## See also
-[[Kernel and Image]], [[Rank-Nullity Theorem]], [[Determinant]], [[Invertible Matrix Theorem]], [[Eigenvalues and Eigenvectors]], [[Diagonalization]], [[State-Space Representation]]
+[[Kernel and Image]], [[Rank-Nullity Theorem]], [[Determinant]], [[Invertible Matrix Theorem]], [[Eigenvalues and Eigenvectors]], [[Diagonalization]], [[State-Space Representation]], [[Matrix Operations]]

@@ -41,4 +41,4 @@ A satellite functions while $\ge 1$ of 2 computers (each $U(0,500)$h) *and* its 
 Building a house involves 8 tasks $T_1,\dots,T_8$, each with a uniformly distributed random duration and a precedence structure (e.g. $T_2, T_3$ depend on $T_1$; $T_8$ depends on $T_4,T_5,T_6,T_7$). A Monte Carlo estimate of the total project time draws all 8 task durations per replication, computes the critical-path completion time respecting precedence, and repeats for $n = 10, 100, 1000, 10000$ replications — tabulating how the estimated mean, standard deviation, and computation time change with $n$.
 
 ## See also
-[[Problem-Solving Cycle for Mathematical Modeling]], [[Pseudorandom Number Generator]], [[Inverse Transform Sampling]], [[Discrete-Event Simulation of a Poisson Process]]
+[[Problem-Solving Cycle for Mathematical Modeling]], [[Pseudorandom Number Generator]], [[Inverse Transform Sampling]], [[Discrete-Event Simulation of a Poisson Process]], [[Numerical Integration]]

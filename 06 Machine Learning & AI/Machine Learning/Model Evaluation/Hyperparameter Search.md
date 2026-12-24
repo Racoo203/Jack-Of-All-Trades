@@ -57,4 +57,4 @@ grid.fit(X_tr, y_tr); grid.best_params_, grid.best_score_
 ```
 
 ## See also
-[[Cross-Validation]], [[Train-Validation-Test Split]], [[Bias-Variance Tradeoff]], [[Regularization]], [[Support Vector Machine]], [[Fully-connected Neural Networks]]
+[[Cross-Validation]], [[Train-Validation-Test Split]], [[Bias-Variance Tradeoff]], [[Regularization]], [[Support Vector Machine]], [[Fully-connected Neural Networks]], [[Optuna]]

@@ -39,4 +39,4 @@ $$
 This kind of piecewise-defined payment function (a "layer" of stop-loss cover between two thresholds, at a fractional coinsurance rate) is typical of real excess-of-loss treaties.
 
 ## See also
-[[Risk Theory]], [[Convolution]], [[Moment Generating Function]]
+[[Collective Risk Model]], [[Convolution]], [[Moment Generating Function]], [[Probability of ruin]]

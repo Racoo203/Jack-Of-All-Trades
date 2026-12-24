@@ -41,4 +41,4 @@ With $a=5, X_0=5, m=32$: the sequence $5, 25, 29, 17, 21, 9, 13, 1, 5, 25, 29,\d
 The IMSL library's multiplicative congruential generator uses $m = 2^{31}-1$ with any of the multipliers $a \in \{16807,\ 397204094,\ 950706376\}$ — cited as an example of production-quality parameter choices satisfying the full-period rules above.
 
 ## See also
-[[Linear Congruential Generator]], [[Pseudorandom Number Generator]]
+[[Linear Congruential Generator]], [[Pseudorandom Number Generator]], [[Congruence Relation]], [[Order of an Element]], [[Group of Units U(n)]]

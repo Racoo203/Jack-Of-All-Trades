@@ -77,4 +77,4 @@ Accuracy looks excellent, yet one in three alarms is false and one in five posit
 In the course SVC notebook (wine quality, "red" class), undersampling gave precision $0.751$, recall $0.891$, $F_1\approx0.815$, while ADASYN oversampling gave precision $0.611$, recall $0.975$, $F_1\approx0.751$: more recall bought with a larger loss of precision. See [[Imbalanced Data Resampling]].
 
 ## See also
-[[ROC Curve and AUC]], [[Cross-Validation]], [[Imbalanced Data Resampling]], [[Train-Validation-Test Split]], [[Logistic Regression]]
+[[ROC Curve and AUC]], [[Cross-Validation]], [[Imbalanced Data Resampling]], [[Train-Validation-Test Split]], [[Logistic Regression]], [[Fairness Metrics]]

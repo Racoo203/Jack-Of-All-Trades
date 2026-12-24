@@ -9,7 +9,7 @@ level: BSc
 status: drafted
 confidence: 0
 source: mixed
-source_ref: "TC2004B M1 slides (Responsabilidad etica en el analisis de datos) and M1 Actividad 3; Buenadicha Sanchez et al., La gestion etica de los datos (IDB, 2019); EU GDPR; Mexico LFPDPPP (2010)"
+source_ref: "TC2004B M1 slides (Responsabilidad etica en el analisis de datos) and M1 Actividad 3; Buenadicha Sanchez et al., La gestion etica de los datos (IDB, 2019); EU GDPR; Mexico LFPDPPP (2010 and 2025)"
 tags: [data-science-analysis, data-ethics, privacy]
 ---
 
@@ -31,6 +31,8 @@ Combinations of quasi-identifiers can single a person out. Zip code, birth date 
 ### Legal frameworks named in the course
 - **GDPR (EU General Data Protection Regulation)**: lawful basis for processing, purpose limitation, data minimisation, the rights of access, rectification and erasure, and accountability.
 - **Mexico's Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP)**: privacy notice, consent, and the ARCO rights (access, rectification, cancellation, opposition).
+  <!-- ADDED: change in the law, not in course sources -->
+  The 2010 law was replaced by a new one with the same name, published on 20 March 2025 and in force since the next day. It keeps the notice, consent and ARCO rights. The authority is now the Secretaría Anticorrupción y Buen Gobierno, and no longer the INAI. The right of opposition covers automated processing without human intervention that significantly affects the person (art. 26).
 - **DAMA-DMBoK** (Data Management Body of Knowledge): the professional reference framework for data management good practice.
 
 ### Competences the slides list
@@ -40,4 +42,4 @@ Identify the need for data and define the scope; access data efficiently, ethica
 A bank trains a credit model on past approvals. If past approvals were biased against a group, a model that never sees the group attribute can still learn the bias through proxies such as neighbourhood. An outcome audit compares approval and error rates by group before deployment. Dropping the sensitive column alone does not fix it.
 
 ## See also
-[[CRISP-DM]], [[Types of Data]], [[Machine Learning Problem Definition]]
+[[CRISP-DM]], [[Types of Data]], [[Machine Learning Problem Definition]], [[Data Governance]], [[Sensitive Data Classification]], [[k-Anonymity]], [[Algorithmic Bias]], [[Fairness Metrics]]

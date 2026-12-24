@@ -44,4 +44,4 @@ Data $2,3,3,4,5,5,6,7,30$: $Q_1=3$, $Q_3=6$, $\mathrm{IQR}=3$, so the upper fenc
 The Forecasting notebook fits `IsolationForest` on the Seattle weather series and colours days with `decision_function < -0.03` as outliers. These are mostly extreme-precipitation days, removed before fitting SARIMA (see [[SARIMA Model]]).
 
 ## See also
-[[Exploratory Data Analysis]], [[Time Series Outlier Detection]], [[Regression Diagnostics - Outliers and Influential Observations]], [[Data Scaling and Standardization]], [[DBSCAN]]
+[[Exploratory Data Analysis]], [[Time Series Outlier Detection]], [[Regression Diagnostics - Outliers and Influential Observations]], [[Data Scaling and Standardization]], [[DBSCAN]], [[Data Wrangling]]

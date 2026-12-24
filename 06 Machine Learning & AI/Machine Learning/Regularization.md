@@ -76,4 +76,4 @@ lasso[-1].alpha_, (lasso[-1].coef_ != 0).sum()   # chosen penalty, kept features
 ```
 
 ## See also
-[[Bias-Variance Tradeoff]], [[Cross-Validation]], [[Hyperparameter Search]], [[Multiple Linear Regression]], [[Multicollinearity]], [[Fully-connected Neural Networks]], [[Decision Tree]], [[Dropout]], [[Batch Normalization]]
+[[Bias-Variance Tradeoff]], [[Cross-Validation]], [[Hyperparameter Search]], [[Multiple Linear Regression]], [[Multicollinearity]], [[Fully-connected Neural Networks]], [[Decision Tree]], [[Dropout]], [[Batch Normalization]], [[Condition Number]]

@@ -31,4 +31,4 @@ $$
 UDD is the assumption typically paired with the **binomial model** of mortality (see [[Binomial Model for Mortality]]), as opposed to the constant-force assumption paired with the Poisson/two-state models.
 
 ## See also
-[[Life Table]], [[Force of Mortality and Actuarial Notation]], [[Binomial Model for Mortality]], [[Exposed to Risk]]
+[[Life Table]], [[Force of Mortality and Actuarial Notation]], [[Binomial Model for Mortality]], [[Exposed to Risk]], [[Uniform distribution]]

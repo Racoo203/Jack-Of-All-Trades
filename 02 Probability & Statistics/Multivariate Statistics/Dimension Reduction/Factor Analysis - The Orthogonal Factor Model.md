@@ -54,4 +54,4 @@ For any orthogonal matrix $\mathbf{T}$ ($\mathbf{TT}'=\mathbf{T}'\mathbf{T}=\mat
 **Language proficiency example.** A single factor "command of the language" is measured through four observed skills: Reading, Listening, Speaking, Writing — the simplest possible case, $m=1$.
 
 ## See also
-[[Factor Analysis - Workflow]], [[Factor Analysis - Estimation Methods]], [[Factor Rotation]], [[Principal Component Analysis]], [[Hierarchical Cluster Analysis]], [[Matrix Algebra Foundations for Multivariate Analysis]]
+[[Factor Analysis - Workflow]], [[Factor Analysis - Estimation Methods]], [[Factor Rotation]], [[Principal Component Analysis]], [[Hierarchical Cluster Analysis]], [[Matrix Algebra Foundations for Multivariate Analysis]], [[Factor model]]

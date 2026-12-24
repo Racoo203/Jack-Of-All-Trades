@@ -24,4 +24,4 @@ A **graph topology** on $G=(V,E)$ is a collection of subgraphs $\mathcal T = \{G
 Let $\Gamma$ have $V=\{a,b,c,d\}$, $E=\{(a,d),(b,d),(c,d)\}$ (a "tripod"). The collection $\tau = 2^{T_1}\cup T_2$, with $T_1=\{\{(a,d)\},\{(b,d)\},\{(c,d)\}\}$ and $T_2$ built from vertex-inclusive subgraphs around $d$, is a graph topology for $\Gamma$ — this topology is closely tied to the metric-space structure the graph metric induces on $\Gamma$.
 
 ## See also
-[[Simplex]], [[Simplicial Complex]], [[Metric Space]], [[Transition Graph]], [[Graph Codifying]]
+[[Simplex]], [[Simplicial Complex]], [[Metric Space]], [[Transition Graph]], [[Graph Codifying]], [[Graph (Discrete Mathematics)]]

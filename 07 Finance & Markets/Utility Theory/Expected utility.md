@@ -53,4 +53,4 @@ Human choices break the axioms systematically: the Allais paradox (certainty eff
 A bet pays 1,000 with probability 0.5 and 0 otherwise. With $U(x)=\sqrt x$: $U(L)=0.5\sqrt{1000}\approx15.8$, the utility of a sure $250$. This agent would accept any sure amount above 250 instead of the bet, whose expected value is 500; the gap of 250 is its risk premium.
 
 ## See also
-[[Utility function]], [[Risk Aversion]], [[Decision Network]], [[Decision Making Under Risk]], [[Expected Value of Perfect Information]], [[Expected Value]], [[First-order stochastic dominance]]
+[[Utility function]], [[Risk Aversion]], [[Decision Network]], [[Decision Making Under Risk]], [[Expected Value of Perfect Information]], [[Expected Value]], [[First-order stochastic dominance]], [[Prospect Theory]], [[Second-order stochastic dominance]]

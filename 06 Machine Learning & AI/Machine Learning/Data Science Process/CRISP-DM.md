@@ -47,4 +47,4 @@ The course slides put data preprocessing at more than 60% of the effort of a dat
 6. *Deployment*: first decide at which point of the workflow automation adds value.
 
 ## See also
-[[Exploratory Data Analysis]], [[Train-Validation-Test Split]], [[Types of Data]], [[Data Ethics and Privacy]], [[Machine Learning Problem Definition]]
+[[Exploratory Data Analysis]], [[Train-Validation-Test Split]], [[Types of Data]], [[Data Ethics and Privacy]], [[Machine Learning Problem Definition]], [[Business Case]], [[Data Governance]]

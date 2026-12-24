@@ -6,224 +6,66 @@ course_code: "MA3001B"
 course_name: "Final Semester Data Science Modules"
 course_unit: "Course 1 - Operationalize machine learning models (MLOps), Modules 2-3"
 level: BSc
-status: seeding
+status: drafted
 confidence: 0
-source: "Microsoft Learn module text"
+source: mixed
+source_ref: "Original text; topic outline from the Microsoft Learn MLOps path"
 tags: [mlops, azure-ml]
 ---
-## Configure MLflow for model tracking in notebooks
-Working in a notebook lets you experiment interactively and iterate quickly. To make that experimentation meaningful, you need to track what you try. Without tracking, it's easy to lose sight of which configuration produced which result.
+## Definition
+**MLflow Tracking** is the open-source logging component of MLflow. It stores, for every execution of training code, enough to compare it with others and to reproduce it. The data model has two levels:
 
-**MLflow** is an open-source library for tracking and managing your machine learning experiments. In particular, **MLflow Tracking** is a component of MLflow that logs everything about the model you're training, such as **parameters**, **metrics**, and **artifacts**. This means you can compare your notebook runs directly against the models AutoML trained, all in one place.
+- an **experiment** is a named collection of runs that answer the same question;
+- a **run** is one execution, holding **parameters** (inputs, stored as text), **metrics** (numbers, optionally one value per step), **tags** and **artifacts** (files such as plots or the model).
 
-To use MLflow in notebooks in the Azure Machine Learning workspace, you need to install the necessary libraries and set Azure Machine Learning as the tracking store.
+Runs are written to a **tracking store**. It can be a local folder, a server, or an Azure Machine Learning workspace.
 
-### Configure MLflow in notebooks
+## Properties
+### Two ways to log
+| | Autologging | Manual logging |
+|---|---|---|
+| Call | `mlflow.autolog()` before `fit` | `mlflow.log_param`, `log_metric`, `log_artifact`, … |
+| Records | what the framework integration chooses | exactly what you name |
+| Risk | noise, and no knowledge of your business metric | forgetting something |
 
-You can create and edit notebooks within Azure Machine Learning or on a local device.
+They combine well: autologging for the routine values, manual calls for the metric the problem definition names. Autologging covers the common libraries, including scikit-learn, XGBoost, LightGBM, PyTorch and Keras.
 
-#### Use Azure Machine Learning notebooks
+### Choosing the right call
+- An input you chose goes in `log_param`; a number you measured goes in `log_metric`. Swapping them makes later filtering awkward, because parameters are compared as strings.
+- For a learning curve, pass `step`: `mlflow.log_metric("loss", value, step=epoch)`.
+- `log_figure` takes a matplotlib figure directly; `log_artifact` takes any file already on disk; `log_model` stores the model with its environment so it can be reloaded.
 
-Within the Azure Machine Learning workspace, you can create notebooks and connect the notebooks to an Azure Machine Learning managed **compute instance**.
+### Connecting to Azure Machine Learning
+The `azureml-mlflow` package lets MLflow write to a workspace.
 
-When you're running a notebook on a compute instance, MLflow is already configured, and ready to be used.
+- On a compute instance or in a submitted job, the destination is preset.
+- On your own machine, point MLflow at the workspace once per session with `mlflow.set_tracking_uri(...)`, using the URI the workspace reports.
+- In a job, both packages must be in the job's environment, or the import fails on the remote node. See [[Azure ML Command Jobs]].
 
-To verify that the necessary packages are installed, you can run the following code:
+### What makes a run reproducible
+Parameters alone are not enough. Also record the data version, the code version (git commit), the random seed and the environment. Without the data version, two runs with different scores cannot be attributed to the model.
 
+## Examples
+Three regularisation strengths, one run each, with the metric the front desk cares about logged by hand:
+
+```python
+import mlflow, numpy as np
+from sklearn.linear_model import LogisticRegression
+
+mlflow.set_experiment("gym-churn")
+mlflow.sklearn.autolog(log_models=False)
+
+def precision_at_k(y_true, score, k=50):
+    top = np.argsort(score)[::-1][:k]
+    return float(np.asarray(y_true)[top].mean())
+
+for C in (0.01, 0.1, 1.0):
+    with mlflow.start_run(run_name=f"logreg-C{C}"):
+        mlflow.set_tag("data_version", "gym-churn-train:3")
+        clf = LogisticRegression(C=C, max_iter=500).fit(X_tr, y_tr)
+        p = clf.predict_proba(X_va)[:, 1]
+        mlflow.log_metric("precision_at_50", precision_at_k(y_va, p))
 ```
-pip show mlflow
-pip show azureml-mlflow
-```
-
-The `mlflow` package is the open-source library. The `azureml-mlflow` package contains the integration code of Azure Machine Learning with MLflow.
-
-#### Use MLflow on a local device
-
-When you prefer working in notebooks on a local device, you can also make use of MLflow. You need to configure MLflow by completing the following steps:
-1. Install the `mlflow` and `azureml-mlflow` package.
-```
-pip install mlflow
-pip install azureml-mlflow
-```
-2. Navigate to the Azure Machine Learning studio.    
-3. Select the name of the workspace you're working on in the top right corner of the studio.
-4. Select **View all properties in Azure portal**. A new tab opens to take you to the Azure Machine Learning service in the Azure portal.
-5. Copy the value of the **MLflow tracking URI**.
-![[Pasted image 20261127011113.png]]
-6. Use the following code in your local notebook to configure MLflow to point to the Azure Machine Learning workspace, and set it to the workspace tracking URI.
-```
-mlflow.set_tracking_uri("MLFLOW-TRACKING-URI")
-```
-
-When you configured MLflow to track your model's results and store it in your Azure Machine Learning workspace, you're ready to experiment in a notebook.
-
-## Train and track models in notebooks
-As a data scientist, you use notebooks to experiment and train models. To group model training results, you use **experiments**. To track model metrics with MLflow when training a model in a notebook, you can use MLflow's logging capabilities.
-
-### Create a MLflow experiment
-
-You can create a MLflow experiment, which allows you to group runs. If you don't create an experiment, MLflow assumes the default experiment with name `Default`.
-
-To create an experiment, run the following command in a notebook:
-
-```
-import mlflow
-
-mlflow.set_experiment(experiment_name="heart-condition-classifier")
-```
-
-### Log results with MLflow
-
-Now, you're ready to train your model. To start a run tracked by MLflow, you use `start_run()`. Next, to track the model, you can:
-
-- Enable **autologging**.
-- Use **custom logging**.
-
-#### Enable autologging
-
-MLflow supports automatic logging for popular machine learning libraries. When you enable autologging, MLflow instructs your framework to log metrics, parameters, artifacts, and models automatically. You don't need to specify what to log as the framework decides what's relevant.
-
-You can turn on autologging by calling `mlflow.autolog()` before your training code. You can also use the framework-specific method, such as `mlflow.xgboost.autolog()`, for more granular control.
-
-A notebook cell that trains and tracks a classification model using autologging can be similar to the following code example:
-
-```
-from xgboost import XGBClassifier
-
-with mlflow.start_run():
-    mlflow.autolog()
-
-    model = XGBClassifier(eval_metric="logloss")
-    model.fit(X_train, y_train, eval_set=[(X_test, y_test)], verbose=False)
-```
-
-Within the active run, `mlflow.autolog()` logs the parameters, metrics, artifacts, and model selected by the framework integration.
-
-When the job completes, you can review all logged metrics in the studio.
-
-![[Pasted image 20261127011645.png]]
-
-#### Use custom logging
-
-Additionally, you can manually log your model with MLflow. Manually logging models is helpful when you want to log supplementary or custom information that isn't logged through autologging.
-
-> [!NOTE] Note
-> You can choose to only use custom logging, or use custom logging in combination with autologging.
-
-Common functions used with custom logging are:
-
-- `mlflow.log_param()`: Logs a single key-value parameter. Use this function for an input parameter you want to log.
-- `mlflow.log_metric()`: Logs a single key-value metric. Value must be a number. Use this function for any output you want to store with the run.
-- `mlflow.log_figure()`: Logs a matplotlib figure directly as an artifact.
-- `mlflow.log_image()`: Logs a numpy or PIL image as an artifact.
-- `mlflow.log_artifact()`: Logs any existing file as an artifact.
-- `mlflow.log_model()`: Logs a model. Use this function to create a MLflow model, which can include a custom signature, environment, and input examples.
-
-To use custom logging in a notebook, start a run and log any metric you want:
-
-```
-from xgboost import XGBClassifier
-from sklearn.metrics import accuracy_score
-
-with mlflow.start_run():
-    model = XGBClassifier(eval_metric="logloss")
-    model.fit(X_train, y_train, eval_set=[(X_test, y_test)], verbose=False)
-    y_pred = model.predict(X_test)
-
-    accuracy = accuracy_score(y_test, y_pred)
-    mlflow.log_metric("accuracy", accuracy)
-```
-
-Custom logging gives you more flexibility, but also creates more work as you have to define any parameter, metric, or artifact you want to log.
-
-When the job completes, you can review all logged metrics in the studio.
-
-![[Pasted image 20261127011907.png]]
-
-## Track metrics with MLflow
-When you train a model with a script, you can include MLflow in the scripts to track any parameters, metrics, and artifacts. When you run the script as a job in Azure Machine Learning, you're able to review all input parameters and outputs for each run.
-
-### Understand MLflow
-
-MLflow is an open-source platform, designed to manage the complete machine learning lifecycle. As it's open source, it can be used when training models on different platforms. Here, we explore how we can integrate MLflow with Azure Machine Learning jobs.
-
-There are two options to track machine learning jobs with MLflow:
-
-- Enable autologging using `mlflow.autolog()`
-- Use logging functions to track custom metrics using `mlflow.log_*`
-
-Before you can use either of these options, you need to set up the environment to use MLflow.
-
-### Include MLflow in the environment
-
-To use MLflow during training job, the `mlflow` and `azureml-mlflow` pip packages need to be installed on the compute executing the script. Therefore, you need to include these two packages in the environment. You can create an environment by referring to a YAML file that describes the Conda environment. As part of the Conda environment, you can include these two packages.
-
-For example, in this custom environment `mlflow` and `azureml-mlflow` are installed using pip:
-```
-name: mlflow-env
-channels:
-  - conda-forge
-dependencies:
-  - python=3.10
-  - pip
-  - pip:
-    - numpy
-    - pandas
-    - scikit-learn
-    - matplotlib
-    - mlflow
-    - azureml-mlflow
-```
-
-Once the environment is defined and registered, make sure to refer to it when submitting a job.
-### Enable autologging
-
-When working with one of the common libraries for machine learning, you can enable autologging in MLflow. Autologging logs parameters, metrics, and model artifacts without anyone needing to specify what needs to be logged.
-
-Autologging is supported for the following libraries:
-
-- Scikit-learn
-- TensorFlow and Keras
-- XGBoost
-- LightGBM
-- Spark
-- Fastai
-- Pytorch
-
-To enable autologging, add the following code to your training script:
-
-```
-import mlflow
-
-mlflow.autolog()
-```
-### Log metrics with MLflow
-
-In your training script, you can decide whatever custom metric you want to log with MLflow.
-
-Depending on the type of value you want to log, use the MLflow command to store the metric with the experiment run:
-
-- `mlflow.log_param()`: Log single key-value parameter. Use this function for an input parameter you want to log.
-- `mlflow.log_metric()`: Log single key-value metric. Value must be a number. Use this function for any output you want to store with the run.
-- `mlflow.log_figure()`: Log a matplotlib figure directly as an artifact. Use this function to log plots without saving them to disk first.
-- `mlflow.log_image()`: Log a numpy or PIL image object as an artifact. Use this function to log images directly without saving them to disk first.
-
-To add MLflow to an existing training script, you can add the following code:
-
-```
-import mlflow
-
-reg_rate = 0.1
-mlflow.log_param("Regularization rate", reg_rate)
-```
-### Submit the job
-
-Finally, you need to submit the training script as a job in Azure Machine Learning. When you use MLflow in a training script, all tracked parameters, metrics, and artifacts are stored with the job run. You can review them for each run after submitting the job.
-
-You configure the job as usual. You only need to make sure that the environment you refer to in the job includes the necessary packages, and the script describes which metrics you want to log.
-
-
-To search experiments and retrieve runs and metrics afterwards, see [[Querying MLflow Runs]].
 
 ## See also
-[[Azure ML Command Jobs]], [[Automated Machine Learning (AutoML)]], [[Notebook to Script Conversion]], [[Querying MLflow Runs]]
+[[Querying MLflow Runs]], [[Azure ML Command Jobs]], [[Automated Machine Learning (AutoML)]], [[Notebook to Script Conversion]], [[Hyperparameter Search]], [[Model Registry]], [[Optuna]], [[Git and GitHub Workflow]]

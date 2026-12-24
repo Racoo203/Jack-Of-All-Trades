@@ -33,4 +33,4 @@ $$
 so $R=0$ or $R=\alpha-\lambda/c$. Since $c>\lambda\mu_1=\lambda/\alpha$, the second root is positive, so $R=\alpha-\lambda/c$.
 
 ## See also
-[[Lundberg's inequality]], [[Ruin Theory]], [[Surplus Process]], [[Collective Risk Model]], [[Moment Generating Function]]
+[[Lundberg's inequality]], [[Ruin Theory]], [[Surplus Process]], [[Collective Risk Model]], [[Moment Generating Function]], [[Probability of ruin]]

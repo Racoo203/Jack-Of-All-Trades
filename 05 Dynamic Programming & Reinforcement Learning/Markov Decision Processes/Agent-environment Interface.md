@@ -39,4 +39,4 @@ On each time step, the environment sends the agent a single scalar $R_t$ (see [[
 Chess, a Roomba navigating a room, and preparing breakfast all share the same underlying structure: an active decision-making agent interacting with an environment to achieve a goal under uncertainty, where correct choices require anticipating indirect, delayed consequences (foresight/planning).
 
 ## See also
-[[Exploration vs Exploitation]], [[Reward function]], [[State value function]], [[Markov Decision Process]], [[Model-free & Model-based]]
+[[Exploration vs Exploitation]], [[Reward function]], [[State value function]], [[Markov Decision Process]], [[Model-free & Model-based]], [[Rational Agent]], [[Task Environment]]

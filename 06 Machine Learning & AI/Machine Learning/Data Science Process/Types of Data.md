@@ -46,7 +46,7 @@ What the data are used for (descriptive, predictive or prescriptive analytics) i
 - ERP, which integrates departments over a common database.
 - CRM for customers and SCM for suppliers.
 - External sources: the web, social media, sensors (IoT) and APIs.
-- Storage can be a relational database (SQL), a NoSQL store, or files (CSV, JSON).
+- Storage can be a [[Relational Database|relational database]] ([[SQL]]), a NoSQL store, or files (CSV, JSON).
 
 ### Python data types (M1 slides)
 Within code, the slides review Python's own types: numbers, booleans, strings, lists and dictionaries. A pitfall they highlight: `"2" + "2"` concatenates to `"22"`, so numbers read as text must be converted before any arithmetic. A `pandas` column with dtype `object` usually signals this (see [[Pandas DataFrames]]).
@@ -55,4 +55,4 @@ Within code, the slides review Python's own types: numbers, booleans, strings, l
 A customer table with columns `region` (nominal), `satisfaction` 1-5 (ordinal), `orders` (discrete), `annual_spend` (continuous) and `last_review` (unstructured text). A JSON export of the same table is semi-structured.
 
 ## See also
-[[CRISP-DM]], [[Categorical Encoding]], [[Exploratory Data Analysis]], [[Pandas DataFrames]]
+[[CRISP-DM]], [[Categorical Encoding]], [[Exploratory Data Analysis]], [[Pandas DataFrames]], [[Big Data]], [[Alternative Data]]

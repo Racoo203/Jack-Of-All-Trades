@@ -50,4 +50,4 @@ The dividend-paying case (constant continuous yield $q$) modifies the PDE to $\f
 Real share returns are not exactly normal (fat tails are common — see Lab 1), and the model cannot explain the empirically observed **volatility smile** (implied volatility varying systematically with strike — see [[Implied Volatility]]).
 
 ## See also
-[[Black-Scholes formula]], [[Ito's Lemma]], [[Geometric Brownian Motion]], [[Greeks]], [[Garman-Kohlhagen Formula]], [[Stochastic volatility]]
+[[Black-Scholes formula]], [[Ito's Lemma]], [[Geometric Brownian Motion]], [[Greeks]], [[Garman-Kohlhagen Formula]], [[Stochastic volatility]], [[Risk-free asset]]

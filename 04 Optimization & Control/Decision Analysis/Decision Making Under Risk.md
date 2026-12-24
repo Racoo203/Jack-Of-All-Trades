@@ -32,4 +32,4 @@ $$
 since the per-bushel income and the planted area don't depend on the weather state, only the yield per hectare does.
 
 ## See also
-[[Decision Making Under Uncertainty]], [[Expected Value of Perfect Information]], [[Expected Opportunity Loss]], [[Two-Stage Stochastic Programming]], [[Expected Value]], [[Multi-armed bandits]], [[Bayes risk]]
+[[Decision Making Under Uncertainty]], [[Expected Value of Perfect Information]], [[Expected Opportunity Loss]], [[Two-Stage Stochastic Programming]], [[Expected Value]], [[Multi-armed bandits]], [[Bayes risk]], [[Prospect Theory]]

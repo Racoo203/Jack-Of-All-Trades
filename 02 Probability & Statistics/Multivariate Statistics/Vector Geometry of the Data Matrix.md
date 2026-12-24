@@ -46,4 +46,4 @@ and since $X^3$ is an odd function symmetric about the origin, $E(X^3)=0$, so $\
 No numeric example is given beyond the derivations themselves in the source slides; the natural worked instance is any pair of columns of the fast-food data matrix used in [[Matrix Algebra Foundations for Multivariate Analysis]]'s exercise — computing $r_{ik}$ both as a covariance ratio and, after centering, as $\cos\theta$ between the two column vectors gives numerically identical answers.
 
 ## See also
-[[Data Matrix, Mean Vector, and Covariance Matrix]], [[Statistical Distance and Mahalanobis Distance]], [[Generalized Variance]]
+[[Data Matrix, Mean Vector, and Covariance Matrix]], [[Statistical Distance and Mahalanobis Distance]], [[Generalized Variance]], [[Dot Product]]

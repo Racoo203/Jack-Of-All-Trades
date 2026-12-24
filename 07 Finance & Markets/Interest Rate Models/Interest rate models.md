@@ -63,4 +63,4 @@ An alternative: specify a strictly positive diffusion (pricing kernel/deflator) 
 All maturities are driven by the *same* single source of randomness, so bonds of different maturities move perfectly (locally) correlated — unrealistic, and unsuitable for pricing swaptions and similar products that depend on the *relationship* between rates of different maturities. There is little consistency between different models' valuations, and one-factor models are difficult to calibrate. Historically, both interest rates and volatility exhibit clustering (a low-volatility period tends to be followed by a low-volatility period) that a single source of randomness cannot capture. These limitations motivate **multi-factor models** (outside the scope of this module).
 
 ## See also
-[[Vasicek Model]], [[Cox-Ingersoll-Ross (CIR) Process]], [[Hull-White Model]], [[Girsanov theorem]], [[Swap contract]]
+[[Vasicek Model]], [[Cox-Ingersoll-Ross (CIR) Process]], [[Hull-White Model]], [[Girsanov theorem]], [[Swap contract]], [[Accumulated Value under Random Interest Rates]]

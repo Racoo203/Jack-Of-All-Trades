@@ -59,4 +59,4 @@ If $f$ is continuous on an interval $I$ and $c$ is its **only** relative extremu
 **Saddle.** $f=x^2-y^2$: $\nabla f=0$ at the origin, $H=\operatorname{diag}(2,-2)$ indefinite ⇒ saddle.
 
 ## See also
-[[Definiteness of Quadratic Forms]], [[Convex Function]], [[Lagrange Multipliers]], [[Karush–Kuhn–Tucker conditions]], [[Steepest Descent]], [[Newton's Method (Optimization)]]
+[[Definiteness of Quadratic Forms]], [[Convex Function]], [[Lagrange Multipliers]], [[Karush–Kuhn–Tucker conditions]], [[Steepest Descent]], [[Newton's Method (Optimization)]], [[Gradient]]

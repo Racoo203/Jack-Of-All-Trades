@@ -55,4 +55,4 @@ Sufficiency: $H_f=\operatorname{diag}(2,4)$ is PD ⇒ $f$ convex; the constraint
 **Conclusion: the unique KKT point, hence the global minimum, is $(x^*,y^*)=\left(\frac53,\frac13\right)$ with $f^*=1$.** The Tema 7 slide's final line states the minimum is $x=\frac35$, $y=\frac35$ — that contradicts its own case analysis (Case 4 was rejected; $f(\frac35,\frac35)=1.96+0.32=2.28>1$). Treat the slide's last line as a typo.
 
 ## See also
-[[Lagrange Multipliers]], [[Convex Function]], [[Convex Set]], [[Nonlinear Programming Problem]], [[Penalty and Merit Functions]], [[Barrier Method]], [[Quadratic Programming]]
+[[Lagrange Multipliers]], [[Convex Function]], [[Convex Set]], [[Nonlinear Programming Problem]], [[Penalty and Merit Functions]], [[Barrier Method]], [[Quadratic Programming]], [[Gradient]], [[Markowitz model]]

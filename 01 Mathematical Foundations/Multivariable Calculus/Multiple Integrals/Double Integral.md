@@ -48,4 +48,4 @@ $$\iint_D(x+2y)\,dA=\int_{-1}^{1}\Big[xy+y^2\Big]_{2x^2}^{1+x^2}dx=\int_{-1}^{1}
 $$\int_0^1\!\!\int_0^y\sin(y^2)\,dx\,dy=\int_0^1y\sin(y^2)\,dy=\frac{1-\cos1}{2}\approx0.2298 .$$
 
 ## See also
-[[Fubini's Theorem]], [[Double Integrals in Polar Coordinates]], [[Triple Integral]], [[Center of Mass and Moments]], [[Improper Integral]], [[Line Integral]], [[Green's Theorem]]
+[[Fubini's Theorem]], [[Double Integrals in Polar Coordinates]], [[Triple Integral]], [[Center of Mass and Moments]], [[Improper Integral]], [[Line Integral]], [[Green's Theorem]], [[Solid of Revolution]]

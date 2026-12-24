@@ -118,3 +118,4 @@ $$
 - [[Absorbing State]]
 - [[Exponential distribution]]
 - [[Stochastic Process]]
+- [[Law of Total Probability]]

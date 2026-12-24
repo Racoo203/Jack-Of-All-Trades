@@ -32,4 +32,4 @@ A continuous $f:X\to Y$ **descends to the quotient** if there is a continuous $\
 $X=(\mathbb N, 2^{\mathbb N})$ with $x\sim y \iff$ ($2\mid x$ and $2\mid y$) or ($2\nmid x$ and $2\nmid y$); the quotient is the two-element set $\{[1],[2]\}$ with the discrete quotient topology, and $f(x) = x \bmod 2$ descends to the quotient since it is constant on each parity class.
 
 ## See also
-[[Topological Space]], [[Homeomorphism]], [[Homotopy and Homotopy Equivalence]]
+[[Topological Space]], [[Homeomorphism]], [[Homotopy and Homotopy Equivalence]], [[Equivalence Relation]]

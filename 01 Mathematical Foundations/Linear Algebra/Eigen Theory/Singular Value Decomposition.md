@@ -57,4 +57,4 @@ $A=\begin{pmatrix}3&0\\4&5\end{pmatrix}$, so $A^\top A=\begin{pmatrix}25&20\\20&
 The best rank-1 approximation $\sigma_1u_1v_1^\top$ has Frobenius error $\sigma_2=\sqrt5$.
 
 ## See also
-[[Spectral Theorem]], [[Eigenvalues and Eigenvectors]], [[Principal Component Analysis]], [[Multidimensional Scaling]], [[Non-negative Matrix Factorization]], [[Orthonormal Basis]]
+[[Spectral Theorem]], [[Eigenvalues and Eigenvectors]], [[Principal Component Analysis]], [[Multidimensional Scaling]], [[Non-negative Matrix Factorization]], [[Orthonormal Basis]], [[Condition Number]]

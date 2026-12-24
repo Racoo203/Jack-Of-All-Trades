@@ -26,4 +26,4 @@ where $|R|$ is the determinant of the sample correlation matrix, $p$ the number 
 It is the first adequacy check in the [[Factor Analysis - Workflow|factor-analysis workflow]], usually reported together with the [[Kaiser-Meyer-Olkin (KMO) Index]].
 
 ## See also
-[[Kaiser-Meyer-Olkin (KMO) Index]], [[Factor Analysis - Workflow]], [[Factor Analysis - The Orthogonal Factor Model]], [[Matrix Algebra Foundations for Multivariate Analysis]], [[Chi-square distribution]]
+[[Kaiser-Meyer-Olkin (KMO) Index]], [[Factor Analysis - Workflow]], [[Factor Analysis - The Orthogonal Factor Model]], [[Matrix Algebra Foundations for Multivariate Analysis]], [[Chi-square distribution]], [[Determinant]]

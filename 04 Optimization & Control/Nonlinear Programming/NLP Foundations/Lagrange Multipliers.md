@@ -44,4 +44,4 @@ $L=x_1+x_2+\mu(x_1^2+x_2^2-2)$, so $\nabla_xL=(1+2\mu x_1,\;1+2\mu x_2)=0$ ⇒ $
 The slide writes $\nabla L=(1-2\lambda x_1,\,1-2\lambda x_2)$, which corresponds to $L=f-\lambda h$; with that convention the multiplier signs flip, but the points are the same.
 
 ## See also
-[[Karush–Kuhn–Tucker conditions]], [[Optimality Conditions (Unconstrained)]], [[Pontryagin's Maximum Principle]], [[Penalty and Merit Functions]], [[Convex Function]]
+[[Karush–Kuhn–Tucker conditions]], [[Optimality Conditions (Unconstrained)]], [[Pontryagin's Maximum Principle]], [[Penalty and Merit Functions]], [[Convex Function]], [[Markowitz model]]

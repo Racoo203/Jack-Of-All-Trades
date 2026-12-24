@@ -60,4 +60,4 @@ $$
 gives (with 8 intervals) a statistic $\sim\chi^2_7$ — a different use of the chi-square distribution from the main chi-square test above: there, we test whether observed deaths match expected deaths; here, whether the *pattern* of the individual standardised deviations matches a standard normal distribution.
 
 ## See also
-[[Graduation of Mortality Rates]], [[Binomial Model for Mortality]], [[Poisson Model for Mortality]], [[Likelihood Ratio Test]]
+[[Graduation of Mortality Rates]], [[Binomial Model for Mortality]], [[Poisson Model for Mortality]], [[Likelihood Ratio Test]], [[Chi-square distribution]], [[Normal distribution]]

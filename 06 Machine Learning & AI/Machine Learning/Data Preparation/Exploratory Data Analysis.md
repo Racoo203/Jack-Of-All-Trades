@@ -48,4 +48,4 @@ sns.heatmap(df.select_dtypes("number").corr(), annot=True, cmap="coolwarm")
 On the Titanic data this shows about 38% survivors overall (the target is imbalanced), much higher survival for women and for first class, missing ages to handle, and a strongly right-skewed fare.
 
 ## See also
-[[Pandas DataFrames]], [[Missing Data Handling]], [[Outlier Detection]], [[Pearson Correlation Coefficient]], [[CRISP-DM]], [[Types of Data]]
+[[Pandas DataFrames]], [[Missing Data Handling]], [[Outlier Detection]], [[Pearson Correlation Coefficient]], [[CRISP-DM]], [[Types of Data]], [[Data Profiling]]

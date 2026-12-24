@@ -31,4 +31,4 @@ Making a portfolio **gamma-neutral** as well as delta-neutral (using a second tr
 Suppose a delta-neutral portfolio has $\Gamma=-3000$; a traded call has $\Delta=0.62,\Gamma=1.5$. Adding $3000/1.5=2000$ units of the call makes the portfolio gamma-neutral, but shifts its delta to $2000\times0.62=1240$ — so $1240$ units of the underlying must now be sold to restore delta-neutrality.
 
 ## See also
-[[Greeks]], [[Put-call parity]], [[Black-Scholes model]], [[Long and Short Positions]]
+[[Greeks]], [[Put-call parity]], [[Black-Scholes model]], [[Long and Short Positions]], [[Transaction costs]]

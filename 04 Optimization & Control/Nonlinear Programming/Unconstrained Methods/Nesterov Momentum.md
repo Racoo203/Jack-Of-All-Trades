@@ -39,4 +39,4 @@ For $f=\frac12x^TQx$, each eigen-component with eigenvalue $q$ follows a linear 
 Note the sheet mixes parameters: the look-ahead uses $0.9$ while the gradient factor is $0.5\times0.5$ (i.e. $\lambda=0.5$ with $1-\beta=0.5$, which would imply $\beta=0.5$). <!-- UNVERIFIED: confirm the intended β for this exam problem. -->
 
 ## See also
-[[Steepest Descent]], [[Line Search]], [[Newton's Method (Optimization)]], [[Stochastic Gradient Descent]]
+[[Steepest Descent]], [[Line Search]], [[Newton's Method (Optimization)]], [[Stochastic Gradient Descent]], [[Gradient]]

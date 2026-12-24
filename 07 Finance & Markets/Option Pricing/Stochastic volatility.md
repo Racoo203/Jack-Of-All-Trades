@@ -32,4 +32,4 @@ This is materially harder to solve than the (one-dimensional) [[Black-Scholes mo
 Despite the added complexity, the Heston model is heavily used in industry because it captures features the Black-Scholes model cannot: a volatility smile/skew, and volatility clustering.
 
 ## See also
-[[Black-Scholes model]], [[Cox-Ingersoll-Ross (CIR) Process]], [[Implied Volatility]], [[Multivariate Itô's Lemma]], [[Volatility (Financial)]]
+[[Black-Scholes model]], [[Cox-Ingersoll-Ross (CIR) Process]], [[Implied Volatility]], [[Multivariate Itô's Lemma]], [[Volatility (Financial)]], [[Brownian motion]], [[GARCH Model]]

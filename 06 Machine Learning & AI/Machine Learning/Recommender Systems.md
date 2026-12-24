@@ -66,4 +66,4 @@ Five baskets: {bread, milk}, {bread, diapers, beer, eggs}, {milk, diapers, beer,
 - lift $=0.75/0.6=1.25>1$: buying diapers raises the chance of beer, so beer is recommended to diaper buyers.
 
 ## See also
-[[k-Nearest Neighbors]], [[Distance and Similarity Measures in Data Science]], [[Singular Value Decomposition]], [[Approximate Nearest Neighbor Search]], [[Regularization]], [[CRISP-DM]]
+[[k-Nearest Neighbors]], [[Distance and Similarity Measures in Data Science]], [[Singular Value Decomposition]], [[Approximate Nearest Neighbor Search]], [[Regularization]], [[CRISP-DM]], [[Stochastic Gradient Descent]], [[Embeddings]]

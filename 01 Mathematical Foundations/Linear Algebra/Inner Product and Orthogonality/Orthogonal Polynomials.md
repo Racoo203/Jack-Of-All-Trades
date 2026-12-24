@@ -58,4 +58,4 @@ Gram-Schmidt on $1,x,x^2$ in $C[-1,1]$ with $w=1$: $w_0=1$; $\langle x,1\rangle=
 Recurrence check, $n=1$: $2P_2=3xP_1-P_0=3x^2-1$ ✓.
 
 ## See also
-[[Gram-Schmidt Process]], [[Inner Product Space]], [[Orthogonal Projection]], [[Orthonormal Basis]], [[Normal distribution]], [[Power Series Solutions of ODEs]], [[Frobenius Method]], [[Bessel Functions]]
+[[Gram-Schmidt Process]], [[Inner Product Space]], [[Orthogonal Projection]], [[Orthonormal Basis]], [[Normal distribution]], [[Power Series Solutions of ODEs]], [[Frobenius Method]], [[Bessel Functions]], [[Numerical Integration]]

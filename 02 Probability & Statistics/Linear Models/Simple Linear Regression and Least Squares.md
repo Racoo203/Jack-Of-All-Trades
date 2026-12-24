@@ -50,4 +50,4 @@ Validated through the residuals, as in [[One-Way ANOVA|ANOVA's residual checks]]
 **Wheat production vs. flour price.** Given paired data on wheat production (tons, $X$) and the price per kilo of flour ($Y$), the exercise asks the student to derive the least-squares regression equation directly from the formulas above — a direct hand computation of $\hat\beta_0,\hat\beta_1$.
 
 ## See also
-[[Multiple Linear Regression]], [[Confidence and Prediction Intervals in Regression]], [[Data Matrix, Mean Vector, and Covariance Matrix]]
+[[Multiple Linear Regression]], [[Confidence and Prediction Intervals in Regression]], [[Data Matrix, Mean Vector, and Covariance Matrix]], [[Polynomial Interpolation]], [[System of Linear Equations]], [[Single-index model]]

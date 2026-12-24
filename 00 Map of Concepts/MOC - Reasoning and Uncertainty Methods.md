@@ -19,7 +19,7 @@ An agent rarely knows its world completely, yet it has to act. This course build
 3. **Probabilistic reasoning over time.** A [[Hidden Markov Model]] is a Bayesian network unrolled in time. The [[Forward Algorithm]] filters, the [[Forward-Backward Algorithm]] smooths, and the [[Viterbi Algorithm]] finds the most likely path. PBL 3 localises a robot in a grid from noisy wall sensors.
 4. **Decision making.** A rational agent maximises [[Expected utility]]. A [[Utility function]] turns preferences into numbers, a [[Decision Network]] adds decision and utility nodes to a Bayesian network, and the [[Expected Value of Perfect Information]] says which observation is worth paying for (PBL 4).
 
-The welcome page also frames agents as systems of beliefs, desires and intentions; that belongs to the Intelligent Agents course.
+The welcome page also frames agents as systems of beliefs, desires and intentions; that belongs to the Intelligent Agents course ([[MOC - Intelligent Agents]]).
 
 ## Concept map
 <!-- UNVERIFIED: the assignment of concepts to Módulo 1-4 is inferred from the four PBL specs and the order of the "Contenidos conceptuales"; no slides were downloaded. -->

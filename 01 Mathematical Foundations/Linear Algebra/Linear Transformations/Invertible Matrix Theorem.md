@@ -51,4 +51,4 @@ $A=\begin{pmatrix}1&-2&1\\-1&3&2\\1&-1&-4\end{pmatrix}$ has $\det A=-8\neq0$ (se
 $B=\begin{pmatrix}1&2\\2&4\end{pmatrix}$: $\det B=0$; correspondingly $\ker B=\operatorname{span}\{(-2,1)\}$, $\operatorname{rank}B=1$, and $B$ has eigenvalues $0$ and $5$.
 
 ## See also
-[[Determinant]], [[Rank-Nullity Theorem]], [[Kernel and Image]], [[Linear Independence]], [[Eigenvalues and Eigenvectors]], [[Matrix Algebra Foundations for Multivariate Analysis]]
+[[Determinant]], [[Rank-Nullity Theorem]], [[Kernel and Image]], [[Linear Independence]], [[Eigenvalues and Eigenvectors]], [[Matrix Algebra Foundations for Multivariate Analysis]], [[System of Linear Equations]], [[Gaussian Elimination]]

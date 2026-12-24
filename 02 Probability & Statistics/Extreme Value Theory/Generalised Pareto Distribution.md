@@ -36,4 +36,4 @@ $$
 so once the GPD is fitted at the threshold where the asymptotic approximation starts to hold, fits at any higher threshold follow by this scaling rule rather than by refitting.
 
 ## See also
-[[Extreme Value Theory]], [[Generalised Extreme Value Distribution]], [[Exponential distribution]], [[Pareto distribution]]
+[[Extreme Value Theory]], [[Generalised Extreme Value Distribution]], [[Exponential distribution]], [[Pareto distribution]], [[Value at Risk]], [[Tail Value at Risk]]

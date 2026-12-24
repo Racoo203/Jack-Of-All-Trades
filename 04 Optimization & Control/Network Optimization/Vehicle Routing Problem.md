@@ -22,7 +22,7 @@ Common extensions:
 - pickups and deliveries;
 - asymmetric costs.
 
-With one vehicle and unlimited capacity, the CVRP is the travelling salesman problem (TSP).
+With one vehicle and unlimited capacity, the CVRP is the [[Traveling Salesman Problem|travelling salesman problem]] (TSP).
 
 ## Properties
 <!-- ADDED: canonical, not in course sources -->
@@ -34,7 +34,7 @@ Let $x_{ij}\in\{0,1\}$ mean that some vehicle travels from $i$ to $j$. Minimize 
 $$\sum_{i\in S}\sum_{j\notin S}x_{ij}\ge\left\lceil\frac{\sum_{i\in S}q_i}{Q}\right\rceil\quad\text{for all customer subsets }S,$$
 which force enough vehicles into every group of customers.
 
-There are exponentially many such constraints. Exact methods ([[Branch and Bound]] with cuts, column generation over routes) work up to a few hundred customers. The problem is NP-hard, so practice relies on heuristics.
+There are exponentially many such constraints. Exact methods ([[Branch and Bound]] with cuts, column generation over routes) work up to a few hundred customers. The problem is [[NP-Hardness|NP-hard]], so practice relies on heuristics.
 
 <!-- ADDED: canonical, not in course sources -->
 ### Constructive heuristics
@@ -49,7 +49,7 @@ There are exponentially many such constraints. Exact methods ([[Branch and Bound
 ### Improvement heuristics
 - **2-opt:** remove two arcs of a route and reconnect the other way when that shortens it; with asymmetric costs, check that reversing a segment does not make it longer.
 - **Relocate and exchange moves** between routes.
-- **Metaheuristics** (tabu search, simulated annealing, genetic algorithms) built on these moves.
+- **[[Metaheuristic|Metaheuristics]]** (tabu search, [[Simulated Annealing|simulated annealing]], [[Genetic Algorithm|genetic algorithms]]) built on these moves.
 
 ## Examples
 <!-- ADDED: canonical, not in course sources -->

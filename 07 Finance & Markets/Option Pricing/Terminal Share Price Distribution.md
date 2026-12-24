@@ -60,4 +60,4 @@ $$
 and $E(S_2) = 100e^{0.1\times2} = \$122.14$.
 
 ## See also
-[[Normal distribution]], [[Lognormal distribution]], [[Geometric Brownian Motion]], [[Black-Scholes formula]], [[Moment Generating Function]]
+[[Normal distribution]], [[Lognormal distribution]], [[Geometric Brownian Motion]], [[Black-Scholes formula]], [[Moment Generating Function]], [[Conditional Expectation]]

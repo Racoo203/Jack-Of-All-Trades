@@ -35,7 +35,7 @@ Proof: $f^\top Df=\sum_id_if_i^2=\frac12\sum_{i,j}w_{ij}(f_i^2+f_j^2)$ and $f^\t
 $f^\top Lf=0$ forces $f_i=f_j$ whenever $w_{ij}>0$, so $f$ is constant on each connected component. Hence the multiplicity of eigenvalue 0 equals the number of connected components, and the eigenspace is spanned by their indicator vectors. If the graph has $K$ well-separated groups, the first $K$ eigenvectors are close to these indicators, and k-means on the rows of $U$ recovers the groups.
 
 ### Relaxed graph cut
-Minimising the ratio cut or normalised cut of a partition is NP-hard. Allowing the indicator vectors to take real values turns the problem into minimising $f^\top Lf$ subject to orthogonality constraints, whose solution is the bottom eigenvectors. Spectral clustering is this relaxation followed by rounding with k-means.
+Minimising the ratio cut or normalised cut of a partition is [[NP-Hardness|NP-hard]] (see [[Graph Partitioning]]). Allowing the indicator vectors to take real values turns the problem into minimising $f^\top Lf$ subject to orthogonality constraints, whose solution is the bottom eigenvectors. Spectral clustering is this relaxation followed by rounding with k-means.
 
 ### In practice
 It finds non-convex clusters (concentric rings, interleaved moons) that defeat k-means. Results depend on the graph construction ($\sigma$ or $k$). An eigendecomposition costs $O(n^3)$, or less with sparse graphs and iterative eigensolvers. $K$ can be read from the eigengap, a large jump after the $K$-th smallest eigenvalue.

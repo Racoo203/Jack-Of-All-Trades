@@ -56,4 +56,4 @@ i.e. the expected number of deaths equals the transition rate times the expected
 The two-state (alive/dead) model is the simplest case of a **time-homogeneous Markov process on more than two states** (e.g. adding a "sick" state gives a sickness-death model) — see [[Multi-State Markov Model]] for the general Chapman-Kolmogorov/generator-matrix formulation, of which the single transition intensity $\mu_x$ here is a special case with generator matrix $\begin{pmatrix}-\mu_x & \mu_x\\ 0 & 0\end{pmatrix}$.
 
 ## See also
-[[Exposed to Risk]], [[Force of Mortality and Actuarial Notation]], [[Poisson Model for Mortality]], [[Markov Property]], [[Multi-State Markov Model]]
+[[Exposed to Risk]], [[Force of Mortality and Actuarial Notation]], [[Poisson Model for Mortality]], [[Markov Property]], [[Multi-State Markov Model]], [[Generator Matrix]], [[Absorbing State]]

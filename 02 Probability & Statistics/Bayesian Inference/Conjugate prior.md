@@ -55,4 +55,4 @@ E[p|x] = \int_0^1 p\,\frac{p^x(1-p)^{n-x}}{B(x+1,n-x+1)}\,dp = \frac{B(x+2,n-x+1
 $$
 
 ## See also
-[[Exponential family]], [[Posterior distribution]], [[Prior distribution]], [[Sufficient statistic]]
+[[Exponential family]], [[Posterior distribution]], [[Prior distribution]], [[Sufficient statistic]], [[Beta (CAPM)]]

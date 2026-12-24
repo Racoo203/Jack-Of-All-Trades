@@ -49,4 +49,4 @@ With the first-order inequality, $\nabla f(x^*)=0$ ⇒ $f(x)\ge f(x^*)$ for all 
 **Quadratic with linear part.** $f(x)=c_0+c^Tx+x^TDx$ is convex iff $D$ is PSD — compare with its exact second-order Taylor expansion $f(x)=f(x_0)+\nabla f(x_0)^T(x-x_0)+(x-x_0)^TD(x-x_0)$.
 
 ## See also
-[[Convex Set]], [[Definiteness of Quadratic Forms]], [[Optimality Conditions (Unconstrained)]], [[Karush–Kuhn–Tucker conditions]], [[Nonlinear Programming Problem]]
+[[Convex Set]], [[Definiteness of Quadratic Forms]], [[Optimality Conditions (Unconstrained)]], [[Karush–Kuhn–Tucker conditions]], [[Nonlinear Programming Problem]], [[Risk Aversion]]

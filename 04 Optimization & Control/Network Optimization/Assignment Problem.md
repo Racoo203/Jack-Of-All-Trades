@@ -44,4 +44,4 @@ $$\begin{pmatrix}9&0&3&0\\0&10&4&1\\4&5&0&4\\0&2&4&6\end{pmatrix}.$$
 4. **Assign:** now four independent zeros exist: job 1→machine 2, job 2→machine 4, job 3→machine 3, job 4→machine 1. The total is $5+5+3+2=15$.
 
 ## See also
-[[Transportation Problem]], [[Minimum-Cost Flow Problem]], [[Maximum Flow Problem]], [[Integer Programming]]
+[[Transportation Problem]], [[Minimum-Cost Flow Problem]], [[Maximum Flow Problem]], [[Integer Programming]], [[Neuron Matching for Model Averaging]]

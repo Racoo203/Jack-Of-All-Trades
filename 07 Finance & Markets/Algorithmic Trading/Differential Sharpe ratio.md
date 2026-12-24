@@ -26,4 +26,4 @@ $D_t$ can be computed at every single time step from purely local, online-updata
 This is the standard risk-adjusted per-step reward used in direct-RL trading agents (the "REINFORCE RL allocation agent" referenced in Raúl's `investment-automation` project), typically paired with an [[Ensemble of Identical Independent Evaluators (EIIE)|EIIE]]-style policy architecture, as an alternative or complement to a batch mean-CVaR objective evaluated only at rebalancing points.
 
 ## See also
-[[Ensemble of Identical Independent Evaluators (EIIE)]], [[Reward function]], [[REINFORCE]], [[Performance Evaluation]]
+[[Ensemble of Identical Independent Evaluators (EIIE)]], [[Reward function]], [[REINFORCE]], [[Performance Evaluation]], [[Sharpe ratio]], [[Sortino ratio]]

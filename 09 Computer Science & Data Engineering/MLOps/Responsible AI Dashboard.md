@@ -6,68 +6,45 @@ course_code: "MA3001B"
 course_name: "Final Semester Data Science Modules"
 course_unit: "Course 1 - Operationalize machine learning models (MLOps), Module 2"
 level: BSc
-status: seeding
+status: drafted
 confidence: 0
-source: "Microsoft Learn module text"
+source: mixed
+source_ref: "Original text; topic outline from the Microsoft Learn MLOps path"
 tags: [mlops, azure-ml]
 ---
-## Evaluate models with the Responsible AI dashboard
-After training a model in a notebook, you want to evaluate it — not just for accuracy, but also for fairness, transparency, and reliability. Azure Machine Learning's **Responsible AI dashboard** brings these evaluations together in one interactive view.
-### Why responsible AI matters
+## Definition
+The **Responsible AI dashboard** in Azure Machine Learning gathers several model-debugging tools over one trained model and one test set. An aggregate metric answers "how good is it on average?". The dashboard is for the next questions: *for whom is it bad, why, and what would change the answer?*
 
-Models are often used when making consequential decisions. Whatever your model predicts, you should consider Microsoft's six **Responsible AI principles**:
+## Properties
+### The four analyses
+| Component | Question | Method in brief |
+|---|---|---|
+| Error analysis | which groups have a high error rate? | a shallow tree fitted to the errors, or a heat map over one or two features |
+| Explanations | which features drive the predictions? | feature attributions, for one row or averaged over many |
+| Counterfactuals | what is the smallest change that flips this prediction? | search for nearby inputs with a different output |
+| Causal analysis | what would happen if a feature were *changed*? | treatment-effect estimation from observational data |
 
-![[Pasted image 20261127011947.png]]
+### Explanation is not causation
+Attributions describe the **model**. Causal estimates describe the **world**, and only under assumptions, mainly that every common cause of treatment and outcome was measured. A high attribution for "has a locker" does not mean giving lockers to members will keep them.
 
-- **Fairness**: Ensure your model provides equitable outcomes by testing for and mitigating harmful bias across groups.
-- **Reliability & Safety**: Build, test, and monitor your model so it performs consistently and prevents unsafe behavior.
-- **Privacy & Security**: Protect user data through minimal collection and responsible data-handling practices.
-- **Inclusiveness**: Design and evaluate systems so people of diverse abilities and backgrounds can use them effectively.
-- **Transparency**: Communicate clearly how your model works and how its outputs should be interpreted.
-- **Accountability**: Assign human oversight so decisions influenced by AI remain traceable and governed.
-### Create a Responsible AI dashboard
+### Averages can hide a group
+Overall error is a weighted mean of group errors, $e=\sum_g w_g e_g$. A small group with a large $e_g$ barely moves $e$. This is why error analysis looks for groups instead of reporting one number.
 
-To generate a Responsible AI (RAI) dashboard, you create a **pipeline** using Azure Machine Learning's built-in RAI components. The pipeline must:
+### Principles behind it
+Microsoft frames the tooling around six principles: fairness, reliability and safety, privacy and security, inclusiveness, transparency and accountability. The dashboard gives evidence on some of them, mostly fairness, reliability and transparency. Privacy and accountability are matters of process and cannot be read from a chart. See [[Data Ethics and Privacy]].
 
-1. Start with the `RAI Insights dashboard constructor`.
-2. Include one or more **RAI tool components** for the insights you need.
-3. End with `Gather RAI Insights dashboard` to collect everything into one dashboard.
+### How it is built
+It is produced by a pipeline of ready-made components: a constructor that receives the model and data, one component for each analysis wanted, and a final step that gathers the results. The output is attached to the registered model.
 
-The available RAI tool components are:
+## Examples
+A churn model has 10% error overall. Split by membership type:
 
-- `Add Explanation to RAI Insights dashboard`: Shows how much each feature influences the model's predictions.
-- `Add Error Analysis to RAI Insights dashboard`: Identifies subgroups of data where the model makes more errors.
-- `Add Counterfactuals to RAI Insights dashboard`: Explores how changes in input would change the model's output.
-- `Add Causal to RAI Insights dashboard`: Uses historical data to estimate the causal effect of features on outcomes.
+| Group | Share $w_g$ | Error $e_g$ |
+|---|---|---|
+| Monthly | 0.92 | 0.08 |
+| Student | 0.08 | 0.33 |
 
-You can build this pipeline using the Python SDK, the CLI, or the no-code experience in Azure Machine Learning studio.
-### Explore the dashboard
-
-Once the pipeline completes, you can open the **Responsible AI dashboard** from the pipeline overview, or from the **Responsible AI** tab of the registered model in the studio.
-![[Pasted image 20261127012518.png]]
-Alternatively, find the dashboard in the **Responsible AI** tab of the registered model.
-![[Pasted image 20261127012537.png]]
-
-### Error Analysis
-Error analysis shows how prediction errors are distributed across your dataset. You can use the **error tree map** to find combinations of subgroups with higher error rates, or the **error heat map** to see errors across one or two features.
-
-![[Pasted image 20261127013039.png]]
-
-![[Pasted image 20261127013048.png]]
-
-### Explanations
-
-Feature importance tells you how much each input feature influences the model's predictions. **Aggregate feature importance** shows overall influence across your test data; **individual feature importance** shows the influence for a single prediction.
-
-![[Pasted image 20261127013117.png]]
-
-![[Pasted image 20261127013126.png]]
-
-### Counterfactuals
-Counterfactuals let you ask _what-if_ questions: if this input were different, would the prediction change? Select a data point and a desired outcome to explore which minimal changes would flip the model's prediction.
-
-### Causal Analysis
-Causal analysis estimates the average effect of a feature on an outcome using statistical techniques. Use it to understand which interventions are likely to improve outcomes — either across a population or for individual data points.
+Check: $0.92\times0.08+0.08\times0.33=0.100$. The headline number is accurate and still conceals that one student in three is misclassified. A follow-up would check whether students are under-represented in training or simply behave differently in holidays.
 
 ## See also
-[[Automated Machine Learning (AutoML)]], [[MLflow Tracking]]
+[[Automated Machine Learning (AutoML)]], [[MLflow Tracking]], [[Data Ethics and Privacy]], [[Classification Metrics]], [[Model Dashboards]], [[Data Drift and Model Monitoring]], [[Model Registry]], [[Fairness Metrics]], [[Algorithmic Bias]], [[Model Card]]

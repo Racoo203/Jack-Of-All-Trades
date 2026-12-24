@@ -32,7 +32,7 @@ Rounding the LP optimum can be infeasible, or feasible but far from optimal. The
 
 <!-- ADDED: canonical, not in course sources -->
 ### Computational difficulty
-General IP is NP-hard: the [[Knapsack Problem]] and the travelling salesman problem are special cases, and no polynomial algorithm is known. Practical solvers combine [[Branch and Bound]] with cutting planes (valid inequalities that cut off fractional LP points) and heuristics. Model strength matters: a formulation whose relaxation is tighter (closer to the convex hull of the integer points) solves much faster. That is why the smallest valid big-$M$ is preferred.
+General IP is [[NP-Hardness|NP-hard]]: the [[Knapsack Problem]] and the [[Traveling Salesman Problem|travelling salesman problem]] are special cases, and no polynomial algorithm is known. Practical solvers combine [[Branch and Bound]] with cutting planes (valid inequalities that cut off fractional LP points) and heuristics. Model strength matters: a formulation whose relaxation is tighter (closer to the convex hull of the integer points) solves much faster. That is why the smallest valid big-$M$ is preferred.
 
 <!-- ADDED: canonical, not in course sources -->
 ### When LP gives integers for free
@@ -44,4 +44,4 @@ $$\max16x_1+22x_2+12x_3+8x_4\quad\text{s.t.}\quad5x_1+7x_2+4x_3+3x_4\le14 .$$
 This is a [[Knapsack Problem]]: the optimum invests in 2, 3 and 4 for an NPV of $42$, while the LP relaxation gives $44$. Logical side conditions (at most two investments; if 2 then 1; 2 excludes 4) are added with [[Binary Variable Modeling Techniques]].
 
 ## See also
-[[Binary Variable Modeling Techniques]], [[Branch and Bound]], [[Knapsack Problem]], [[Linear Programming]], [[Assignment Problem]], [[Vehicle Routing Problem]]
+[[Binary Variable Modeling Techniques]], [[Branch and Bound]], [[Knapsack Problem]], [[Linear Programming]], [[Assignment Problem]], [[Vehicle Routing Problem]], [[Determinant]]

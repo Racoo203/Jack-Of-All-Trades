@@ -8,8 +8,11 @@ unit: "Data Structures"
 level: BSc
 status: drafted
 confidence: 0
+source: mixed
+source_ref: "Raúl's notes (MA3001B); Cormen et al., Introduction to Algorithms, 4e, ch. 11"
 tags: [data-structures-algorithms]
 ---
+## Definition
 A dictionary consists of:
 
 1. A hashing function that transforms keys to indexes.
@@ -69,3 +72,31 @@ $D[\text{Alma}]$: $h(\text{Alma}) = 4 \to$ index 4 is empty $\to$ the key is abs
 - The entries table stores `(hash, key, value)`. The hash is cached so lookups compare hashes before comparing keys.
 - It resizes once more than $\tfrac{2}{3}m$ slots are used (so a size-8 table holds at most 5 entries).
 - `str` hashes use SipHash-1-3 (Python ≥ 3.11) and are salted per process (`PYTHONHASHSEED`), so the table layout changes between runs.
+
+## Properties
+### Expected cost
+<!-- ADDED: canonical, not in source notes -->
+Let $\alpha$ be the fraction of index slots in use (**load factor**). If each probe hits a random slot, independently of the others, a slot is occupied with probability $\alpha$, and looking up an absent key takes on average
+$$
+\sum_{k\ge0}\alpha^k=\frac1{1-\alpha}
+$$
+probes: the $(k+1)$-th probe happens only if the first $k$ slots were occupied. At $\alpha=\tfrac23$ that is 3 probes, whatever the size. This is why the table is resized before it fills up, and why lookup, insertion and deletion are $O(1)$ expected.
+
+Linear probing is worse because occupied slots form runs, and long runs grow faster (**clustering**). Knuth's result for an absent key is $\tfrac12\left(1+\tfrac1{(1-\alpha)^2}\right)$, which is 5 probes at $\alpha=\tfrac23$.
+
+In the worst case all keys collide and each operation is $O(n)$.
+
+### Deleting needs a marker
+<!-- ADDED: canonical, not in source notes -->
+A slot cannot simply be emptied, because the search stops at empty slots. In the example, deleting Luisa and leaving index 5 empty would make Juana unreachable: her search starts at 5, finds it empty and concludes that she is absent. The slot gets a special mark, *deleted*: searches continue past it.
+
+### Keys must not change
+<!-- ADDED: canonical, not in source notes -->
+If a key changed after insertion, its hash would no longer lead to its slot. That is why Python requires hashable keys: strings, numbers and tuples of them are, lists are not. Equal keys must have equal hashes.
+
+### Resizing
+<!-- ADDED: canonical, not in source notes -->
+Changing $m$ changes every index, so all the keys are placed again, in $O(n)$. Growing by a constant factor makes insertion $O(1)$ amortized, as in a [[Dynamic Array]].
+
+## See also
+[[Universal Hashing]], [[Dynamic Array]], [[Hashing Tables]], [[List]], [[Binary Search Tree]]

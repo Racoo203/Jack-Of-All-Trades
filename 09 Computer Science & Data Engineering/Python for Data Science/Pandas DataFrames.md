@@ -34,10 +34,10 @@ It solves the problem of loading, cleaning, reshaping and summarising real data 
 Missing values are `NaN` (or `NA`/`NaT`). `dropna()` removes rows or columns; `fillna(value)` imputes, e.g. with the column mean, median or mode, as in the course slides (`df[col].fillna(df[col].median())`). The choice and its risks are in [[Missing Data Handling]].
 
 ### Split-apply-combine
-`df.groupby(keys)` splits rows into groups, applies an aggregation per group and combines the results: `df.groupby('region')['sales'].agg(['count','sum','mean'])` is the analogue of SQL `SELECT region, COUNT(*), SUM(sales) ... GROUP BY region`. `transform` returns a result aligned to the original rows (e.g. group-wise standardisation), and `apply` runs an arbitrary function per group.
+`df.groupby(keys)` splits rows into groups, applies an aggregation per group and combines the results: `df.groupby('region')['sales'].agg(['count','sum','mean'])` is the analogue of [[SQL Aggregate Functions|SQL]] `SELECT region, COUNT(*), SUM(sales) ... GROUP BY region`. `transform` returns a result aligned to the original rows (e.g. group-wise standardisation), and `apply` runs an arbitrary function per group.
 
 ### Combining and reshaping
-- `pd.merge(left, right, on='key', how='inner'|'left'|'outer')` is a SQL-style join; `pd.concat` stacks frames.
+- `pd.merge(left, right, on='key', how='inner'|'left'|'outer')` is a SQL-style join ([[SQL Joins]]); `pd.concat` stacks frames.
 - **Tidy data**: each variable is a column, each observation a row, each type of observational unit a table. `melt` turns wide data into long (tidy) form and `pivot_table` turns long into wide.
 
 ### Vectorisation and dtypes
